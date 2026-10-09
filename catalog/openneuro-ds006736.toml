@@ -1,0 +1,95 @@
+# Provenance, licence and file rationale: docs/sources/openneuro-ds006736.md
+
+[collection]
+id = "openneuro-ds006736"
+title = "CS_fmri (OpenNeuro ds006736)"
+licence = "CC0-1.0"
+source_url = "https://openneuro.org/datasets/ds006736/versions/1.0.0"
+version = "1.0.0 (git bb3c4808d71c7b21e9c38807652f679615165756)"
+citation = "Shen X, Gurguryam L, Chen H, Dimsdale-Zucker H, Ballard IC. CS_fmri. OpenNeuro ds006736 v1.0.0, doi:10.18112/openneuro.ds006736.v1.0.0"
+description = "Clean PEPOLAR case: an opposite-phase-encoding spin-echo EPI pair (the only fieldmap type in the dataset) with IntendedFor, the BOLD it corrects and the T1w."
+
+# --- metadata ---
+[[files]]
+path = "openneuro/ds006736/dataset_description.json"
+sha256 = "1b0dc98a38e2960b57594106f71f7ea2062fc29cd8b5c34d41a581dd8974c728"
+size = 430
+tier = "smoke"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds006736/dataset_description.json?versionId=rE2Jq1S0AIbJU0DcrPewR2xE8D64jDiG", "https://openneuro.org/crn/datasets/ds006736/snapshots/1.0.0/files/dataset_description.json"]
+tags = ["json"]
+description = "BIDS dataset description; its License field (CC0) is the licence evidence."
+
+# --- fmap ---
+[[files]]
+path = "openneuro/ds006736/sub-004/fmap/sub-004_dir-AP_epi.nii.gz"
+sha256 = "f2c48a869e4fee691b7e0c1535b2913e408b65401d6effff3d7175f5020f360f"
+size = 280065
+tier = "smoke"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds006736/sub-004/fmap/sub-004_dir-AP_epi.nii.gz?versionId=JBGPVYvu0yOv1mv2DaXJxdl6mc7nTaPg", "https://openneuro.org/crn/datasets/ds006736/objects/SHA256E-s280065--f2c48a869e4fee691b7e0c1535b2913e408b65401d6effff3d7175f5020f360f.nii.gz"]
+tags = ["nifti", "fmap", "epi", "real"]
+description = "PEPOLAR spin-echo EPI, PhaseEncodingDirection j- (AP), TotalReadoutTime 0.0246 s, same grid and readout as the BOLD; IntendedFor lists all six BOLD runs of the subject."
+
+[[files]]
+path = "openneuro/ds006736/sub-004/fmap/sub-004_dir-AP_epi.json"
+sha256 = "073a417b7c5f1bd37552f144428ff212c84b6486219f6f70432bb5637707e32f"
+size = 3226
+tier = "smoke"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds006736/sub-004/fmap/sub-004_dir-AP_epi.json?versionId=lDo6AauSdrP6XH_XNgAL5ylLQaXXS66b", "https://openneuro.org/crn/datasets/ds006736/snapshots/1.0.0/files/sub-004:fmap:sub-004_dir-AP_epi.json"]
+tags = ["json", "fmap", "epi"]
+description = "BIDS sidecar of sub-004_dir-AP_epi.nii.gz."
+
+[[files]]
+path = "openneuro/ds006736/sub-004/fmap/sub-004_dir-PA_epi.nii.gz"
+sha256 = "484e4cf4ca789a216a221c2248e88922f293c25d257ebd0296208b8d04aa4fd3"
+size = 276360
+tier = "smoke"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds006736/sub-004/fmap/sub-004_dir-PA_epi.nii.gz?versionId=B9q8gWLJkOBrnDmXiejK_ZvoqVTJCFyn", "https://openneuro.org/crn/datasets/ds006736/objects/SHA256E-s276360--484e4cf4ca789a216a221c2248e88922f293c25d257ebd0296208b8d04aa4fd3.nii.gz"]
+tags = ["nifti", "fmap", "epi", "real"]
+description = "PEPOLAR spin-echo EPI with the reversed blip, PhaseEncodingDirection j (PA): with dir-AP it forms a clean TOPUP-style pair."
+
+[[files]]
+path = "openneuro/ds006736/sub-004/fmap/sub-004_dir-PA_epi.json"
+sha256 = "6486ded73a7c5856a6cabe9e9e0b306119509ee2cb5de68294171325c9533557"
+size = 3227
+tier = "smoke"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds006736/sub-004/fmap/sub-004_dir-PA_epi.json?versionId=PRfMQ2uZxjPx4ThH0tSDaBgbJmXKmPON", "https://openneuro.org/crn/datasets/ds006736/snapshots/1.0.0/files/sub-004:fmap:sub-004_dir-PA_epi.json"]
+tags = ["json", "fmap", "epi"]
+description = "BIDS sidecar of sub-004_dir-PA_epi.nii.gz."
+
+# --- func ---
+[[files]]
+path = "openneuro/ds006736/sub-004/func/sub-004_task-freeRecall_bold.nii.gz"
+sha256 = "bdb36b37f84ee857b4936f24eaea0f728105a89549869f0d86bbce1b8eb1a7fb"
+size = 18139537
+tier = "standard"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds006736/sub-004/func/sub-004_task-freeRecall_bold.nii.gz?versionId=G0HgHGitaUhtIWKMZoblaCDJRGEJSp54", "https://openneuro.org/crn/datasets/ds006736/objects/SHA256E-s18139537--bdb36b37f84ee857b4936f24eaea0f728105a89549869f0d86bbce1b8eb1a7fb.nii.gz"]
+tags = ["nifti", "func", "bold", "real", "multiband"]
+description = "Target BOLD of the PEPOLAR pair (74x64x58x69 on the same grid as the epi pair; the subject's shortest run; multiband 2, PhaseEncodingDirection j-, TotalReadoutTime 0.0246 s)."
+
+[[files]]
+path = "openneuro/ds006736/sub-004/func/sub-004_task-freeRecall_bold.json"
+sha256 = "6657036690dde7e06246c4f800c4540f308f4e2e788b1583b93c456a7bcc8d18"
+size = 3310
+tier = "smoke"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds006736/sub-004/func/sub-004_task-freeRecall_bold.json?versionId=.Oj7pkVJR9u0d9iqVc0i5I6yMICpp8zV", "https://openneuro.org/crn/datasets/ds006736/snapshots/1.0.0/files/sub-004:func:sub-004_task-freeRecall_bold.json"]
+tags = ["json", "func", "bold", "multiband"]
+description = "BIDS sidecar of sub-004_task-freeRecall_bold.nii.gz."
+
+# --- anat ---
+[[files]]
+path = "openneuro/ds006736/sub-004/anat/sub-004_T1w.nii.gz"
+sha256 = "876b2e8d62837433ea92d4c544ca5db474de19fca16f28984b31176f08c42939"
+size = 18059455
+tier = "standard"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds006736/sub-004/anat/sub-004_T1w.nii.gz?versionId=X4BAQZ22ji.TMSbJDtdxi3fhy05siW3s", "https://openneuro.org/crn/datasets/ds006736/objects/SHA256E-s18059455--876b2e8d62837433ea92d4c544ca5db474de19fca16f28984b31176f08c42939.nii.gz"]
+tags = ["nifti", "anat", "T1w", "real"]
+description = "The subject's 0.8 mm MPRAGE T1w."
+
+[[files]]
+path = "openneuro/ds006736/sub-004/anat/sub-004_T1w.json"
+sha256 = "8bf1cca2fe2268442077deaf1eab98cde8e9c53ca2d2abccc6c88195c08ae9c8"
+size = 2409
+tier = "smoke"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds006736/sub-004/anat/sub-004_T1w.json?versionId=Tn6m_a4FOFtzRpV2.nEPJehE1c74WFJi", "https://openneuro.org/crn/datasets/ds006736/snapshots/1.0.0/files/sub-004:anat:sub-004_T1w.json"]
+tags = ["json", "anat", "T1w"]
+description = "BIDS sidecar of sub-004_T1w.nii.gz."

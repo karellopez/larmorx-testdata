@@ -1,0 +1,76 @@
+# Provenance, licence and file rationale: docs/sources/openneuro-ds003452.md
+
+[collection]
+id = "openneuro-ds003452"
+title = "DMCC13benchmark (OpenNeuro ds003452)"
+licence = "CC0-1.0"
+source_url = "https://openneuro.org/datasets/ds003452/versions/1.0.1"
+version = "1.0.1 (git 8484f21551af53fcf2bc53878f18ce93dc2d29da)"
+citation = "Etzel JA, Jeffers M, Braver TS. DMCC13benchmark. OpenNeuro ds003452, version 1.0.1. doi:10.18112/openneuro.ds003452.v1.0.1"
+description = "Benchmark material from the Dual Mechanisms of Cognitive Control project: a 650-volume multiband-4 task run with its sbref and the 0.8 mm T1w of the same session."
+
+# --- metadata ---
+[[files]]
+path = "openneuro/ds003452/dataset_description.json"
+sha256 = "920faade5d263e43ae4597a669043a3c9193a9d3c8bf75726e58168b518ac0a6"
+size = 990
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds003452/objects/557019483e6eb1fc8e913dd070cc80215477f878?filename=dataset_description.json", "https://openneuro.org/crn/datasets/ds003452/snapshots/1.0.1/files/dataset_description.json"]
+tags = ["json"]
+description = "BIDS dataset description; License 'CC0'."
+
+# --- func ---
+[[files]]
+path = "openneuro/ds003452/sub-f1031ax/ses-wave1bas/func/sub-f1031ax_ses-wave1bas_task-Cuedts_acq-mb4AP_run-1_bold.nii.gz"
+sha256 = "be617d11c03e649c0b6e1eb47ff1809012b87e0f6174d7b7bc0555e1ca273520"
+size = 467456927
+tier = "full"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds003452/sub-f1031ax/ses-wave1bas/func/sub-f1031ax_ses-wave1bas_task-Cuedts_acq-mb4AP_run-1_bold.nii.gz?versionId=QhV483BKYDotVGqw9_O.Q8UQhGZz882o", "https://openneuro.org/crn/datasets/ds003452/objects/MD5E-s467456927--4d8b02230803df61a58a74f127b5f142.nii.gz"]
+tags = ["nifti", "func", "bold", "real", "multiband", "benchmark"]
+description = "Long multiband BOLD benchmark: 90x90x60x650 at 2.4 mm, TR 1.2 s, multiband 4 (CMRR), oblique ~0.44 rad, int16; 467 MB compressed / 632 MB uncompressed. The DMCC13benchmark was built to compare fMRIPrep with the HCP pipelines."
+
+[[files]]
+path = "openneuro/ds003452/sub-f1031ax/ses-wave1bas/func/sub-f1031ax_ses-wave1bas_task-Cuedts_acq-mb4AP_run-1_bold.json"
+sha256 = "d62dd1f2cf47cd3485b8c34c20192eb0ccf09258e186336453f9f18de166e9e1"
+size = 3036
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds003452/objects/8543b2f6a35a8ebbb71485c2663b9f95483a7ac1?filename=sub-f1031ax_ses-wave1bas_task-Cuedts_acq-mb4AP_run-1_bold.json", "https://openneuro.org/crn/datasets/ds003452/snapshots/1.0.1/files/sub-f1031ax:ses-wave1bas:func:sub-f1031ax_ses-wave1bas_task-Cuedts_acq-mb4AP_run-1_bold.json"]
+tags = ["json", "func", "bold", "multiband"]
+description = "Per-run sidecar (MultibandAccelerationFactor 4, 15 unique slice times, PhaseEncodingDirection j-, TotalReadoutTime)."
+
+[[files]]
+path = "openneuro/ds003452/sub-f1031ax/ses-wave1bas/func/sub-f1031ax_ses-wave1bas_task-Cuedts_acq-mb4AP_run-1_sbref.nii.gz"
+sha256 = "34a185e4d82218fdf44db8a5fa6ec3a7016d9402544069ec65621067cd84b4a8"
+size = 764176
+tier = "full"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds003452/sub-f1031ax/ses-wave1bas/func/sub-f1031ax_ses-wave1bas_task-Cuedts_acq-mb4AP_run-1_sbref.nii.gz?versionId=A1vq9ggfS4E940q5cPuAulHFNUhQ2Gd5", "https://openneuro.org/crn/datasets/ds003452/objects/MD5E-s764176--f76926cf02ce840d9d439fc1ce28f089.nii.gz"]
+tags = ["nifti", "func", "sbref", "real", "multiband", "benchmark"]
+description = "Single-band reference of the benchmark run (90x90x60 uint16)."
+
+[[files]]
+path = "openneuro/ds003452/sub-f1031ax/ses-wave1bas/func/sub-f1031ax_ses-wave1bas_task-Cuedts_acq-mb4AP_run-1_sbref.json"
+sha256 = "d57a341d87fbca148a2ff99169de83bfe57c839c0d51f7584800df3f6bca568c"
+size = 3011
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds003452/objects/8dfb74f95bd2e88f80e0b86dadc3e71ac8bf2129?filename=sub-f1031ax_ses-wave1bas_task-Cuedts_acq-mb4AP_run-1_sbref.json", "https://openneuro.org/crn/datasets/ds003452/snapshots/1.0.1/files/sub-f1031ax:ses-wave1bas:func:sub-f1031ax_ses-wave1bas_task-Cuedts_acq-mb4AP_run-1_sbref.json"]
+tags = ["json", "func", "sbref", "multiband"]
+description = "Sidecar of the sbref."
+
+# --- anat ---
+[[files]]
+path = "openneuro/ds003452/sub-f1031ax/ses-wave1bas/anat/sub-f1031ax_ses-wave1bas_T1w.nii.gz"
+sha256 = "17cb68a25b2d831d228d512ccccbccae5da062e59a7d5081a20bdcbb4d68042d"
+size = 22695394
+tier = "full"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds003452/sub-f1031ax/ses-wave1bas/anat/sub-f1031ax_ses-wave1bas_T1w.nii.gz?versionId=cXlA3LhgSXki6Hq7xKkUZnRPsOI7nhGD", "https://openneuro.org/crn/datasets/ds003452/objects/MD5E-s22695394--dbd0a4b2bc0bc9b87b25404594874e63.nii.gz"]
+tags = ["nifti", "anat", "T1w", "real", "benchmark"]
+description = "0.8 mm isotropic T1w of the same session (208x300x320, int16 scaled, slightly oblique ~0.1 rad): the anatomical needed to run the benchmark end to end, and a second high-resolution (3 T) anatomical benchmark input."
+
+[[files]]
+path = "openneuro/ds003452/sub-f1031ax/ses-wave1bas/anat/sub-f1031ax_ses-wave1bas_T1w.json"
+sha256 = "06bafe6ce433ceb31b8b9a6ff40ffd8a1e39c5c65adc191079e7fac6640ad5f2"
+size = 1713
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds003452/objects/781c0077f8449b3d0bcafeb1802b22b38b34c327?filename=sub-f1031ax_ses-wave1bas_T1w.json", "https://openneuro.org/crn/datasets/ds003452/snapshots/1.0.1/files/sub-f1031ax:ses-wave1bas:anat:sub-f1031ax_ses-wave1bas_T1w.json"]
+tags = ["json", "anat", "T1w"]
+description = "Sidecar of the T1w."

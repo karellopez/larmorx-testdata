@@ -1,0 +1,48 @@
+# Provenance, licence and file rationale: docs/sources/templateflow-MNI152Lin.md
+
+[collection]
+id = "templateflow-MNI152Lin"
+title = "MNI152Lin template (TemplateFlow)"
+licence = "MNI-ICBM152"
+source_url = "https://github.com/templateflow/tpl-MNI152Lin/tree/c6b85bb304a3709fc5bfb570073bc1ec5eabe06a"
+version = "tpl-MNI152Lin git c6b85bb304a3709fc5bfb570073bc1ec5eabe06a"
+citation = "Evans AC, Fox PT, Lancaster J, Zilles K, Woods R, Paus T, Simpson G, Pike B, Holmes C, Collins DL, Thompson P, MacDonald D, Iacoboni M, Schormann T, Amunts K, Palomero-Gallagher N, Geyer S, Parsons L, Narr K, Kabani N, LeGoualher G, Boomsma D, Cannon T, Kawashima R, Mazoyer B. Linear ICBM Average Brain (ICBM152) Stereotaxic Registration Model. https://doi.org/10.1006/nimg.1995.1012; https://doi.org/10.1098/rstb.2001.0915; https://doi.org/10.1136/jamia.2001.0080401; http://nist.mni.mcgill.ca/?p=798. Distributed by TemplateFlow: Ciric R, et al. TemplateFlow: FAIR-sharing of multi-scale, multi-species brain models. Nat Methods 19, 1568-1571 (2022). doi:10.1038/s41592-022-01681-2"
+description = "Linear ICBM152 average at 2 mm on the 91x109x91 grid, substituting for FSL's MNI152NLin6Asym (excluded because it is FSL-licensed)."
+
+# --- metadata ---
+[[files]]
+path = "templateflow/tpl-MNI152Lin/template_description.json"
+sha256 = "1fff4ba79aaa9f4cfe6d2f1c30181abd936e3c9e99d936356eccaa11e34f4145"
+size = 1415
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/templateflow/tpl-MNI152Lin/c6b85bb304a3709fc5bfb570073bc1ec5eabe06a/template_description.json", "https://templateflow.s3.amazonaws.com/tpl-MNI152Lin/template_description.json?versionId=1vd.SVrFHId_L.HxU7Bs_IFn11TG6UPF"]
+tags = ["json", "template"]
+description = "TemplateFlow metadata (licence pointer 'See LICENSE file')."
+
+[[files]]
+path = "templateflow/tpl-MNI152Lin/LICENSE"
+sha256 = "96fcd13d75565a6e9555fa5d0a1c25a558acbd28c05cba7adc81771d5685f972"
+size = 1224
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/templateflow/tpl-MNI152Lin/c6b85bb304a3709fc5bfb570073bc1ec5eabe06a/LICENSE"]
+tags = ["text", "template"]
+description = "Licence text at the pinned commit: MNI permissive notice for the base files (the desc-SPM12 files it also mentions, GPL-2, are not used here). Fetched from GitHub because the S3 copy is an older text."
+
+# --- res-02 ---
+[[files]]
+path = "templateflow/tpl-MNI152Lin/tpl-MNI152Lin_res-02_T1w.nii.gz"
+sha256 = "5f6e8fc4f60b8e53ec5574d536238034bc340aca01438d7ab32ee9df8ea80b4d"
+size = 1448817
+tier = "standard"
+urls = ["https://templateflow.s3.amazonaws.com/tpl-MNI152Lin/tpl-MNI152Lin_res-02_T1w.nii.gz?versionId=X8N8tS3gWyvKgpuw_xcrZ8AEY_87KjSm", "https://templateflow.s3.amazonaws.com/tpl-MNI152Lin/tpl-MNI152Lin_res-02_T1w.nii.gz"]
+tags = ["nifti", "template", "T1w"]
+description = "Linear ICBM152 T1w at 2 mm on the classic 91x109x91 grid (int16, qform=sform=4). Substitute for the requested MNI152NLin6Asym res-02 T1w (FSL-licensed, excluded): same matrix and voxel size, origin offset by half a voxel."
+
+[[files]]
+path = "templateflow/tpl-MNI152Lin/tpl-MNI152Lin_res-02_desc-brain_mask.nii.gz"
+sha256 = "7093720d918b40b347c4b02fc08987e69180cc13784a5ff754ec7bf403d1d3a2"
+size = 25649
+tier = "standard"
+urls = ["https://templateflow.s3.amazonaws.com/tpl-MNI152Lin/tpl-MNI152Lin_res-02_desc-brain_mask.nii.gz?versionId=45ja.8vIlFOgwR9M5WV3jr4PZ_g7PRWX", "https://templateflow.s3.amazonaws.com/tpl-MNI152Lin/tpl-MNI152Lin_res-02_desc-brain_mask.nii.gz"]
+tags = ["nifti", "template", "mask"]
+description = "2 mm brain mask on the 91x109x91 grid (uint8)."

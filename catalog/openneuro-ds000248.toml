@@ -1,0 +1,39 @@
+# Provenance, licence and file rationale: docs/sources/openneuro-ds000248.md
+
+[collection]
+id = "openneuro-ds000248"
+title = "MNE sample data (OpenNeuro ds000248)"
+licence = "CC0-1.0"
+source_url = "https://openneuro.org/datasets/ds000248/versions/1.2.4"
+version = "1.2.4 (git 0a357f1276dbf7fcc3c3fc35f74cb24ffe4a68a8)"
+citation = "Gramfort A, Luessi M, Larson E, Engemann D, Strohmeier D, Brodbeck C, Parkkonen L, Hamalainen M (2014). MNE software for processing MEG and EEG data. NeuroImage 86:446-460. doi:10.1016/j.neuroimage.2013.10.027; Gramfort A, et al. (2013). MEG and EEG data analysis with MNE-Python. Front Neurosci 7:267. doi:10.3389/fnins.2013.00267. Dataset: OpenNeuro ds000248 v1.2.4 (MNE 'sample' subject)."
+description = "sform-only header on FreeSurfer-conformed, scaled uint8 data."
+
+# --- metadata ---
+[[files]]
+path = "openneuro/ds000248/dataset_description.json"
+sha256 = "07fbafe6daab4385b064c8eaa2ffb5a666f483745061328ac0dce89c34cccc71"
+size = 1536
+tier = "smoke"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds000248/dataset_description.json?versionId=B8ir8umnoYYBXLeT9rp6VXtAb3KZLMJR", "https://openneuro.org/crn/datasets/ds000248/snapshots/1.2.4/files/dataset_description.json"]
+tags = ["json"]
+description = "BIDS dataset description; its License field (CC0) is the licence evidence."
+
+# --- anat ---
+[[files]]
+path = "openneuro/ds000248/sub-01/anat/sub-01_T1w.nii.gz"
+sha256 = "47ab5a79e29583148c0066e908462548b0814d4fe4edd28db3179b9d27a38423"
+size = 4284563
+tier = "standard"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds000248/sub-01/anat/sub-01_T1w.nii.gz?versionId=168BrZdQgdb6mbX0VP06lDT8wKAvPZi4", "https://openneuro.org/crn/datasets/ds000248/objects/MD5E-s4284563--a06ddbdc48f0f61d54aae105288a1699.nii.gz"]
+tags = ["nifti", "anat", "edge-case", "real", "T1w"]
+description = "MNE 'sample' subject T1w: qform_code 0 with sform_code 2 (sform-only geometry), FreeSurfer-conformed 256^3 LIA, uint8 with scl_slope 0.87 (scaling on 8-bit data)."
+
+[[files]]
+path = "openneuro/ds000248/sub-01/anat/sub-01_T1w.json"
+sha256 = "10150bef03cd5b5341df945bea63791eda407c612d6ba0daf0740ea1559b2fa6"
+size = 413
+tier = "smoke"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds000248/sub-01/anat/sub-01_T1w.json?versionId=cXKQJ5tnHH4CBKWPVJvrmE2tWGUu1VAz", "https://openneuro.org/crn/datasets/ds000248/snapshots/1.2.4/files/sub-01:anat:sub-01_T1w.json"]
+tags = ["json", "anat", "T1w"]
+description = "BIDS sidecar of sub-01_T1w.nii.gz."

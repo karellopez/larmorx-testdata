@@ -1,0 +1,148 @@
+# Provenance, licence and file rationale: docs/sources/openneuro-ds000210.md
+
+[collection]
+id = "openneuro-ds000210"
+title = "Multi-echo fMRI replication sample (OpenNeuro ds000210)"
+licence = "PDDL-1.0"
+source_url = "https://openneuro.org/datasets/ds000210/versions/00002"
+version = "00002 (git a6218349546d3ed007e9bf86c4a4c9c43cb9d938)"
+citation = "DuPre, E., Luh, W.-M., Spreng, R.N. (2016). Multi-echo fMRI replication sample of autobiographical memory, prospection and theory of mind reasoning tasks. Scientific Data 3, 160116. doi:10.1038/sdata.2016.116. Dataset: OpenNeuro ds000210, snapshot 00002."
+description = "Multi-echo (3 echoes) BOLD used by fMRIPrep's CI. Subject 02 (the CI subject): T1w, the cuedSGT run-01 echoes (standard) and the resting-state echoes (full). Metadata comes from top-level sidecars only."
+
+# --- metadata ---
+[[files]]
+path = "openneuro/ds000210/dataset_description.json"
+sha256 = "cba7eb2e9a76d9ea075aa5164dfb29da0c705c0b4008e0617f231d664654de42"
+size = 223
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds000210/objects/ce139b589473572150cc50c406ab2c27e6c0d988?filename=dataset_description.json", "https://openneuro.org/crn/datasets/ds000210/snapshots/00002/files/dataset_description.json"]
+tags = ["json"]
+description = "BIDS dataset description; License field 'PDDL' is the licence evidence for this collection."
+
+[[files]]
+path = "openneuro/ds000210/T1w.json"
+sha256 = "6ad17e3029e1da5e1bd8b70d412318ea13d040084de40eb99486c88ec2a8ed8a"
+size = 77
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds000210/objects/224f965280af58ac974f8abe0ae966c4c31af05e?filename=T1w.json", "https://openneuro.org/crn/datasets/ds000210/snapshots/00002/files/T1w.json"]
+tags = ["json", "anat", "T1w"]
+description = "Top-level T1w sidecar (EchoTime, RepetitionTime, FlipAngle) inherited by every subject's T1w: BIDS inheritance for anatomical metadata."
+
+[[files]]
+path = "openneuro/ds000210/task-cuedSGT_echo-1_bold.json"
+sha256 = "d92de22b15abdea3de7cf76d61717b51376ea9cb0371270f44c6afcf5e615f71"
+size = 486
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds000210/objects/9accc1b0371670e63b1d9709894014e7ef41a581?filename=task-cuedSGT_echo-1_bold.json", "https://openneuro.org/crn/datasets/ds000210/snapshots/00002/files/task-cuedSGT_echo-1_bold.json"]
+tags = ["json", "func", "bold", "multi-echo"]
+description = "Top-level sidecar for echo 1 of the cuedSGT task (EchoTime 13 ms, TR 2 s, SliceTiming): multi-echo metadata comes only from inheritance in this dataset (no per-run sidecars and no PhaseEncodingDirection)."
+
+[[files]]
+path = "openneuro/ds000210/task-cuedSGT_echo-2_bold.json"
+sha256 = "d8aae53f8eb92d0b82e1a8a8677fd4be25e9af12e67963f5a65178708a54b157"
+size = 486
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds000210/objects/692cf93c3d12ab2514b4b3e2c3b3dddaaebad0fa?filename=task-cuedSGT_echo-2_bold.json", "https://openneuro.org/crn/datasets/ds000210/snapshots/00002/files/task-cuedSGT_echo-2_bold.json"]
+tags = ["json", "func", "bold", "multi-echo"]
+description = "Top-level sidecar for echo 2 of the cuedSGT task (EchoTime 27 ms, TR 2 s, SliceTiming): multi-echo metadata comes only from inheritance in this dataset (no per-run sidecars and no PhaseEncodingDirection)."
+
+[[files]]
+path = "openneuro/ds000210/task-cuedSGT_echo-3_bold.json"
+sha256 = "a69f9843feef5f7b1fdb40ce3643d1aa86118bf373ff9d4b9c995f26815ab99e"
+size = 485
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds000210/objects/d4c1c64e577c9c11045fc9883e97054b473ddd6a?filename=task-cuedSGT_echo-3_bold.json", "https://openneuro.org/crn/datasets/ds000210/snapshots/00002/files/task-cuedSGT_echo-3_bold.json"]
+tags = ["json", "func", "bold", "multi-echo"]
+description = "Top-level sidecar for echo 3 of the cuedSGT task (EchoTime 43 ms, TR 2 s, SliceTiming): multi-echo metadata comes only from inheritance in this dataset (no per-run sidecars and no PhaseEncodingDirection)."
+
+[[files]]
+path = "openneuro/ds000210/task-rest_echo-1_bold.json"
+sha256 = "52f37c453de6e9244e25b23fef46623409b25d740c9dc795d2ec8ffc7e03a2cc"
+size = 626
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds000210/objects/4b54215ccd75d2deadf84c33f30b14daac9401c0?filename=task-rest_echo-1_bold.json", "https://openneuro.org/crn/datasets/ds000210/snapshots/00002/files/task-rest_echo-1_bold.json"]
+tags = ["json", "func", "bold", "multi-echo"]
+description = "Top-level sidecar for echo 1 of the resting-state run (EchoTime 13.7 ms, TR 3 s)."
+
+[[files]]
+path = "openneuro/ds000210/task-rest_echo-2_bold.json"
+sha256 = "87d4227078ac8bf0776373bd6dbcf668af657a943400d643631962d7728685e3"
+size = 624
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds000210/objects/a9c44128670b75d4776560bd39a966adbc390aa6?filename=task-rest_echo-2_bold.json", "https://openneuro.org/crn/datasets/ds000210/snapshots/00002/files/task-rest_echo-2_bold.json"]
+tags = ["json", "func", "bold", "multi-echo"]
+description = "Top-level sidecar for echo 2 of the resting-state run (EchoTime 30 ms, TR 3 s)."
+
+[[files]]
+path = "openneuro/ds000210/task-rest_echo-3_bold.json"
+sha256 = "174aeb8e1e35771fb7ee78f0c0302bd159ba108726bb1fa06a52905588e58ff6"
+size = 624
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds000210/objects/5cc8fd7e53dd762d1d7ccc5f659f6418d4c48c37?filename=task-rest_echo-3_bold.json", "https://openneuro.org/crn/datasets/ds000210/snapshots/00002/files/task-rest_echo-3_bold.json"]
+tags = ["json", "func", "bold", "multi-echo"]
+description = "Top-level sidecar for echo 3 of the resting-state run (EchoTime 47 ms, TR 3 s)."
+
+# --- anat ---
+[[files]]
+path = "openneuro/ds000210/sub-02/anat/sub-02_T1w.nii.gz"
+sha256 = "bf7d73444523c2e9a170b68b2d7caf5498e9b18ac17b26df3b1c965840480def"
+size = 12568753
+tier = "standard"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds000210/sub-02/anat/sub-02_T1w.nii.gz?versionId=9X6bagLKn4yqGNK3wazzBzTwM6DNvObi", "https://openneuro.org/crn/datasets/ds000210/objects/MD5E-s12568753--3f712c880bf40f43aa8f3763a36df20f.nii.gz"]
+tags = ["nifti", "anat", "T1w", "real", "edge-case"]
+description = "T1w of fMRIPrep's ds000210 CI subject (sub-02). Real-world quirks: stored as float64 with a trailing singleton 4th dimension (256x256x176x1, pixdim[4] 0, xyzt_units 18 = mm + ms, written by 'FreeSurfer matlab'), sagittal PIR storage order, 1 mm isotropic."
+
+# --- func ---
+[[files]]
+path = "openneuro/ds000210/sub-02/func/sub-02_task-cuedSGT_run-01_echo-1_bold.nii.gz"
+sha256 = "1b599087fb598845aa47011de6b829844bb3d66fe475a3f78a27e82cd8f797a1"
+size = 38437084
+tier = "standard"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds000210/sub-02/func/sub-02_task-cuedSGT_run-01_echo-1_bold.nii.gz?versionId=zOv17ZQafRiMeyDTnH5y3LyE08SZGhi_", "https://openneuro.org/crn/datasets/ds000210/objects/MD5E-s38437084--31ada677a8891b754564033f36aea833.nii.gz"]
+tags = ["nifti", "func", "bold", "real", "multi-echo"]
+description = "Multi-echo BOLD, echo 1 (TE 13 ms) of the run fMRIPrep's CI preprocesses (sub-02 task-cuedSGT run-01): 64x64x33x260, 3.75x3.75x3.8 mm, TR 2 s, LPS storage, slightly oblique (~0.07 rad), raw scl_slope 0, AFNI XML header extension (ecode 4, vox_offset > 7 kB). Input for optimal combination / T2* fitting (tedana-like) and per-echo resampling."
+
+[[files]]
+path = "openneuro/ds000210/sub-02/func/sub-02_task-cuedSGT_run-01_echo-2_bold.nii.gz"
+sha256 = "936916e749015bd66d6834c21c4c9ed45c49e97827c5c4b76f1325972b724910"
+size = 35822114
+tier = "standard"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds000210/sub-02/func/sub-02_task-cuedSGT_run-01_echo-2_bold.nii.gz?versionId=WVTirzMd.MpPNsGhkU2OYho04SgvzCeD", "https://openneuro.org/crn/datasets/ds000210/objects/MD5E-s35822114--fd2aa9e6776503ec5ff7bba1812b5f5e.nii.gz"]
+tags = ["nifti", "func", "bold", "real", "multi-echo"]
+description = "Multi-echo BOLD, echo 2 (TE 27 ms) of the run fMRIPrep's CI preprocesses (sub-02 task-cuedSGT run-01): 64x64x33x260, 3.75x3.75x3.8 mm, TR 2 s, LPS storage, slightly oblique (~0.07 rad), raw scl_slope 0, AFNI XML header extension (ecode 4, vox_offset > 7 kB). Input for optimal combination / T2* fitting (tedana-like) and per-echo resampling."
+
+[[files]]
+path = "openneuro/ds000210/sub-02/func/sub-02_task-cuedSGT_run-01_echo-3_bold.nii.gz"
+sha256 = "af5ce1cd925af072892a512ab52fa4fb47823e017ab271bea4c48f1b6e5fb50c"
+size = 33640700
+tier = "standard"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds000210/sub-02/func/sub-02_task-cuedSGT_run-01_echo-3_bold.nii.gz?versionId=9n6hzgUG91TrDk9QWMjiAGZkeE8xuQ4E", "https://openneuro.org/crn/datasets/ds000210/objects/MD5E-s33640700--07c12b729a285ac2998e885799bef2ba.nii.gz"]
+tags = ["nifti", "func", "bold", "real", "multi-echo"]
+description = "Multi-echo BOLD, echo 3 (TE 43 ms) of the run fMRIPrep's CI preprocesses (sub-02 task-cuedSGT run-01): 64x64x33x260, 3.75x3.75x3.8 mm, TR 2 s, LPS storage, slightly oblique (~0.07 rad), raw scl_slope 0, AFNI XML header extension (ecode 4, vox_offset > 7 kB). Input for optimal combination / T2* fitting (tedana-like) and per-echo resampling."
+
+[[files]]
+path = "openneuro/ds000210/sub-02/func/sub-02_task-rest_run-01_echo-1_bold.nii.gz"
+sha256 = "1f63786d3eb7eed965eb2510440975206858297e3082f79a1bfc7abbbd59852a"
+size = 64598937
+tier = "full"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds000210/sub-02/func/sub-02_task-rest_run-01_echo-1_bold.nii.gz?versionId=G9ViT4PWZxf2B13jrQjR_SyajYHQe8jn", "https://openneuro.org/crn/datasets/ds000210/objects/MD5E-s64598937--5085e3c6253a34d584183eb2c17b9946.nii.gz"]
+tags = ["nifti", "func", "bold", "real", "multi-echo"]
+description = "Multi-echo resting-state BOLD, echo 1 (TE 13.7 ms): 72x72x46x204, 3 mm isotropic, TR 3 s; a second multi-echo geometry for the full tier."
+
+[[files]]
+path = "openneuro/ds000210/sub-02/func/sub-02_task-rest_run-01_echo-2_bold.nii.gz"
+sha256 = "7d53b5db13d4e95f2c52cdf12ed9133f3a80b2d8d60af60e3e62d553c28f9ebe"
+size = 61237517
+tier = "full"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds000210/sub-02/func/sub-02_task-rest_run-01_echo-2_bold.nii.gz?versionId=oNePHNp0MCubYTwWXRuXYmFeg.I8M8AG", "https://openneuro.org/crn/datasets/ds000210/objects/MD5E-s61237517--0a28c4ba67f7b82be78fe7364975bbf7.nii.gz"]
+tags = ["nifti", "func", "bold", "real", "multi-echo"]
+description = "Multi-echo resting-state BOLD, echo 2 (TE 30 ms): 72x72x46x204, 3 mm isotropic, TR 3 s; a second multi-echo geometry for the full tier."
+
+[[files]]
+path = "openneuro/ds000210/sub-02/func/sub-02_task-rest_run-01_echo-3_bold.nii.gz"
+sha256 = "c8f68a9065dbe523d1285bd8c1a39c7fa2981431e5a1c4e9e0ce7b920fb810eb"
+size = 58439168
+tier = "full"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds000210/sub-02/func/sub-02_task-rest_run-01_echo-3_bold.nii.gz?versionId=AtpmLuvR8yDiNsljSJfhReok..fywDyx", "https://openneuro.org/crn/datasets/ds000210/objects/MD5E-s58439168--ebad1cfe241d15a3e10976285e311296.nii.gz"]
+tags = ["nifti", "func", "bold", "real", "multi-echo"]
+description = "Multi-echo resting-state BOLD, echo 3 (TE 47 ms): 72x72x46x204, 3 mm isotropic, TR 3 s; a second multi-echo geometry for the full tier."

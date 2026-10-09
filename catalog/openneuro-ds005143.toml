@@ -1,0 +1,48 @@
+# Provenance, licence and file rationale: docs/sources/openneuro-ds005143.md
+
+[collection]
+id = "openneuro-ds005143"
+title = "Spinal cord fMRI segmentation database (OpenNeuro ds005143)"
+licence = "CC0-1.0"
+source_url = "https://openneuro.org/datasets/ds005143/versions/1.3.1"
+version = "1.3.1 (git 72075f6e93cc6813701aefd187214f802146e21d)"
+citation = "Banerjee R, Kaptan M, Tinnermann A, et al. Spinal Cord fMRI Segmentation Database (Multi-subject). OpenNeuro ds005143 v1.3.1, doi:10.18112/openneuro.ds005143.v1.3.1"
+description = "A quaternion that nibabel rejects (b^2+c^2+d^2 slightly above 1)."
+
+# --- metadata ---
+[[files]]
+path = "openneuro/ds005143/dataset_description.json"
+sha256 = "7f42f534be4031d96e4808b3864b677a959bd4d3e91ff7ea4d2966826f1340d9"
+size = 4216
+tier = "smoke"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds005143/dataset_description.json?versionId=WLjc4nReZ5EqH88LaIAFa7fmye0oRFaq", "https://openneuro.org/crn/datasets/ds005143/snapshots/1.3.1/files/dataset_description.json"]
+tags = ["json"]
+description = "BIDS dataset description; its License field (CC0) is the licence evidence."
+
+# --- func ---
+[[files]]
+path = "openneuro/ds005143/sub-unfMSL03/func/sub-unfMSL03_task-rest_rec-MoCoMean_bold.nii.gz"
+sha256 = "19ae80086cee9199d1c34629606bf55aecbf6a5dbc849b24d3f66ce314047f11"
+size = 77307
+tier = "smoke"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds005143/sub-unfMSL03/func/sub-unfMSL03_task-rest_rec-MoCoMean_bold.nii.gz?versionId=mi1LRCJOWi2aPR2IHesg0p_AopSRAU8d", "https://openneuro.org/crn/datasets/ds005143/objects/SHA256E-s77307--19ae80086cee9199d1c34629606bf55aecbf6a5dbc849b24d3f66ce314047f11.nii.gz"]
+tags = ["nifti", "func", "edge-case", "real", "bold"]
+description = "Non-normalised qform quaternion (b^2+c^2+d^2 = 1 + 9.1e-7, beyond nibabel's tolerance: get_qform() raises 'w2 should be positive') while the sform (code 1) is valid; dim[0] = 4 with one volume; scaled int16; 64x64x10 spinal-cord EPI mean; 77 KB."
+
+[[files]]
+path = "openneuro/ds005143/task-rest_bold.json"
+sha256 = "00d7f6bc734fc0507a3c56625ad1e14313b1c15fa8a49fc62851bef5a1d42b84"
+size = 126
+tier = "smoke"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds005143/task-rest_bold.json?versionId=GAO8uOn3AkDbXy1uPfoz0glmgAVyqKzf", "https://openneuro.org/crn/datasets/ds005143/snapshots/1.3.1/files/task-rest_bold.json"]
+tags = ["json", "func", "bold"]
+description = "BIDS top-level sidecar inherited by sub-unfMSL03_task-rest_rec-MoCoMean_bold.nii.gz."
+
+[[files]]
+path = "openneuro/ds005143/sub-unfMSL03/func/sub-unfMSL03_task-rest_rec-MoCoMean_bold.json"
+sha256 = "212aaefa9029b99910f66eb2d07f33ab61e9744c5d85a74be69a7588abd54292"
+size = 2328
+tier = "smoke"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds005143/sub-unfMSL03/func/sub-unfMSL03_task-rest_rec-MoCoMean_bold.json?versionId=C5e8LBBkEnPPbYZd.SQgm2acINwvjkZZ", "https://openneuro.org/crn/datasets/ds005143/snapshots/1.3.1/files/sub-unfMSL03:func:sub-unfMSL03_task-rest_rec-MoCoMean_bold.json"]
+tags = ["json", "func", "bold"]
+description = "BIDS sidecar of sub-unfMSL03_task-rest_rec-MoCoMean_bold.nii.gz."

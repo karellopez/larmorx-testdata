@@ -1,0 +1,48 @@
+# Provenance, licence and file rationale: docs/sources/openneuro-ds000228.md
+
+[collection]
+id = "openneuro-ds000228"
+title = "Children and adults watching a short film (OpenNeuro ds000228)"
+licence = "CC0-1.0"
+source_url = "https://openneuro.org/datasets/ds000228/versions/1.1.1"
+version = "1.1.1 (git 11410ae3a012249a68093471c6c95aa6f4d2da41)"
+citation = "Richardson H, Lisandrelli G, Riobueno-Naylor A, Saxe R (2018). Development of the social brain from age three to twelve years. Nature Communications 9:1027. doi:10.1038/s41467-018-03399-2. Dataset: OpenNeuro ds000228 v1.1.1, doi:10.18112/openneuro.ds000228.v1.1.1"
+description = "Pediatric T1w: a 3.5-year-old's MPRAGE (small head, immature grey/white contrast)."
+
+# --- metadata ---
+[[files]]
+path = "openneuro/ds000228/dataset_description.json"
+sha256 = "cc3e7d8325eb30be31c1bb9fd6dd7229a007d070a85e93f43ae26788ff27f7bc"
+size = 1412
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds000228/objects/940a08748c32d0bc604d9b6174a56b675b27a8b8?filename=dataset_description.json", "https://openneuro.org/crn/datasets/ds000228/snapshots/1.1.1/files/dataset_description.json"]
+tags = ["json"]
+description = "BIDS dataset description; its License field (CC0) is the licence evidence."
+
+[[files]]
+path = "openneuro/ds000228/participants.tsv"
+sha256 = "4631ad64f54bea355253482471cafa258fc46a549cf98f92760c8f5df19d6a4d"
+size = 16041
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds000228/objects/4c6a181900081abf6f5bf6cb49b34e3a18e5798e?filename=participants.tsv", "https://openneuro.org/crn/datasets/ds000228/snapshots/1.1.1/files/participants.tsv"]
+tags = ["tsv"]
+description = "Participants table (Age, Gender, AgeGroup): the evidence for the subject's age."
+
+# --- anat ---
+[[files]]
+path = "openneuro/ds000228/sub-pixar008/anat/sub-pixar008_T1w.nii.gz"
+sha256 = "676a3d6f7583199a0a8f32f56be87efb1f4744da50a3d07c9d74a97953cbbe1e"
+size = 5375265
+tier = "standard"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds000228/sub-pixar008/anat/sub-pixar008_T1w.nii.gz?versionId=3DUcTfuaz52mP.368lbAlTIsJRQzBAHF", "https://openneuro.org/crn/datasets/ds000228/objects/MD5E-s5375265--17627cf418342bf4ff97388d57e968b4.nii.gz"]
+tags = ["nifti", "anat", "T1w", "real", "pediatric"]
+description = "Pediatric T1w of a 3.53-year-old girl (participants.tsv): Siemens Trio MPRAGE, 176x192x192 at 1 mm, scaled int16 (scl_slope 0.0095, scl_inter 310), strongly oblique field of view (~0.56 rad). Small head and low grey/white contrast stress brain extraction and adult-template registration."
+
+[[files]]
+path = "openneuro/ds000228/sub-pixar008/anat/sub-pixar008_T1w.json"
+sha256 = "56cff2364de69dc39b13671d8605cffe1e7933eabeb142a1f000f9e2a5514d01"
+size = 150370
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds000228/objects/1612eb599f97f08d9a794a1c27437d26e27edd4f?filename=sub-pixar008_T1w.json", "https://openneuro.org/crn/datasets/ds000228/snapshots/1.1.1/files/sub-pixar008:anat:sub-pixar008_T1w.json"]
+tags = ["json", "anat", "T1w", "pediatric"]
+description = "BIDS sidecar of sub-pixar008_T1w.nii.gz."

@@ -1,0 +1,39 @@
+# Provenance, licence and file rationale: docs/sources/openneuro-ds008719.md
+
+[collection]
+id = "openneuro-ds008719"
+title = "CIRM T1w and pCASL (OpenNeuro ds008719)"
+licence = "CC0-1.0"
+source_url = "https://openneuro.org/datasets/ds008719/versions/1.0.0"
+version = "1.0.0 (git 6877c97ef0e40c360802f595bfb0073aaedc3ec8)"
+citation = "Gauthier CJ. CIRM: high-resolution T1w and dual-echo pCASL in coronary artery disease and controls. OpenNeuro ds008719 v1.0.0, doi:10.18112/openneuro.ds008719.v1.0.0"
+description = "sform-only header with unspecified units (xyzt_units 0)."
+
+# --- metadata ---
+[[files]]
+path = "openneuro/ds008719/dataset_description.json"
+sha256 = "d76256677faf68249ee1d6f27fd4afb2ef082d4d1524c3705a11df476d6ad0fb"
+size = 496
+tier = "smoke"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds008719/dataset_description.json?versionId=yGUjhMDSvr4QzZCy4Tf_ub6zCO2QMI.X", "https://openneuro.org/crn/datasets/ds008719/snapshots/1.0.0/files/dataset_description.json"]
+tags = ["json"]
+description = "BIDS dataset description; its License field (CC0) is the licence evidence."
+
+# --- anat ---
+[[files]]
+path = "openneuro/ds008719/sub-001/anat/sub-001_T1w.nii.gz"
+sha256 = "5629c4f2350d7cc968692131b089e99e06f5c8f5251db79f9490b7d9580f01ea"
+size = 2414917
+tier = "standard"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds008719/sub-001/anat/sub-001_T1w.nii.gz?versionId=xuZ1YMRrif31sJiUjpnB9jsnF7dXX85c", "https://openneuro.org/crn/datasets/ds008719/objects/SHA256E-s2414917--5629c4f2350d7cc968692131b089e99e06f5c8f5251db79f9490b7d9580f01ea.nii.gz"]
+tags = ["nifti", "anat", "edge-case", "real", "T1w"]
+description = "xyzt_units 0 (spatial units unspecified, must be assumed mm) together with qform_code 0 / sform_code 2; int16 192x256x256."
+
+[[files]]
+path = "openneuro/ds008719/sub-001/anat/sub-001_T1w.json"
+sha256 = "21109dd74299119fdbd8f72df989b82a1640fc9369ea8992e2cb996f6838e1cf"
+size = 1851
+tier = "smoke"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds008719/sub-001/anat/sub-001_T1w.json?versionId=ZbterPkMpJHEJGRPeBK13k7HlKZ3R7td", "https://openneuro.org/crn/datasets/ds008719/snapshots/1.0.0/files/sub-001:anat:sub-001_T1w.json"]
+tags = ["json", "anat", "T1w"]
+description = "BIDS sidecar of sub-001_T1w.nii.gz."

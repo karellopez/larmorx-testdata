@@ -1,0 +1,39 @@
+# Provenance, licence and file rationale: docs/sources/openneuro-ds003763.md
+
+[collection]
+id = "openneuro-ds003763"
+title = "Interoception during aging (OpenNeuro ds003763)"
+licence = "CC0-1.0"
+source_url = "https://openneuro.org/datasets/ds003763/versions/1.0.5"
+version = "1.0.5 (git db103488b6118e6331c650e15fb77e0d43c9e0b0)"
+citation = "Dobrushina OR, Arina GA, Dobrynina LA, et al. (2021). Sensory integration in interoception: Interplay between top-down and bottom-up processing. Cortex. doi:10.1016/j.cortex.2021.08.009. Dataset: OpenNeuro ds003763 v1.0.5, doi:10.18112/openneuro.ds003763.v1.0.5"
+description = "A truncated gzip stream as published (negative test)."
+
+# --- metadata ---
+[[files]]
+path = "openneuro/ds003763/dataset_description.json"
+sha256 = "bd5bb2e673730c65b4f9b934b5bea4d5241cbd5d903c3c4f5434df9186dbe10e"
+size = 2119
+tier = "smoke"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds003763/dataset_description.json?versionId=iRpEWpp0OJhKGOJ.0tsekmvu9MtLU4Gg", "https://openneuro.org/crn/datasets/ds003763/snapshots/1.0.5/files/dataset_description.json"]
+tags = ["json"]
+description = "BIDS dataset description; its License field (CC0) is the licence evidence."
+
+# --- func ---
+[[files]]
+path = "openneuro/ds003763/sub-16111/func/sub-16111_task-heart_bold.nii.gz"
+sha256 = "e7f4018d453b8ba0b09fd7a2b74f0f4c561fae823d2ca3e6ca0170816a6f9919"
+size = 65536
+tier = "smoke"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds003763/sub-16111/func/sub-16111_task-heart_bold.nii.gz?versionId=pTb0QM2GSTPxBTfpi1aYP.iAMJCVB6DS", "https://openneuro.org/crn/datasets/ds003763/objects/MD5E-s65536--26a0b6419062d6bd2571f4ecccfacac0.nii.gz"]
+tags = ["nifti", "func", "bold", "malformed", "real"]
+description = "CORRUPT as published: exactly 65,536 bytes of a gzip stream with no end (decompresses to ~165 KB of a declared 64x64x36x259 int32 series). The header itself is readable (int32; qform and sform translations differ by 25 mm). Negative test for truncated .nii.gz."
+
+[[files]]
+path = "openneuro/ds003763/sub-16111/func/sub-16111_task-heart_bold.json"
+sha256 = "fdd3ad57672d75ea16e4c745c0dd80287fb9d67e392b245498101f25fb13fd24"
+size = 2038
+tier = "smoke"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds003763/sub-16110/func/sub-16110_task-heart_bold.json?versionId=qYmUtQaCS3ZRHtayd_bTdp4Lt8KO6uL5", "https://openneuro.org/crn/datasets/ds003763/snapshots/1.0.5/files/sub-16111:func:sub-16111_task-heart_bold.json"]
+tags = ["json", "func", "bold"]
+description = "BIDS sidecar of sub-16111_task-heart_bold.nii.gz."

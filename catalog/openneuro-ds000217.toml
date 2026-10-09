@@ -1,0 +1,39 @@
+# Provenance, licence and file rationale: docs/sources/openneuro-ds000217.md
+
+[collection]
+id = "openneuro-ds000217"
+title = "Route Learning (OpenNeuro ds000217)"
+licence = "CC0-1.0"
+source_url = "https://openneuro.org/datasets/ds000217/versions/1.0.0"
+version = "1.0.0 (git 50899e92375c0e990048125f6d84124bb676fd6b)"
+citation = "Chanales AJH, Oza A, Favila SE, Kuhl BA. Route Learning. OpenNeuro ds000217 v1.0.0, doi:10.18112/openneuro.ds000217.v1.0.0 (related preprint: http://biorxiv.org/content/early/2017/01/10/099226)"
+description = "qform-only headers (sform_code 0) in sagittal PIR and PLS storage orders."
+
+# --- metadata ---
+[[files]]
+path = "openneuro/ds000217/dataset_description.json"
+sha256 = "7a7b8b58fd45568019297d68fd6d64bb92fc2cd90221ed5a7a9a12b8343f434c"
+size = 791
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds000217/objects/503a6c95e212a31107794fadf14fbdaf7deff196?filename=dataset_description.json", "https://openneuro.org/crn/datasets/ds000217/snapshots/1.0.0/files/dataset_description.json"]
+tags = ["json"]
+description = "BIDS dataset description; its License field (CC0) is the licence evidence."
+
+# --- anat ---
+[[files]]
+path = "openneuro/ds000217/sub-Exp1s08/anat/sub-Exp1s08_T1w.nii.gz"
+sha256 = "f21ff621d72eab2248c3f462e111bdf42fd8d6b8ee9e0ea45ca114b9be1f8a1e"
+size = 6730903
+tier = "standard"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds000217/sub-Exp1s08/anat/sub-Exp1s08_T1w.nii.gz?versionId=27WudqG24bilNXOv.2KffRqzXw8UVQpv", "https://openneuro.org/crn/datasets/ds000217/objects/MD5E-s6730903--3dfddc70e5a2ded1e0e821a0ba7868e8.nii.gz"]
+tags = ["nifti", "anat", "edge-case", "real", "T1w"]
+description = "sform_code 0 with qform_code 1 (geometry only in the quaternion), sagittal PIR storage, scaled int16 (scl_slope 0.0114, scl_inter 372.5), xyzt_units 18 (mm + ms): the classic 'qform only' real T1w."
+
+[[files]]
+path = "openneuro/ds000217/sub-Exp2s01/anat/sub-Exp2s01_inplaneT1.nii.gz"
+sha256 = "1594b543aaef0fbb3db6fa039788437cf984c255669a37458f967dee00de10cd"
+size = 938982
+tier = "smoke"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds000217/sub-Exp2s01/anat/sub-Exp2s01_inplaneT1.nii.gz?versionId=2yqN3FTIm2iE7hPnctpxg683A1B7vL2F", "https://openneuro.org/crn/datasets/ds000217/objects/MD5E-s938982--395a9b60b54a169f5046bf35a9997b6a.nii.gz"]
+tags = ["nifti", "anat", "edge-case", "real", "inplaneT1"]
+description = "Small in-plane T1 (0.9 MB): sform_code 0, PLS storage, float32, oblique (~0.30 rad), xyzt_units 18 (millimetres + milliseconds)."

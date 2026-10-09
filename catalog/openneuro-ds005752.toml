@@ -1,0 +1,122 @@
+# Provenance, licence and file rationale: docs/sources/openneuro-ds005752.md
+
+[collection]
+id = "openneuro-ds005752"
+title = "NIMH Healthy Research Volunteer Dataset (OpenNeuro ds005752)"
+licence = "CC0-1.0"
+source_url = "https://openneuro.org/datasets/ds005752/versions/2.1.0"
+version = "2.1.0 (git f6c800b5f9fb5990683c86d278cb3e944c93f8b0)"
+citation = "Nugent AC, Thomas AG, Mahoney M, Gibbons A, Smith JT, Charles AJ, Shaw JS, Stout JD, Namyst AM, Basavaraj A, Earl E, Riddle T, Snow J, Japee S, Pavletic AJ, Sinclair S, Roopchansingh V, Bandettini PA, Chung J (2022). The NIMH intramural healthy volunteer dataset: A comprehensive MEG, MRI, and behavioral resource. Scientific Data 9:518. doi:10.1038/s41597-022-01623-9. Dataset: OpenNeuro ds005752 v2.1.0, doi:10.18112/openneuro.ds005752.v2.1.0"
+description = "GE DISCOVERY MR750 session with a scanner-reconstructed direct B0 fieldmap (Hz) and magnitude, the resting-state BOLD it was acquired for, a reversed-blip EPI run, and an IR-FSPGR T1w."
+
+# --- metadata ---
+[[files]]
+path = "openneuro/ds005752/dataset_description.json"
+sha256 = "a5cfedf67d0d01166d4321b0cfa6bf0966aa122caa8a459a8c14e11f0ab4a052"
+size = 2366
+tier = "smoke"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds005752/dataset_description.json?versionId=b243rDFWd6I3CIY7jQmkvTWUJMcitYFP", "https://openneuro.org/crn/datasets/ds005752/snapshots/2.1.0/files/dataset_description.json"]
+tags = ["json"]
+description = "BIDS dataset description; License 'CC0'."
+
+[[files]]
+path = "openneuro/ds005752/LICENSE"
+sha256 = "6d489af6292662d9e36d34ce49423784984a5f6e41d7b58f49b01264df59fa03"
+size = 7047
+tier = "smoke"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds005752/LICENSE?versionId=NlryxKQGgt8UH1HgOXPFk1VOu2M.tiTj", "https://openneuro.org/crn/datasets/ds005752/snapshots/2.1.0/files/LICENSE"]
+tags = ["text"]
+description = "CC0 1.0 Universal legal code shipped with the dataset (licence evidence)."
+
+# --- fmap ---
+[[files]]
+path = "openneuro/ds005752/sub-ON01016/ses-01/fmap/sub-ON01016_ses-01_acq-bold_fieldmap.nii.gz"
+sha256 = "4544106c3aebe483c9300b69f4dd88d56e98db9d532814b663f01db1adc6488f"
+size = 249033
+tier = "smoke"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds005752/sub-ON01016/ses-01/fmap/sub-ON01016_ses-01_acq-bold_fieldmap.nii.gz?versionId=vcb6nwlWm2Fq4LlrYKMSrzZ.KfOGZjXr", "https://openneuro.org/crn/datasets/ds005752/objects/SHA256E-s249033--4544106c3aebe483c9300b69f4dd88d56e98db9d532814b663f01db1adc6488f.nii.gz"]
+tags = ["nifti", "fmap", "fieldmap", "real"]
+description = "Direct B0 fieldmap in Hz reconstructed by the GE scanner (product 'B0rf' sequence, ImageType FIELDMAPHZ, converted by dcm2niix; no FSL involvement): 64x64x48 int16, values -217..217 Hz with an unmasked noisy background, on exactly the BOLD grid. The 'fieldmap' (direct) SDC case missing from ds001600."
+
+[[files]]
+path = "openneuro/ds005752/sub-ON01016/ses-01/fmap/sub-ON01016_ses-01_acq-bold_fieldmap.json"
+sha256 = "783eda358368a9063ac9e017412fbad5c5ced4961b5ad0fef94c6bac03d1aa01"
+size = 1686
+tier = "smoke"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds005752/sub-ON01016/ses-01/fmap/sub-ON01016_ses-01_acq-bold_fieldmap.json?versionId=P5UXRA.bu9DyrLGmeDdQVWLaWe8AEePJ", "https://openneuro.org/crn/datasets/ds005752/snapshots/2.1.0/files/sub-ON01016:ses-01:fmap:sub-ON01016_ses-01_acq-bold_fieldmap.json"]
+tags = ["json", "fmap", "fieldmap"]
+description = "Fieldmap sidecar: Units 'Hz', EchoTime; real-world gap: no IntendedFor, B0FieldIdentifier or B0FieldSource, so the link to the rest run is implicit (acq-bold label, same session)."
+
+[[files]]
+path = "openneuro/ds005752/sub-ON01016/ses-01/fmap/sub-ON01016_ses-01_acq-bold_magnitude.nii.gz"
+sha256 = "18416941f8e31827b0f225d55780a430ef9d9146908f59d3ebaeb28ee9724572"
+size = 203742
+tier = "smoke"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds005752/sub-ON01016/ses-01/fmap/sub-ON01016_ses-01_acq-bold_magnitude.nii.gz?versionId=FEdZzk3UYL5UgLGlbV6UpQtWRlZmB7uX", "https://openneuro.org/crn/datasets/ds005752/objects/SHA256E-s203742--18416941f8e31827b0f225d55780a430ef9d9146908f59d3ebaeb28ee9724572.nii.gz"]
+tags = ["nifti", "fmap", "magnitude", "real"]
+description = "Magnitude image of the GE B0 map (same grid), used to register the fieldmap and build its mask."
+
+[[files]]
+path = "openneuro/ds005752/sub-ON01016/ses-01/fmap/sub-ON01016_ses-01_acq-bold_magnitude.json"
+sha256 = "af41a6b06829328fa511802d0bd68b01578e4cef212a09e14d3f45e696f3e10f"
+size = 1606
+tier = "smoke"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds005752/sub-ON01016/ses-01/fmap/sub-ON01016_ses-01_acq-bold_magnitude.json?versionId=RQ7Lrp24m45BFXz5iUh2qhSH5Y.WR26I", "https://openneuro.org/crn/datasets/ds005752/snapshots/2.1.0/files/sub-ON01016:ses-01:fmap:sub-ON01016_ses-01_acq-bold_magnitude.json"]
+tags = ["json", "fmap", "magnitude"]
+description = "Sidecar of the fieldmap magnitude."
+
+# --- func ---
+[[files]]
+path = "openneuro/ds005752/sub-ON01016/ses-01/func/sub-ON01016_ses-01_task-rest_dir-forward_bold.nii.gz"
+sha256 = "df773ec62c14fdb14c09a2379a50e788bddc6cb583c211bfccb5fb669c67b7af"
+size = 50549507
+tier = "standard"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds005752/sub-ON01016/ses-01/func/sub-ON01016_ses-01_task-rest_dir-forward_bold.nii.gz?versionId=C8rPyXjs0muTkjv.1h7Cwt7vbQ_nLR8j", "https://openneuro.org/crn/datasets/ds005752/objects/SHA256E-s50549507--df773ec62c14fdb14c09a2379a50e788bddc6cb583c211bfccb5fb669c67b7af.nii.gz"]
+tags = ["nifti", "func", "bold", "real"]
+description = "GE resting-state BOLD (64x64x48x200, 3.44x3.44x3.4 mm, TR 3 s, LAS) on the fieldmap grid: the run the B0 map is for; a GE (non-Siemens) EPI."
+
+[[files]]
+path = "openneuro/ds005752/sub-ON01016/ses-01/func/sub-ON01016_ses-01_task-rest_dir-forward_bold.json"
+sha256 = "33100ac0dfeef39f1784fa257e83fd4a3d5665920cb4ab6c1cc409db621530d1"
+size = 2534
+tier = "smoke"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds005752/sub-ON01016/ses-01/func/sub-ON01016_ses-01_task-rest_dir-forward_bold.json?versionId=n2eta43aJp96zTYt46GBmnIZTuLAatAt", "https://openneuro.org/crn/datasets/ds005752/snapshots/2.1.0/files/sub-ON01016:ses-01:func:sub-ON01016_ses-01_task-rest_dir-forward_bold.json"]
+tags = ["json", "func", "bold"]
+description = "BOLD sidecar: PhaseEncodingDirection j, TotalReadoutTime, EffectiveEchoSpacing, SliceTiming and the GE-specific PhaseEncodingPolarityGE 'Flipped'."
+
+[[files]]
+path = "openneuro/ds005752/sub-ON01016/ses-01/func/sub-ON01016_ses-01_task-rest_dir-reverse_bold.nii.gz"
+sha256 = "9bf47ea1225cab894d234c9fe28fbc151ba343eac0bc50624f60a3cbc8f58ad2"
+size = 2525946
+tier = "standard"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds005752/sub-ON01016/ses-01/func/sub-ON01016_ses-01_task-rest_dir-reverse_bold.nii.gz?versionId=0hZOkSVJOeUnJzeuleM5dB6oQa57I6FW", "https://openneuro.org/crn/datasets/ds005752/objects/SHA256E-s2525946--9bf47ea1225cab894d234c9fe28fbc151ba343eac0bc50624f60a3cbc8f58ad2.nii.gz"]
+tags = ["nifti", "func", "bold", "real", "edge-case"]
+description = "10-volume reversed-blip EPI acquired as a BOLD run. Upstream metadata quirk: its sidecar declares the same PhaseEncodingDirection/PhaseEncodingPolarityGE as the forward run (dcm2niix did not record the GE blip reversal), so metadata alone cannot tell the two polarities apart."
+
+[[files]]
+path = "openneuro/ds005752/sub-ON01016/ses-01/func/sub-ON01016_ses-01_task-rest_dir-reverse_bold.json"
+sha256 = "150ebc5b3dbd98bc2d6581338d716c60877b45943e50f96ff4d8330fe51ed93a"
+size = 2534
+tier = "smoke"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds005752/sub-ON01016/ses-01/func/sub-ON01016_ses-01_task-rest_dir-reverse_bold.json?versionId=mRTGHp7qlhIt7Ta2F0JLX4kBHWKvaqW_", "https://openneuro.org/crn/datasets/ds005752/snapshots/2.1.0/files/sub-ON01016:ses-01:func:sub-ON01016_ses-01_task-rest_dir-reverse_bold.json"]
+tags = ["json", "func", "bold", "edge-case"]
+description = "Sidecar of the reversed-blip run (identical phase-encoding fields to the forward run)."
+
+# --- anat ---
+[[files]]
+path = "openneuro/ds005752/sub-ON01016/ses-01/anat/sub-ON01016_ses-01_acq-FSPGR_rec-SCIC_T1w.nii.gz"
+sha256 = "5d83e1162d2b7ca0bb6f36542433a5ab9b32444772524b4c847ed77bb6585040"
+size = 6485138
+tier = "standard"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds005752/sub-ON01016/ses-01/anat/sub-ON01016_ses-01_acq-FSPGR_rec-SCIC_T1w.nii.gz?versionId=CT9VRuQuSKE6PCv8a7wFFavrTQwko97k", "https://openneuro.org/crn/datasets/ds005752/objects/SHA256E-s6485138--5d83e1162d2b7ca0bb6f36542433a5ab9b32444772524b4c847ed77bb6585040.nii.gz"]
+tags = ["nifti", "anat", "T1w", "real"]
+description = "GE IR-FSPGR T1w with SCIC intensity correction (196x256x256 at 1.2x1.05x1.05 mm, RAS, xyzt_units mm only, AFNI header extension ecode 4): a GE anatomical contrast, different from the Siemens MPRAGEs elsewhere in the set."
+
+[[files]]
+path = "openneuro/ds005752/sub-ON01016/ses-01/anat/sub-ON01016_ses-01_acq-FSPGR_rec-SCIC_T1w.json"
+sha256 = "856eb5a7d2d64b1f8b4ff43f25b94ca8f820708f9a37d92be5a88f896cc9aa8a"
+size = 1628
+tier = "smoke"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds005752/sub-ON01016/ses-01/anat/sub-ON01016_ses-01_acq-FSPGR_rec-SCIC_T1w.json?versionId=nmY8hwwxHU30HXtWKmKTLjcFRytJvcYc", "https://openneuro.org/crn/datasets/ds005752/snapshots/2.1.0/files/sub-ON01016:ses-01:anat:sub-ON01016_ses-01_acq-FSPGR_rec-SCIC_T1w.json"]
+tags = ["json", "anat", "T1w"]
+description = "Sidecar of the T1w (GE DISCOVERY MR750, InversionTime)."

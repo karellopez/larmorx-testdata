@@ -1,0 +1,30 @@
+# Provenance, licence and file rationale: docs/sources/openneuro-ds002711.md
+
+[collection]
+id = "openneuro-ds002711"
+title = "Smiley (OpenNeuro ds002711)"
+licence = "CC0-1.0"
+source_url = "https://openneuro.org/datasets/ds002711/versions/1.1.0"
+version = "1.1.0 (git 39b77c979b99597d5b7c2b161cf414e3eac8a74d)"
+citation = "Chatzichristos C, Morante M, Andreadis N, Kofidis E, Kopsinis Y, Theodoridis S (2020). Emojis influence autobiographical memory retrieval from reading words: An fMRI-based study. PLoS One. Dataset: OpenNeuro ds002711 v1.1.0, doi:10.18112/openneuro.ds002711.v1.1.0"
+description = "Uncompressed GE FLAIR with qform-only geometry."
+
+# --- metadata ---
+[[files]]
+path = "openneuro/ds002711/dataset_description.json"
+sha256 = "daf88dc8ca7961702c5c50e94711963f9060338e0d279725468360b022006623"
+size = 1352
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds002711/objects/50b2e239cab047b8d64caa320828ca426bb8be4a?filename=dataset_description.json", "https://openneuro.org/crn/datasets/ds002711/snapshots/1.1.0/files/dataset_description.json"]
+tags = ["json"]
+description = "BIDS dataset description; its License field (CC0) is the licence evidence."
+
+# --- anat ---
+[[files]]
+path = "openneuro/ds002711/sub-14/anat/sub-14_T2w.nii"
+sha256 = "73e1f11b66300ce940ad41dce4aac83da14e0e73aa737a95d0db48fc4f63b4eb"
+size = 15728992
+tier = "standard"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds002711/sub-14/anat/sub-14_T2w.nii?versionId=.1kSwVwgCBeWYR3Y5OkHJ2kUmxjQFuiJ", "https://openneuro.org/crn/datasets/ds002711/objects/MD5E-s15728992--ef47c5344785846695ec689b7bbdb936.nii"]
+tags = ["nifti", "anat", "edge-case", "real", "T2w"]
+description = "Uncompressed .nii from a GE scanner ('T2 FLAIR_FS ARC 3mm', 512x512x30), sform_code 0 (qform only), slightly oblique (~0.07 rad)."

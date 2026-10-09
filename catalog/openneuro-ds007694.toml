@@ -1,0 +1,39 @@
+# Provenance, licence and file rationale: docs/sources/openneuro-ds007694.md
+
+[collection]
+id = "openneuro-ds007694"
+title = "GRACE (OpenNeuro ds007694)"
+licence = "CC0-1.0"
+source_url = "https://openneuro.org/datasets/ds007694/versions/1.0.2"
+version = "1.0.2 (git 1bc66312c2e8996e25102873d3942f75b1aed966)"
+citation = "Iseli GC, Coynel D, Schmidt A. GRACE. OpenNeuro ds007694 v1.0.2, doi:10.18112/openneuro.ds007694.v1.0.2. Original publication: doi:10.1016/j.bpsgos.2025.100567"
+description = "A 4.7 KB NIfTI-2 with complex64 data."
+
+# --- metadata ---
+[[files]]
+path = "openneuro/ds007694/dataset_description.json"
+sha256 = "60ee24d83f1e26490a1161a37d3ab63622d613c6e7ae1c6000d625e21537f966"
+size = 794
+tier = "smoke"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds007694/dataset_description.json?versionId=470TJCR2hEd1GRjuEFUeRR_uL3KrYg5I", "https://openneuro.org/crn/datasets/ds007694/snapshots/1.0.2/files/dataset_description.json"]
+tags = ["json"]
+description = "BIDS dataset description; its License field (CC0) is the licence evidence."
+
+# --- mrs ---
+[[files]]
+path = "openneuro/ds007694/sub-GRACE101/mrs/sub-GRACE101_mrsref.nii.gz"
+sha256 = "7360dd23a7c268f503fe98f0e03ce43d92837c221c07440ec13d475f4bf6c6da"
+size = 4737
+tier = "smoke"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds007694/sub-GRACE101/mrs/sub-GRACE101_mrsref.nii.gz?versionId=7hpVWUI6GlvFkpFH_DuGpSLtG.NetuY7", "https://openneuro.org/crn/datasets/ds007694/objects/SHA256E-s4737--7360dd23a7c268f503fe98f0e03ce43d92837c221c07440ec13d475f4bf6c6da.nii.gz"]
+tags = ["nifti", "mrs", "edge-case", "real"]
+description = "Single-voxel NIfTI-MRS: NIfTI-2, complex64, 1x1x1x512 (spectral axis with pixdim[4] = 0.001 s dwell time), ecode 44 extension, oblique RPI; only 4.7 KB."
+
+[[files]]
+path = "openneuro/ds007694/sub-GRACE101/mrs/sub-GRACE101_mrsref.json"
+sha256 = "f08b327e8e412268e0d2a160cf8d5f7811635fe7a141f61ee1a43aff8e244373"
+size = 914
+tier = "smoke"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds007694/sub-GRACE101/mrs/sub-GRACE101_mrsref.json?versionId=Dx00f.pC1uW56_2zkrffEpMcWFcy4TgU", "https://openneuro.org/crn/datasets/ds007694/snapshots/1.0.2/files/sub-GRACE101:mrs:sub-GRACE101_mrsref.json"]
+tags = ["json", "mrs"]
+description = "BIDS sidecar of sub-GRACE101_mrsref.nii.gz."

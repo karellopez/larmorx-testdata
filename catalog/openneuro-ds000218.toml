@@ -1,0 +1,39 @@
+# Provenance, licence and file rationale: docs/sources/openneuro-ds000218.md
+
+[collection]
+id = "openneuro-ds000218"
+title = "Flavour Pleasantness (OpenNeuro ds000218)"
+licence = "CC0-1.0"
+source_url = "https://openneuro.org/datasets/ds000218/versions/00002"
+version = "00002 (git 94ba03afa8c9baf650c9244616ff386720b3d90f)"
+citation = "Dalenberg JR, Weitkamp L, Renken RJ, Nanetti L, ter Horst GJ. Flavour Pleasantness (Oral Nutritional Supplements). OpenNeuro ds000218 (OpenfMRI), snapshot 00002."
+description = "qform and sform both valid (codes 1/1) but describing different orientations."
+
+# --- metadata ---
+[[files]]
+path = "openneuro/ds000218/dataset_description.json"
+sha256 = "1dc13128a6c39912f3e5066f3aa6f61cc9b14b78f507839599cb4d6d1a4f7d07"
+size = 332
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds000218/objects/885660801b75e03dff9b0735d58ce7f23b7cb03b?filename=dataset_description.json", "https://openneuro.org/crn/datasets/ds000218/snapshots/00002/files/dataset_description.json"]
+tags = ["json"]
+description = "BIDS dataset description; its License field (CC0) is the licence evidence."
+
+# --- anat ---
+[[files]]
+path = "openneuro/ds000218/sub-22/anat/sub-22_T1w.nii.gz"
+sha256 = "dea53c64c39d755915af1312132b80470a258914645163ec2de65f1cb1fc33a9"
+size = 5113659
+tier = "standard"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds000218/sub-22/anat/sub-22_T1w.nii.gz?versionId=h_zGGWJt9_cqy0Xu1Lkw_BBHzwwkMmCF", "https://openneuro.org/crn/datasets/ds000218/objects/MD5E-s5113659--dd38d0a4f7a495ef81cbe1d1e7bb6bca.nii.gz"]
+tags = ["nifti", "anat", "edge-case", "real", "T1w"]
+description = "qform_code 1 and sform_code 1 that DISAGREE: the qform reads ASL, the sform LAS (same translation, permuted rotation columns); float32, oblique (~0.16 rad). A reader preferring the qform sees a different anatomy orientation than one preferring the sform."
+
+[[files]]
+path = "openneuro/ds000218/sub-22/anat/sub-22_T1w.json"
+sha256 = "0e04248069315496de6d0d7ce71665290b6ba9df641629fde7da8f04dacff0fa"
+size = 211
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds000218/objects/05451b6df80c4ae5c680d1c127ba4e98a8f2fb0e?filename=sub-22_T1w.json", "https://openneuro.org/crn/datasets/ds000218/snapshots/00002/files/sub-22:anat:sub-22_T1w.json"]
+tags = ["json", "anat", "T1w"]
+description = "BIDS sidecar of sub-22_T1w.nii.gz."

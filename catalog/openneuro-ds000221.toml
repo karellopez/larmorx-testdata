@@ -1,0 +1,30 @@
+# Provenance, licence and file rationale: docs/sources/openneuro-ds000221.md
+
+[collection]
+id = "openneuro-ds000221"
+title = "MPI-Leipzig Mind-Brain-Body (OpenNeuro ds000221)"
+licence = "CC0-1.0"
+source_url = "https://openneuro.org/datasets/ds000221/versions/1.0.0"
+version = "1.0.0 (git 7b2df1b81bdb37486a700fc99476e75a8c547284)"
+citation = "Babayan A, et al. (2019). A mind-brain-body dataset of MRI, EEG, cognition, emotion, and peripheral physiology in young and old adults. Scientific Data 6:180308. doi:10.1038/sdata.2018.308. Dataset: OpenNeuro ds000221 v1.0.0, doi:10.18112/openneuro.ds000221.v1.0.0"
+description = "A tiny big-endian, sform-less uint8 mask."
+
+# --- metadata ---
+[[files]]
+path = "openneuro/ds000221/dataset_description.json"
+sha256 = "b4ed97b7853e8fec338691fefea0783cc2e994dfae22d3e72af67fe5eb0d6169"
+size = 1241
+tier = "smoke"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds000221/dataset_description.json?versionId=mH56Pok3CbJbcEaJHc_WSGjXs1Ev240h", "https://openneuro.org/crn/datasets/ds000221/snapshots/1.0.0/files/dataset_description.json"]
+tags = ["json"]
+description = "BIDS dataset description; its License field (CC0) is the licence evidence."
+
+# --- anat ---
+[[files]]
+path = "openneuro/ds000221/sub-010139/ses-02/anat/sub-010139_ses-02_acq-mp2rage_defacemask.nii.gz"
+sha256 = "7b2667d2233fa39763231d363496660fc6a8155c30205a5b1ffde609c48d02b9"
+size = 19054
+tier = "smoke"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds000221/sub-010139/ses-02/anat/sub-010139_ses-02_acq-mp2rage_defacemask.nii.gz?versionId=8191P.ToRYbfdt6YC2mqQ.H7bEdG5toq", "https://openneuro.org/crn/datasets/ds000221/objects/MD5E-s19054--f319e536627dddfe4d07966b2033db27.nii.gz"]
+tags = ["nifti", "anat", "edge-case", "real", "mask"]
+description = "19 KB defacing mask with a BIG-endian header (uint8 data, so only header byte order matters), sform_code 0: the smallest real big-endian file in the set."

@@ -1,0 +1,30 @@
+# Provenance, licence and file rationale: docs/sources/openneuro-ds002169.md
+
+[collection]
+id = "openneuro-ds002169"
+title = "CCD (OpenNeuro ds002169)"
+licence = "CC0-1.0"
+source_url = "https://openneuro.org/datasets/ds002169/versions/1.0.0"
+version = "1.0.0 (git 52bd4a5bdc87af9d1ca056e2e63824eac72a5283)"
+citation = "Jiang J, Wang S-F, Guo W, Fernandez C, Wagner AD. CCD. OpenNeuro ds002169 v1.0.0, doi:10.18112/openneuro.ds002169.v1.0.0"
+description = "IPL storage orientation (first axis inferior)."
+
+# --- metadata ---
+[[files]]
+path = "openneuro/ds002169/dataset_description.json"
+sha256 = "3f0d7aea9e1ec63f900642429c8579b28f7288325acc8307f4ea2937dda53bd2"
+size = 375
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds002169/objects/10af0c17274b1ec3e79711587d3de8f11518e266?filename=dataset_description.json", "https://openneuro.org/crn/datasets/ds002169/snapshots/1.0.0/files/dataset_description.json"]
+tags = ["json"]
+description = "BIDS dataset description; its License field (CC0) is the licence evidence."
+
+# --- anat ---
+[[files]]
+path = "openneuro/ds002169/sub-01/anat/sub-01_T1w.nii.gz"
+sha256 = "8e7b6238694b825507fb97d91807fff2cb7816a40430d0036cc59343a738e459"
+size = 12470062
+tier = "standard"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds002169/sub-01/anat/sub-01_T1w.nii.gz?versionId=rgYexZf2hBjPMwkn7vEwOgwcwZI1OzyW", "https://openneuro.org/crn/datasets/ds002169/objects/MD5E-s12470062--557a250f5a3cb022260f57cfaedcd05f.nii.gz"]
+tags = ["nifti", "anat", "edge-case", "real", "T1w"]
+description = "IPL storage orientation (first voxel axis points inferior: axial slices stacked along axis 0), unscaled int16, AFNI header extension (ecode 4)."

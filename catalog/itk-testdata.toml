@@ -1,0 +1,261 @@
+# Provenance, licence and file rationale: docs/sources/itk-testdata.md
+# Files are content-addressed: each URL ends in the IPFS CIDv1 (raw, sha2-256) whose digest equals the sha256 below.
+
+[collection]
+id = "itk-testdata"
+title = "ITK test data for NIfTI/Analyze I/O (ITK v5.4.7)"
+licence = "Apache-2.0"
+source_url = "https://github.com/InsightSoftwareConsortium/ITK/tree/v5.4.7/Testing/Data/Input"
+version = "v5.4.7 (tag commit 4c49df934c316ff87dbbd971b89e63df6bbd1836); files addressed by the IPFS CIDs in the .cid content links"
+citation = "McCormick M, Liu X, Jomier J, Marion C, Ibanez L. ITK: enabling reproducible research and open science. Front Neuroinform 8:13 (2014). doi:10.3389/fninf.2014.00013. Insight Toolkit v5.4.7, https://itk.org"
+description = "Inputs of ITK's NIfTI/Analyze ImageIO tests (the ITK version ANTs 2.6 builds against): Analyze .hdr/.img pairs in both byte orders, gzip-compressed .img.gz pairs, qform/sform code combinations, non-orthogonal sforms, unit codes, scaled uint8, tiny voxels and the r16/r64 2D registration pair."
+
+# --- analyze-pairs ---
+[[files]]
+path = "itk/Testing/Data/Input/LittleEndian.hdr"
+sha256 = "f0583f139a9b821fc820d9f0c107fe71d3b3d5e81073d287195f307f9809a9a4"
+size = 348
+tier = "smoke"
+urls = ["https://insightsoftwareconsortium.github.io/ITKTestingData/CID/bafkreihqla7rhgu3qip4qigz6daqp7tr2oz5l2aqopjiogk7gb7zqcnjuq", "https://ipfs.filebase.io/ipfs/bafkreihqla7rhgu3qip4qigz6daqp7tr2oz5l2aqopjiogk7gb7zqcnjuq", "https://gateway.pinata.cloud/ipfs/bafkreihqla7rhgu3qip4qigz6daqp7tr2oz5l2aqopjiogk7gb7zqcnjuq"]
+tags = ["analyze"]
+description = "Analyze 7.5 pair: 6x6x8 float32 phantom (values 16-240), 1 mm, LAS, little-endian; header of the uncompressed pair LittleEndian.hdr/.img."
+
+[[files]]
+path = "itk/Testing/Data/Input/LittleEndian.img"
+sha256 = "426ce81a8858a5514e16794667dbd1c2252c6a7eaec8add30fe2b93c14ca3ec8"
+size = 1152
+tier = "smoke"
+urls = ["https://insightsoftwareconsortium.github.io/ITKTestingData/CID/bafkreiccntubvccyuviu4ftzizt5xuoceuwgu7vozcw5gd7cxe6bjsr6za", "https://ipfs.filebase.io/ipfs/bafkreiccntubvccyuviu4ftzizt5xuoceuwgu7vozcw5gd7cxe6bjsr6za", "https://gateway.pinata.cloud/ipfs/bafkreiccntubvccyuviu4ftzizt5xuoceuwgu7vozcw5gd7cxe6bjsr6za"]
+tags = ["analyze", "pair-data"]
+description = "Image file (raw float32 LE voxels) of the LittleEndian pair."
+
+[[files]]
+path = "itk/Testing/Data/Input/BigEndian.hdr"
+sha256 = "cacffcf38fe36a10032b4be3f74c843fc0ccf8508bd620b7db78a383587c2375"
+size = 348
+tier = "smoke"
+urls = ["https://insightsoftwareconsortium.github.io/ITKTestingData/CID/bafkreigkz76phd7dniiagk2l4p3uzbb7ydgpquel2yqlpw3yuobvq7bdou", "https://ipfs.filebase.io/ipfs/bafkreigkz76phd7dniiagk2l4p3uzbb7ydgpquel2yqlpw3yuobvq7bdou", "https://gateway.pinata.cloud/ipfs/bafkreigkz76phd7dniiagk2l4p3uzbb7ydgpquel2yqlpw3yuobvq7bdou"]
+tags = ["analyze"]
+description = "Analyze 7.5 pair: 6x6x8 float32 phantom (values 16-240), 1 mm, LAS, BIG-endian; header of the uncompressed pair BigEndian.hdr/.img (same voxel values as LittleEndian)."
+
+[[files]]
+path = "itk/Testing/Data/Input/BigEndian.img"
+sha256 = "3ea833a97c3a13f2ccadd2dfd8ac0eba5e894ce8a12f0b61235ccd1713d32596"
+size = 1152
+tier = "smoke"
+urls = ["https://insightsoftwareconsortium.github.io/ITKTestingData/CID/bafkreib6vaz2s7b2cpzmzlos37mkydv2l2euz2fbf4fwci24zulrhuzfsy", "https://ipfs.filebase.io/ipfs/bafkreib6vaz2s7b2cpzmzlos37mkydv2l2euz2fbf4fwci24zulrhuzfsy", "https://gateway.pinata.cloud/ipfs/bafkreib6vaz2s7b2cpzmzlos37mkydv2l2euz2fbf4fwci24zulrhuzfsy"]
+tags = ["analyze", "pair-data"]
+description = "Image file (raw float32 BE voxels) of the BigEndian pair."
+
+# --- analyze-pairs-gz ---
+[[files]]
+path = "itk/Testing/Data/Input/LittleEndianZ.hdr"
+sha256 = "f0583f139a9b821fc820d9f0c107fe71d3b3d5e81073d287195f307f9809a9a4"
+size = 348
+tier = "smoke"
+urls = ["https://insightsoftwareconsortium.github.io/ITKTestingData/CID/bafkreihqla7rhgu3qip4qigz6daqp7tr2oz5l2aqopjiogk7gb7zqcnjuq", "https://ipfs.filebase.io/ipfs/bafkreihqla7rhgu3qip4qigz6daqp7tr2oz5l2aqopjiogk7gb7zqcnjuq", "https://gateway.pinata.cloud/ipfs/bafkreihqla7rhgu3qip4qigz6daqp7tr2oz5l2aqopjiogk7gb7zqcnjuq"]
+tags = ["analyze", "edge-case"]
+description = "Header of a mixed pair: uncompressed .hdr with a gzip-compressed .img.gz (LittleEndianZ.img.gz). ITK reads it; nibabel 5.3 looks only for LittleEndianZ.img and cannot load the data."
+
+[[files]]
+path = "itk/Testing/Data/Input/LittleEndianZ.img.gz"
+sha256 = "eb63a970e8d3d230cfeb698b1d1d2b2d43daf06d757f347512f8c1a776dbb824"
+size = 89
+tier = "smoke"
+urls = ["https://insightsoftwareconsortium.github.io/ITKTestingData/CID/bafkreihlmouxb2gt2iym723jrmor2kznipnpa3lvp42hkexyygtxnw5yeq", "https://ipfs.filebase.io/ipfs/bafkreihlmouxb2gt2iym723jrmor2kznipnpa3lvp42hkexyygtxnw5yeq", "https://gateway.pinata.cloud/ipfs/bafkreihlmouxb2gt2iym723jrmor2kznipnpa3lvp42hkexyygtxnw5yeq"]
+tags = ["analyze", "edge-case", "pair-data"]
+description = "Gzip-compressed image of the LittleEndianZ pair (decompresses to the bytes of LittleEndian.img)."
+
+[[files]]
+path = "itk/Testing/Data/Input/LittleEndianCompressed.hdr"
+sha256 = "f0583f139a9b821fc820d9f0c107fe71d3b3d5e81073d287195f307f9809a9a4"
+size = 348
+tier = "smoke"
+urls = ["https://insightsoftwareconsortium.github.io/ITKTestingData/CID/bafkreihqla7rhgu3qip4qigz6daqp7tr2oz5l2aqopjiogk7gb7zqcnjuq", "https://ipfs.filebase.io/ipfs/bafkreihqla7rhgu3qip4qigz6daqp7tr2oz5l2aqopjiogk7gb7zqcnjuq", "https://gateway.pinata.cloud/ipfs/bafkreihqla7rhgu3qip4qigz6daqp7tr2oz5l2aqopjiogk7gb7zqcnjuq"]
+tags = ["analyze", "edge-case"]
+description = "Header (identical bytes to LittleEndian.hdr) of the LittleEndianCompressed .hdr + .img.gz pair used by ITK's itkNiftiIOLittleEndianCompressed test."
+
+[[files]]
+path = "itk/Testing/Data/Input/LittleEndianCompressed.img.gz"
+sha256 = "7003b8dfd0e677cf690117ae3ca711f14b6d5040429be648f29c8dad31b7691a"
+size = 71
+tier = "smoke"
+urls = ["https://insightsoftwareconsortium.github.io/ITKTestingData/CID/bafkreidqao4n7uhgo7hwsaixvy6koeprjnwvaqcctpter4u4rwwtdn3jdi", "https://ipfs.filebase.io/ipfs/bafkreidqao4n7uhgo7hwsaixvy6koeprjnwvaqcctpter4u4rwwtdn3jdi", "https://gateway.pinata.cloud/ipfs/bafkreidqao4n7uhgo7hwsaixvy6koeprjnwvaqcctpter4u4rwwtdn3jdi"]
+tags = ["analyze", "edge-case", "pair-data"]
+description = "Gzip-compressed image of the LittleEndianCompressed pair (a different gzip stream of the same payload)."
+
+[[files]]
+path = "itk/Testing/Data/Input/BigEndianCompressed.hdr"
+sha256 = "cacffcf38fe36a10032b4be3f74c843fc0ccf8508bd620b7db78a383587c2375"
+size = 348
+tier = "smoke"
+urls = ["https://insightsoftwareconsortium.github.io/ITKTestingData/CID/bafkreigkz76phd7dniiagk2l4p3uzbb7ydgpquel2yqlpw3yuobvq7bdou", "https://ipfs.filebase.io/ipfs/bafkreigkz76phd7dniiagk2l4p3uzbb7ydgpquel2yqlpw3yuobvq7bdou", "https://gateway.pinata.cloud/ipfs/bafkreigkz76phd7dniiagk2l4p3uzbb7ydgpquel2yqlpw3yuobvq7bdou"]
+tags = ["analyze", "edge-case"]
+description = "Big-endian Analyze header (same bytes as BigEndian.hdr) whose image exists both uncompressed (.img) and compressed (.img.gz); ITK's tests open the pair through each of the three names."
+
+[[files]]
+path = "itk/Testing/Data/Input/BigEndianCompressed.img"
+sha256 = "3ea833a97c3a13f2ccadd2dfd8ac0eba5e894ce8a12f0b61235ccd1713d32596"
+size = 1152
+tier = "smoke"
+urls = ["https://insightsoftwareconsortium.github.io/ITKTestingData/CID/bafkreib6vaz2s7b2cpzmzlos37mkydv2l2euz2fbf4fwci24zulrhuzfsy", "https://ipfs.filebase.io/ipfs/bafkreib6vaz2s7b2cpzmzlos37mkydv2l2euz2fbf4fwci24zulrhuzfsy", "https://gateway.pinata.cloud/ipfs/bafkreib6vaz2s7b2cpzmzlos37mkydv2l2euz2fbf4fwci24zulrhuzfsy"]
+tags = ["analyze", "edge-case", "pair-data"]
+description = "Uncompressed image of the BigEndianCompressed pair (same bytes as BigEndian.img)."
+
+[[files]]
+path = "itk/Testing/Data/Input/BigEndianCompressed.img.gz"
+sha256 = "510fa984542987c176737772dd9e5818d4dae9751e45691411c15b4b09d36492"
+size = 69
+tier = "smoke"
+urls = ["https://insightsoftwareconsortium.github.io/ITKTestingData/CID/bafkreicrb6uyivbjq7axm43xoloz4way2tnos5i6ivurieoblnfqtu3esi", "https://ipfs.filebase.io/ipfs/bafkreicrb6uyivbjq7axm43xoloz4way2tnos5i6ivurieoblnfqtu3esi", "https://gateway.pinata.cloud/ipfs/bafkreicrb6uyivbjq7axm43xoloz4way2tnos5i6ivurieoblnfqtu3esi"]
+tags = ["analyze", "edge-case", "pair-data"]
+description = "Gzip-compressed image of the BigEndianCompressed pair: big-endian + compressed + two-file layout in one case."
+
+# --- qform-sform ---
+[[files]]
+path = "itk/Testing/Data/Input/LPSLabels.nii.gz"
+sha256 = "0f9469059c475a8d6c81690687178e48bb91343cf9a69b17ce8de4ef697ce512"
+size = 64942
+tier = "smoke"
+urls = ["https://insightsoftwareconsortium.github.io/ITKTestingData/CID/bafkreiapsruqlhchlkgwzalja2drpdsixoitiphzu2nrptun4txws7hfci", "https://ipfs.filebase.io/ipfs/bafkreiapsruqlhchlkgwzalja2drpdsixoitiphzu2nrptun4txws7hfci", "https://gateway.pinata.cloud/ipfs/bafkreiapsruqlhchlkgwzalja2drpdsixoitiphzu2nrptun4txws7hfci"]
+tags = ["nifti", "edge-case"]
+description = "Real 256x256x124 scan (0.94x0.94x1.5 mm, ~0.40 rad oblique, LAS) holding a small label image stored as int16 with scl_slope 1698: qform=1 and sform=1 agree. Base case of ITK's direction read/write test."
+
+[[files]]
+path = "itk/Testing/Data/Input/LPSLabels_noqform.nii.gz"
+sha256 = "ed0ae56f9a9f8ce49addb9061b0de04f66039fb543a0e487113ad0fc74ea5203"
+size = 64920
+tier = "smoke"
+urls = ["https://insightsoftwareconsortium.github.io/ITKTestingData/CID/bafkreihnblsw7gu7rtsjvxnzaynq3ycpmybz7nkdudsioej22d6hj2ssam", "https://ipfs.filebase.io/ipfs/bafkreihnblsw7gu7rtsjvxnzaynq3ycpmybz7nkdudsioej22d6hj2ssam", "https://gateway.pinata.cloud/ipfs/bafkreihnblsw7gu7rtsjvxnzaynq3ycpmybz7nkdudsioej22d6hj2ssam"]
+tags = ["nifti", "edge-case"]
+description = "Same image with qform_code 0 and sform_code 1: the sform-only path."
+
+[[files]]
+path = "itk/Testing/Data/Input/LPSLabels_nosform.nii.gz"
+sha256 = "1841599d02350f4d8a9cecb61c43190dff677d449304a637e341a52edcf15378"
+size = 64868
+tier = "smoke"
+urls = ["https://insightsoftwareconsortium.github.io/ITKTestingData/CID/bafkreiayifmz2arvb5gyvhhmwyoeggin75tx2retastdpy2buuxnz4ktpa", "https://ipfs.filebase.io/ipfs/bafkreiayifmz2arvb5gyvhhmwyoeggin75tx2retastdpy2buuxnz4ktpa", "https://gateway.pinata.cloud/ipfs/bafkreiayifmz2arvb5gyvhhmwyoeggin75tx2retastdpy2buuxnz4ktpa"]
+tags = ["nifti", "edge-case"]
+description = "Same image with qform_code 1 and sform_code 0: the qform-only path."
+
+[[files]]
+path = "itk/Testing/Data/Input/NonOrthoSform.nii.gz"
+sha256 = "523cba8fd706636713d4617220db2fc12bfc36326c809746fd6a94be83356966"
+size = 81850
+tier = "smoke"
+urls = ["https://insightsoftwareconsortium.github.io/ITKTestingData/CID/bafkreicshs5i7vygmntrhvdboiqnwl6bfp6dmmtmqclun7lkss7ignljmy", "https://ipfs.filebase.io/ipfs/bafkreicshs5i7vygmntrhvdboiqnwl6bfp6dmmtmqclun7lkss7ignljmy", "https://gateway.pinata.cloud/ipfs/bafkreicshs5i7vygmntrhvdboiqnwl6bfp6dmmtmqclun7lkss7ignljmy"]
+tags = ["nifti", "edge-case"]
+description = "Same image with qform_code 0 and a NON-orthogonal sform (shear; obliquity 0.44 vs 0.40): readers that build an orthonormal direction matrix must decide how to handle shear (ITK warns/rejects)."
+
+[[files]]
+path = "itk/Testing/Data/Input/itkNiftisform2DirectionDef.nii.gz"
+sha256 = "715e1d57a393a5d84366cf4626aad15b39ac2372398a49870c5a0cbc647e139a"
+size = 10988
+tier = "smoke"
+urls = ["https://insightsoftwareconsortium.github.io/ITKTestingData/CID/bafkreidrlyovpi4tuxmegzwpiytkvuk3hgwcg4rzrjeyodc2bs6gi7qtti", "https://ipfs.filebase.io/ipfs/bafkreidrlyovpi4tuxmegzwpiytkvuk3hgwcg4rzrjeyodc2bs6gi7qtti", "https://gateway.pinata.cloud/ipfs/bafkreidrlyovpi4tuxmegzwpiytkvuk3hgwcg4rzrjeyodc2bs6gi7qtti"]
+tags = ["nifti", "edge-case"]
+description = "Clinical-like 432x512x25 int16 (0.27x0.27x4.55 mm, slightly oblique) with qform_code 1 and sform_code 2 that differ in the 4th decimal: tests which of qform/sform defines the direction (data zeroed)."
+
+# --- scaling-units ---
+[[files]]
+path = "itk/Modules/IO/NIFTI/test/Input/SlopeInterceptUCHAR.nii.gz"
+sha256 = "29c7364c802f614e16789619d9de1913c9d0d88e849e7fd1aa55678888174700"
+size = 309
+tier = "smoke"
+urls = ["https://insightsoftwareconsortium.github.io/ITKTestingData/CID/bafkreibjy43ezabpmfhbm6ewdhm54gitzhinrduetz75dksvm6eiqf2haa", "https://ipfs.filebase.io/ipfs/bafkreibjy43ezabpmfhbm6ewdhm54gitzhinrduetz75dksvm6eiqf2haa", "https://gateway.pinata.cloud/ipfs/bafkreibjy43ezabpmfhbm6ewdhm54gitzhinrduetz75dksvm6eiqf2haa"]
+tags = ["nifti", "edge-case"]
+description = "uint8 16x5x16 with scl_slope 2 and scl_inter 1.23456, qform_code 1 / sform_code 0, LPS storage order: scaled 8-bit data plus a non-LAS/RAS orientation."
+
+[[files]]
+path = "itk/Modules/IO/NIFTI/test/Input/xyzt_units_test_scl.nii.gz"
+sha256 = "a6afa2a26bda09dc40039f5d36564662af0c32b3964e1a29868754776e6c4298"
+size = 134
+tier = "smoke"
+urls = ["https://insightsoftwareconsortium.github.io/ITKTestingData/CID/bafkreifgv6rke262bhoeaa47lu3fmrtcv4gdfm4wjynctbuhkr3w43ccta", "https://ipfs.filebase.io/ipfs/bafkreifgv6rke262bhoeaa47lu3fmrtcv4gdfm4wjynctbuhkr3w43ccta", "https://gateway.pinata.cloud/ipfs/bafkreifgv6rke262bhoeaa47lu3fmrtcv4gdfm4wjynctbuhkr3w43ccta"]
+tags = ["nifti", "edge-case"]
+description = "8x8x4x5 float64 with xyzt_units 19 (micrometres + milliseconds): pixdim 400/1200 must be converted to 0.4 mm and 1.2 s."
+
+[[files]]
+path = "itk/Modules/IO/NIFTI/test/Input/xyzt_units_test_scl_mm_s.nii.gz"
+sha256 = "16810ec1ffb856f7c17df71268c88edc40c9a198dfbec5373dd356705cfc49a8"
+size = 135
+tier = "smoke"
+urls = ["https://insightsoftwareconsortium.github.io/ITKTestingData/CID/bafkreiawqehmd75yk334c7pxcjumrdw4ide2dgg7x3ctopotkzyfz7cjva", "https://ipfs.filebase.io/ipfs/bafkreiawqehmd75yk334c7pxcjumrdw4ide2dgg7x3ctopotkzyfz7cjva", "https://gateway.pinata.cloud/ipfs/bafkreiawqehmd75yk334c7pxcjumrdw4ide2dgg7x3ctopotkzyfz7cjva"]
+tags = ["nifti", "edge-case"]
+description = "The same image declared in mm and seconds (xyzt_units 10, pixdim 0.4/1.2): the reference for the units test."
+
+# --- small-voxels ---
+[[files]]
+path = "itk/Modules/IO/NIFTI/test/Input/SmallVoxels.nii.gz"
+sha256 = "2acb44df78bbc9b51961676124984d864d6d0315d22e4319142f176b39a91785"
+size = 1042
+tier = "smoke"
+urls = ["https://insightsoftwareconsortium.github.io/ITKTestingData/CID/bafkreibkzncn66f3zg2rsylhmesjqtmgjvwqgfosfzbrsfbpc5vttkixqu", "https://ipfs.filebase.io/ipfs/bafkreibkzncn66f3zg2rsylhmesjqtmgjvwqgfosfzbrsfbpc5vttkixqu", "https://gateway.pinata.cloud/ipfs/bafkreibkzncn66f3zg2rsylhmesjqtmgjvwqgfosfzbrsfbpc5vttkixqu"]
+tags = ["nifti", "edge-case"]
+description = "100x120x9 float64 with microscopic voxels (0.001x0.001x0.0302 mm), oblique (~0.35 rad), qform=sform=1, raw scl_slope 0 (= no scaling): precision limits of affine handling."
+
+[[files]]
+path = "itk/Modules/IO/NIFTI/test/Input/SmallVoxels_noqform.nii.gz"
+sha256 = "8d9359d92906b7e438983b7c444ccfb9aa121f1036b86c8c599daa4d300925e3"
+size = 1016
+tier = "smoke"
+urls = ["https://insightsoftwareconsortium.github.io/ITKTestingData/CID/bafkreiensnm5skigw7sdrgb3prcezt5zvijb6ebwxbwiywm5vjgtacjf4m", "https://ipfs.filebase.io/ipfs/bafkreiensnm5skigw7sdrgb3prcezt5zvijb6ebwxbwiywm5vjgtacjf4m", "https://gateway.pinata.cloud/ipfs/bafkreiensnm5skigw7sdrgb3prcezt5zvijb6ebwxbwiywm5vjgtacjf4m"]
+tags = ["nifti", "edge-case"]
+description = "SmallVoxels with qform_code 0 (sform only)."
+
+[[files]]
+path = "itk/Modules/IO/NIFTI/test/Input/SmallVoxels_nosform.nii.gz"
+sha256 = "0cc0219fd3018a4c56b5a81db62cef2203f7bee5ab994c85a826476d01de776d"
+size = 987
+tier = "smoke"
+urls = ["https://insightsoftwareconsortium.github.io/ITKTestingData/CID/bafkreiamyaqz7uybrjgfnnnidw3cz3zcap335znltfgilkbgi5wqdxtxnu", "https://ipfs.filebase.io/ipfs/bafkreiamyaqz7uybrjgfnnnidw3cz3zcap335znltfgilkbgi5wqdxtxnu", "https://gateway.pinata.cloud/ipfs/bafkreiamyaqz7uybrjgfnnnidw3cz3zcap335znltfgilkbgi5wqdxtxnu"]
+tags = ["nifti", "edge-case"]
+description = "SmallVoxels with sform_code 0 (qform only)."
+
+[[files]]
+path = "itk/Modules/IO/NIFTI/test/Input/SmallVoxelsNonOrthoSform.nii.gz"
+sha256 = "a3aab2ab6cf9a0c429d90b459e44ef1b9a67b6c9568e987e4e73931f05d6ceac"
+size = 1044
+tier = "smoke"
+urls = ["https://insightsoftwareconsortium.github.io/ITKTestingData/CID/bafkreifdvkzkw3hzudcctwiliwpej3y3tjt3nskwr2mh4tttsmpqlvwovq", "https://ipfs.filebase.io/ipfs/bafkreifdvkzkw3hzudcctwiliwpej3y3tjt3nskwr2mh4tttsmpqlvwovq", "https://gateway.pinata.cloud/ipfs/bafkreifdvkzkw3hzudcctwiliwpej3y3tjt3nskwr2mh4tttsmpqlvwovq"]
+tags = ["nifti", "edge-case"]
+description = "SmallVoxels with a slightly non-orthogonal sform and qform_code 0."
+
+[[files]]
+path = "itk/Modules/IO/NIFTI/test/Input/SmallVoxels_AffinePrecision.nii.gz"
+sha256 = "18e58c2d4ced52a245add267cf309b3d73903cab1891c81eab9ffe6182a82109"
+size = 129
+tier = "smoke"
+urls = ["https://insightsoftwareconsortium.github.io/ITKTestingData/CID/bafkreiay4wgc2thnkkrellosm7htbgz5ooidzkyysheb5k477zqyfkbbbe", "https://ipfs.filebase.io/ipfs/bafkreiay4wgc2thnkkrellosm7htbgz5ooidzkyysheb5k477zqyfkbbbe", "https://gateway.pinata.cloud/ipfs/bafkreiay4wgc2thnkkrellosm7htbgz5ooidzkyysheb5k477zqyfkbbbe"]
+tags = ["nifti", "edge-case"]
+description = "5x7x6 float64 at 0.3 mm converted by mnc2nii, sform only (qform_code 0, but quatern fields filled): ITK's affine-precision test."
+
+# --- qform-sform ---
+[[files]]
+path = "itk/Modules/IO/NIFTI/test/Input/ChickenEgg-zeros.nii.gz"
+sha256 = "c6dcd2d64107fb62c5f3c2ec5369e1ef44fb2773d9eb16af2943e2763ac1b082"
+size = 7455
+tier = "smoke"
+urls = ["https://insightsoftwareconsortium.github.io/ITKTestingData/CID/bafkreigg3tjnmqih7nrml46c5rjwtyppit5so46z5mlk6kkd4j3dvqnqqi", "https://ipfs.filebase.io/ipfs/bafkreigg3tjnmqih7nrml46c5rjwtyppit5so46z5mlk6kkd4j3dvqnqqi", "https://gateway.pinata.cloud/ipfs/bafkreigg3tjnmqih7nrml46c5rjwtyppit5so46z5mlk6kkd4j3dvqnqqi"]
+tags = ["nifti", "edge-case"]
+description = "Real 128x128x95 acquisition of a chicken egg (0.87x0.87x0.80 mm, data zeroed) with qform_code 0 / sform_code 2 whose quatern fields encode a different spacing than the sform: ITK's 'qform/sform different spacing' test."
+
+# --- registration-2d ---
+[[files]]
+path = "itk/Testing/Data/Input/r16slice.nii.gz"
+sha256 = "cea28f7ebdd0330d4ca50c1a0265ef276081404b02068de368ab45b39154984e"
+size = 66655
+tier = "smoke"
+urls = ["https://insightsoftwareconsortium.github.io/ITKTestingData/CID/bafkreigoukhx5poqgmguzjimdibgl3zhmcauasyca2g6g2fliwzzcveyjy", "https://ipfs.filebase.io/ipfs/bafkreigoukhx5poqgmguzjimdibgl3zhmcauasyca2g6g2fliwzzcveyjy", "https://gateway.pinata.cloud/ipfs/bafkreigoukhx5poqgmguzjimdibgl3zhmcauasyca2g6g2fliwzzcveyjy"]
+tags = ["nifti", "anat"]
+description = "2D 256x256 float32 brain slice (1 mm, qform 2 / sform 1): fixed image of the classic ITK/ANTs 2D registration pair."
+
+[[files]]
+path = "itk/Testing/Data/Input/r64slice.nii.gz"
+sha256 = "09b908b87395bdccfbaf302cd08d299baa9e5abef485411f6698a97cf966090b"
+size = 65623
+tier = "smoke"
+urls = ["https://insightsoftwareconsortium.github.io/ITKTestingData/CID/bafkreiajxeelq44vxxgpxlzqftii2km3vkpfvpxuqvar6zuyvf6pszqjbm", "https://ipfs.filebase.io/ipfs/bafkreiajxeelq44vxxgpxlzqftii2km3vkpfvpxuqvar6zuyvf6pszqjbm", "https://gateway.pinata.cloud/ipfs/bafkreiajxeelq44vxxgpxlzqftii2km3vkpfvpxuqvar6zuyvf6pszqjbm"]
+tags = ["nifti", "anat"]
+description = "2D 256x256 float32 brain slice: moving image of the r16/r64 registration pair (rotated/shifted relative to r16)."

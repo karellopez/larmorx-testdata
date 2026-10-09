@@ -1,0 +1,30 @@
+# Provenance, licence and file rationale: docs/sources/openneuro-ds002207.md
+
+[collection]
+id = "openneuro-ds002207"
+title = "CEREBRuM (OpenNeuro ds002207)"
+licence = "CC0-1.0"
+source_url = "https://openneuro.org/datasets/ds002207/versions/1.0.0"
+version = "1.0.0 (git 6ac2168b6ceb21147a9eb7f4b79471db06311ca1)"
+citation = "Svanera M, Muckli L. CEREBRuM: a 3T MRI segmentation tool. OpenNeuro ds002207 v1.0.0 (the dataset_description DOI is the placeholder 'mockDOI')."
+description = "qform and sform with the same rotation but origins ~72 mm apart."
+
+# --- metadata ---
+[[files]]
+path = "openneuro/ds002207/dataset_description.json"
+sha256 = "46e14f301bb63f642f61eb3094667e4f540ac8578f3285aee2c66579218a1fa8"
+size = 456
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds002207/objects/3383dfc4ec4054924c001e510b1f2609f3055543?filename=dataset_description.json", "https://openneuro.org/crn/datasets/ds002207/snapshots/1.0.0/files/dataset_description.json"]
+tags = ["json"]
+description = "BIDS dataset description; its License field (CC0) is the licence evidence."
+
+# --- anat ---
+[[files]]
+path = "openneuro/ds002207/sub-01/anat/sub-01_T1w.nii.gz"
+sha256 = "58f2cc766798e0c2f5bbca048ce0d37f0fd3e3882521238ce7933d7802cbb0e3"
+size = 7695646
+tier = "standard"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds002207/sub-01/anat/sub-01_T1w.nii.gz?versionId=VhlR7lRh.xebyUIKfnc4cxgNa2p19.Ry", "https://openneuro.org/crn/datasets/ds002207/objects/MD5E-s7695646--426c8a9f54fc79660093aba0501a9600.nii.gz"]
+tags = ["nifti", "anat", "edge-case", "real", "T1w"]
+description = "qform_code 1 and sform_code 1 with identical rotation but translations differing by ~72 mm in z (and ~2 mm in x); scaled int16; oblique (~0.11 rad). Tests which transform a reader trusts when both are 'valid'."

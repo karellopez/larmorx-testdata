@@ -1,0 +1,39 @@
+# Provenance, licence and file rationale: docs/sources/openneuro-ds000122.md
+
+[collection]
+id = "openneuro-ds000122"
+title = "Concurrent but opposite network modulations (OpenNeuro ds000122)"
+licence = "PDDL-1.0"
+source_url = "https://openneuro.org/datasets/ds000122/versions/00001"
+version = "00001 (git 24743366f3e10684748588f7aea2a9e2c87062fe)"
+citation = "Xu J, Zhang S, Calhoun VD, Monterosso J, Potenza MN (2013). Task-related concurrent but opposite modulations of overlapping functional networks as revealed by spatial ICA. NeuroImage 79:62-71. Dataset: OpenNeuro ds000122 (OpenfMRI), snapshot 00001."
+description = "A brain BOLD whose qform quaternion nibabel rejects."
+
+# --- metadata ---
+[[files]]
+path = "openneuro/ds000122/dataset_description.json"
+sha256 = "fd9928b699a5df22af258a5f8c23335a3f542b66ad0fc71d1b3eba70e685bb05"
+size = 960
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds000122/objects/e316f33380d2ad49b6982427b453ee6ec714914b?filename=dataset_description.json", "https://openneuro.org/crn/datasets/ds000122/snapshots/00001/files/dataset_description.json"]
+tags = ["json"]
+description = "BIDS dataset description; its License field (This dataset is made available under the Public Domain Dedic...) is the licence evidence."
+
+# --- func ---
+[[files]]
+path = "openneuro/ds000122/sub-17/func/sub-17_task-visualattentiontask_run-01_bold.nii.gz"
+sha256 = "6574fb0599bbe4c0a61a7c34419a2f2d362bf32a9f6976f0480c1d2044d0e96a"
+size = 33658407
+tier = "standard"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds000122/sub-17/func/sub-17_task-visualattentiontask_run-01_bold.nii.gz?versionId=hXyYAafhpXGL3kbo8MBGrDo5p65oy_k5", "https://openneuro.org/crn/datasets/ds000122/objects/MD5E-s33658407--985bbc72ab293c4e21dc6e11d824d4f6.nii.gz"]
+tags = ["nifti", "func", "edge-case", "real", "bold"]
+description = "Whole-brain BOLD with a non-normalised qform quaternion (|q|^2 = 1 + 8.5e-7; nibabel get_qform() raises), qform_code 1 / sform_code 2, oblique."
+
+[[files]]
+path = "openneuro/ds000122/task-visualattentiontask_bold.json"
+sha256 = "a1c5fe486387ab8c6a268d214f8f52897c2ce978c2ddeb2055359c427a51c9be"
+size = 886
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds000122/objects/26bc2cbf9e91eb28587a7514195013c79c312b5e?filename=task-visualattentiontask_bold.json", "https://openneuro.org/crn/datasets/ds000122/snapshots/00001/files/task-visualattentiontask_bold.json"]
+tags = ["json", "func", "bold"]
+description = "BIDS top-level sidecar inherited by sub-17_task-visualattentiontask_run-01_bold.nii.gz."

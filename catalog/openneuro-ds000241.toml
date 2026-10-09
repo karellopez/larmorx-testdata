@@ -1,0 +1,30 @@
+# Provenance, licence and file rationale: docs/sources/openneuro-ds000241.md
+
+[collection]
+id = "openneuro-ds000241"
+title = "AK6 (OpenNeuro ds000241)"
+licence = "CC0-1.0"
+source_url = "https://openneuro.org/datasets/ds000241/versions/00002"
+version = "00002 (git 93552cfea6b832b737c5db1d89814ecb2d217c8d)"
+citation = "Connolly AC, Guntupalli JS, Gors J, Hanke M, Halchenko YO, Wu Y-C, Abdi H, Haxby JV (2012). The Representation of Biological Classes in the Human Brain. Journal of Neuroscience 32(8):2608-2618. This data was obtained from the OpenfMRI database; its accession number is ds000241 (OpenNeuro snapshot 00002)."
+description = "Extreme scaling (scl_slope 31, scl_inter ~1e6) on int16 data."
+
+# --- metadata ---
+[[files]]
+path = "openneuro/ds000241/dataset_description.json"
+sha256 = "47422fdc46401250ea86b5b32dc2364e19237dfb2de805f39273737bbebc9517"
+size = 1289
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds000241/objects/15628883e3c967b9468d8797d99c1ba0ea1d7b29?filename=dataset_description.json", "https://openneuro.org/crn/datasets/ds000241/snapshots/00002/files/dataset_description.json"]
+tags = ["json"]
+description = "BIDS dataset description; its License field (CC0) is the licence evidence."
+
+# --- anat ---
+[[files]]
+path = "openneuro/ds000241/sub-08/anat/sub-08_T1w.nii.gz"
+sha256 = "8b2db159802e4ffe69df6279c0e1ebc54dee4c50684ff2b001be772a11e0c7bb"
+size = 5866215
+tier = "standard"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds000241/sub-08/anat/sub-08_T1w.nii.gz?versionId=sRBM4yyUuE__U5qppM51f1d94Bk98imO", "https://openneuro.org/crn/datasets/ds000241/objects/MD5E-s5866215--9d4453960f2395a589be9ea41f6376dd.nii.gz"]
+tags = ["nifti", "anat", "edge-case", "real", "T1w"]
+description = "Extreme scaling on int16: scl_slope 31.44 and scl_inter 1.03e6 (scaled values around 1e6, beyond float32 integer precision); PSR storage."

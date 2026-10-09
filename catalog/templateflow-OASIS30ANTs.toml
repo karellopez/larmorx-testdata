@@ -1,0 +1,57 @@
+# Provenance, licence and file rationale: docs/sources/templateflow-OASIS30ANTs.md
+
+[collection]
+id = "templateflow-OASIS30ANTs"
+title = "OASIS30ANTs template (TemplateFlow)"
+licence = "CC-BY-4.0"
+source_url = "https://github.com/templateflow/tpl-OASIS30ANTs/tree/e37b3f4e0e50b6c2f79e9e01e8f1aeffcb69fc7f"
+version = "tpl-OASIS30ANTs git e37b3f4e0e50b6c2f79e9e01e8f1aeffcb69fc7f"
+citation = "Avants BB, Tustison NJ, Song G, Cook PA, Klein A, Gee JC. OASIS30 - Generated with ANTs for MICCAI 2016. https://doi.org/10.1016/j.neuroimage.2010.09.025; https://doi.org/10.1162/jocn.2007.19.9.1498; https://figshare.com/articles/ANTs_ANTsR_Brain_Templates/915436. Distributed by TemplateFlow: Ciric R, et al. TemplateFlow: FAIR-sharing of multi-scale, multi-species brain models. Nat Methods 19, 1568-1571 (2022). doi:10.1038/s41592-022-01681-2"
+description = "OASIS-30 template built with ANTs (MICCAI 2016), fMRIPrep's default brain-extraction template: T1w, brain/cerebellum extraction mask, brain probability map and brain mask."
+
+# --- metadata ---
+[[files]]
+path = "templateflow/tpl-OASIS30ANTs/template_description.json"
+sha256 = "5c488380d49b26e873d2944a2896e9c541922baa1718e0b1d0c0718f817922f4"
+size = 764
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/templateflow/tpl-OASIS30ANTs/e37b3f4e0e50b6c2f79e9e01e8f1aeffcb69fc7f/template_description.json", "https://templateflow.s3.amazonaws.com/tpl-OASIS30ANTs/template_description.json?versionId=gPEYTVnu1YJe3njp7cIf3Nj8aca9gV.8"]
+tags = ["json", "template"]
+description = "TemplateFlow metadata; its License field 'CC BY 4.0' is the licence evidence for this collection."
+
+# --- res-01 ---
+[[files]]
+path = "templateflow/tpl-OASIS30ANTs/tpl-OASIS30ANTs_res-01_T1w.nii.gz"
+sha256 = "1fd0749c89081ea78e2f5fa0b2122d1ba1b150808dc86a051ba3f970caae8f7d"
+size = 32363109
+tier = "standard"
+urls = ["https://templateflow.s3.amazonaws.com/tpl-OASIS30ANTs/tpl-OASIS30ANTs_res-01_T1w.nii.gz?versionId=t5ThrzxMkCXhMZnc4IID1d10kIZGLd58", "https://templateflow.s3.amazonaws.com/tpl-OASIS30ANTs/tpl-OASIS30ANTs_res-01_T1w.nii.gz"]
+tags = ["nifti", "template", "T1w"]
+description = "OASIS-30 ANTs template T1w (216x291x256, 1 mm, float32, qform=sform=2 'aligned', xyzt_units mm only): fMRIPrep's default skull-stripping template, the moving image of antsBrainExtraction."
+
+[[files]]
+path = "templateflow/tpl-OASIS30ANTs/tpl-OASIS30ANTs_res-01_desc-BrainCerebellumExtraction_mask.nii.gz"
+sha256 = "2d40107067a87a6413b7840e78587f84669f47a8aa036ad77bb8897b683192bd"
+size = 264866
+tier = "standard"
+urls = ["https://templateflow.s3.amazonaws.com/tpl-OASIS30ANTs/tpl-OASIS30ANTs_res-01_desc-BrainCerebellumExtraction_mask.nii.gz?versionId=QRwgc3.P0Q7K4NHHIj9f2LQW4XvxN43a", "https://templateflow.s3.amazonaws.com/tpl-OASIS30ANTs/tpl-OASIS30ANTs_res-01_desc-BrainCerebellumExtraction_mask.nii.gz"]
+tags = ["nifti", "template", "mask"]
+description = "Brain+cerebellum extraction mask (uint8) used as the registration mask in fMRIPrep/ANTs brain extraction."
+
+[[files]]
+path = "templateflow/tpl-OASIS30ANTs/tpl-OASIS30ANTs_res-01_label-brain_probseg.nii.gz"
+sha256 = "3415d9ba72aef5da6829b543da8d525dc8592743df7d651ae6f9543381504675"
+size = 2589048
+tier = "standard"
+urls = ["https://templateflow.s3.amazonaws.com/tpl-OASIS30ANTs/tpl-OASIS30ANTs_res-01_label-brain_probseg.nii.gz?versionId=C.WtB50ftsNmNx7reCLjd0oQiJ7wlcrr", "https://templateflow.s3.amazonaws.com/tpl-OASIS30ANTs/tpl-OASIS30ANTs_res-01_label-brain_probseg.nii.gz"]
+tags = ["nifti", "template", "probseg"]
+description = "Brain probability prior (float32) warped to the subject during antsBrainExtraction."
+
+[[files]]
+path = "templateflow/tpl-OASIS30ANTs/tpl-OASIS30ANTs_res-01_desc-brain_mask.nii.gz"
+sha256 = "9e19e4ba3337a8daef8689ac8ffe9a2b6439758bcaa60f1f10349ec99cc51578"
+size = 182192
+tier = "smoke"
+urls = ["https://templateflow.s3.amazonaws.com/tpl-OASIS30ANTs/tpl-OASIS30ANTs_res-01_desc-brain_mask.nii.gz?versionId=E920TQH0aby631_3iqpDDDRusNLLoTnx", "https://templateflow.s3.amazonaws.com/tpl-OASIS30ANTs/tpl-OASIS30ANTs_res-01_desc-brain_mask.nii.gz"]
+tags = ["nifti", "template", "mask"]
+description = "Binary brain mask (uint8) on the OASIS30ANTs grid; a mask with 'aligned' (code 2) q/sform."

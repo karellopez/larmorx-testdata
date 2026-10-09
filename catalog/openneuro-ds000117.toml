@@ -1,0 +1,48 @@
+# Provenance, licence and file rationale: docs/sources/openneuro-ds000117.md
+
+[collection]
+id = "openneuro-ds000117"
+title = "Multisubject, multimodal face processing (OpenNeuro ds000117)"
+licence = "CC0-1.0"
+source_url = "https://openneuro.org/datasets/ds000117/versions/2.0.0"
+version = "2.0.0 (git 74fb8db3352f0cf425f11ebeba6c7a2aa1974c0e)"
+citation = "Wakeman DG, Henson RN (2015). A multi-subject, multi-modal human neuroimaging dataset. Scientific Data 2:150001. doi:10.1038/sdata.2015.1. Dataset: OpenNeuro ds000117, version 2.0.0, doi:10.18112/openneuro.ds000117.v2.0.0"
+description = "Subject 01, face-recognition run 1: a typical single-band 3 T BOLD with complete per-run slice-timing and phase-encoding metadata."
+
+# --- metadata ---
+[[files]]
+path = "openneuro/ds000117/dataset_description.json"
+sha256 = "83189ed96ee956aad62d831d909af8c7d2e69b82a29d39100ecfa951e6117f58"
+size = 931
+tier = "smoke"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds000117/dataset_description.json?versionId=yE7D9jdtvu4t6dA70ZWBP2IvbXzEl7mF", "https://openneuro.org/crn/datasets/ds000117/snapshots/2.0.0/files/dataset_description.json"]
+tags = ["json"]
+description = "BIDS dataset description; License 'CC0'."
+
+[[files]]
+path = "openneuro/ds000117/task-facerecognition_bold.json"
+sha256 = "9299a9b7bc7d26979bd8db64e3aac299ef0b2363d00288b347a4c3d6969d22d8"
+size = 2759
+tier = "smoke"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds000117/task-facerecognition_bold.json?versionId=0UY5XFTSO3e_WxFTFDwyuSM56w6KBCY4", "https://openneuro.org/crn/datasets/ds000117/snapshots/2.0.0/files/task-facerecognition_bold.json"]
+tags = ["json", "func", "bold"]
+description = "Top-level task sidecar (TR 2 s, PhaseEncodingDirection j-, TotalReadoutTime) overridden per run."
+
+# --- func ---
+[[files]]
+path = "openneuro/ds000117/sub-01/ses-mri/func/sub-01_ses-mri_task-facerecognition_run-01_bold.nii.gz"
+sha256 = "1b0da748a0c2bfe5a5aa7936eb741f81bf163959be2bb04b4ada01862a9f9137"
+size = 36903902
+tier = "standard"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds000117/sub-01/ses-mri/func/sub-01_ses-mri_task-facerecognition_run-01_bold.nii.gz?versionId=ofgZ4pYAAl7CjyTDBkWPQkNXoeBuyujd", "https://openneuro.org/crn/datasets/ds000117/objects/MD5E-s36903902--6b33f22aa013ca00799d9e6c01c49d56.nii.gz"]
+tags = ["nifti", "func", "bold", "real"]
+description = "Single-band 3 T BOLD with complete acquisition metadata (64x64x33x208 at 3x3x3.75 mm, TR 2 s, Siemens Trio, strongly oblique ~0.46 rad, LAS): slice-timing correction (interleaved SliceTiming) and SDC-ready metadata that ds000005 lacks."
+
+[[files]]
+path = "openneuro/ds000117/sub-01/ses-mri/func/sub-01_ses-mri_task-facerecognition_run-01_bold.json"
+sha256 = "2672ec14c6c85b6ddfeff3ca34de257f145cc92547de6fd62044cf06b53edc03"
+size = 36227
+tier = "smoke"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds000117/sub-01/ses-mri/func/sub-01_ses-mri_task-facerecognition_run-01_bold.json?versionId=LsH9vcBaHFiaknBgy2yn3cCXY65Uag7S", "https://openneuro.org/crn/datasets/ds000117/snapshots/2.0.0/files/sub-01:ses-mri:func:sub-01_ses-mri_task-facerecognition_run-01_bold.json"]
+tags = ["json", "func", "bold"]
+description = "Per-run sidecar re-converted with dcm2niix 2024: SliceTiming (33 interleaved times), PhaseEncodingDirection, TotalReadoutTime, plus ~36 KB of non-standard dcmstack 'dcmmeta_*' keys (a large real-world sidecar)."

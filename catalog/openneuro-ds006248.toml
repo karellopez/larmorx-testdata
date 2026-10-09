@@ -1,0 +1,39 @@
+# Provenance, licence and file rationale: docs/sources/openneuro-ds006248.md
+
+[collection]
+id = "openneuro-ds006248"
+title = "Pituitary adenoma multimodal dataset (OpenNeuro ds006248)"
+licence = "CC0-1.0"
+source_url = "https://openneuro.org/datasets/ds006248/versions/1.0.0"
+version = "1.0.0 (git 1b8ebd1f1171049c7f4258ea41933e7b8ee6c06e)"
+citation = "Cerny M, Majovsky M, Valosek J, et al. Open-access multiparametric MRI dataset of pituitary adenoma and benchmark analysis of five segmentation models. Scientific Data (under review at release). Dataset: OpenNeuro ds006248 v1.0.0, doi:10.18112/openneuro.ds006248.v1.0.0"
+description = "Uncompressed clinical coronal acquisition with thick slices."
+
+# --- metadata ---
+[[files]]
+path = "openneuro/ds006248/dataset_description.json"
+sha256 = "e5618c8dce14bfdb33ce21eec42b5dc6ab83294c7234fa0283bcea96ce9efa86"
+size = 2584
+tier = "smoke"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds006248/dataset_description.json?versionId=CPuemTzKubuqOLDXRHDHTutNHsUthIFx", "https://openneuro.org/crn/datasets/ds006248/snapshots/1.0.0/files/dataset_description.json"]
+tags = ["json"]
+description = "BIDS dataset description; its License field (CC0) is the licence evidence."
+
+# --- anat ---
+[[files]]
+path = "openneuro/ds006248/sub-003/anat/sub-003_acq-CECor_T1w.nii"
+sha256 = "b05fa421fe7adefa967aa062adf5374b5f4579243a586fdc8671a1340697f04a"
+size = 6816096
+tier = "standard"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds006248/sub-003/anat/sub-003_acq-CECor_T1w.nii?versionId=QScwL3wSLPMIZ8PQMiF4aLj6V5Cv_m_8", "https://openneuro.org/crn/datasets/ds006248/objects/SHA256E-s6816096--b05fa421fe7adefa967aa062adf5374b5f4579243a586fdc8671a1340697f04a.nii"]
+tags = ["nifti", "anat", "edge-case", "real", "T1w"]
+description = "Uncompressed .nii; clinical contrast-enhanced coronal T1w stored LIP, 512x512x13 at 0.31x0.31x2.8 mm (very anisotropic, few slices)."
+
+[[files]]
+path = "openneuro/ds006248/sub-003/anat/sub-003_acq-CECor_T1w.json"
+sha256 = "b351894419153dd3b9cb7e2df86b13d53ee80f4f85d701394c0666eeca1907c7"
+size = 229
+tier = "smoke"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds006248/sub-046/anat/sub-046_acq-CECor_T1w.json?versionId=jsf.hicqxhYDk4EMNRBrnQeVOX0UZ_Hd", "https://openneuro.org/crn/datasets/ds006248/snapshots/1.0.0/files/sub-003:anat:sub-003_acq-CECor_T1w.json"]
+tags = ["json", "anat", "T1w"]
+description = "BIDS sidecar of sub-003_acq-CECor_T1w.nii."

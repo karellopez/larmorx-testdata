@@ -1,0 +1,30 @@
+# Provenance, licence and file rationale: docs/sources/openneuro-ds002543.md
+
+[collection]
+id = "openneuro-ds002543"
+title = "Learning, Inhibitory Control, and Perception (OpenNeuro ds002543)"
+licence = "CC0-1.0"
+source_url = "https://openneuro.org/datasets/ds002543/versions/1.0.1"
+version = "1.0.1 (git b31c6bf539715291f6b7ef97ad24d3a018dcd64a)"
+citation = "Jahfari S, Ridderinkhof KR, Collins AGE, Knapen T, Waldorp LJ, Frank MJ, Theeuwes J. Learning, Inhibitory Control, and Perception. OpenNeuro ds002543 v1.0.1, doi:10.18112/openneuro.ds002543.v1.0.1; see Jahfari et al. (2019) Cerebral Cortex 29(5):1969-1983, doi:10.1093/cercor/bhy076"
+description = "Philips T1w whose qform and sform differ by axis sign flips."
+
+# --- metadata ---
+[[files]]
+path = "openneuro/ds002543/dataset_description.json"
+sha256 = "36a9b4bf52b412f269d66ec67ccb0bacb3f911c55f189cbe06ff87c0d805139e"
+size = 1126
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds002543/objects/41c9f64e4e72e074fc864e1ba85aff69388cda06?filename=dataset_description.json", "https://openneuro.org/crn/datasets/ds002543/snapshots/1.0.1/files/dataset_description.json"]
+tags = ["json"]
+description = "BIDS dataset description; its License field (CC0) is the licence evidence."
+
+# --- anat ---
+[[files]]
+path = "openneuro/ds002543/sub-001/anat/sub-001_T1w.nii.gz"
+sha256 = "99420afabb88c4351207466216ef32a8ce917242fa845421b62c957efde4872d"
+size = 5330751
+tier = "standard"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds002543/sub-001/anat/sub-001_T1w.nii.gz?versionId=kpuWiLgqnUR5Y8CuBwt_SqHs59HpoV6V", "https://openneuro.org/crn/datasets/ds002543/objects/MD5E-s5330751--4d7ff666213a8b63de661a4bb43247e7.nii.gz"]
+tags = ["nifti", "anat", "edge-case", "real", "T1w"]
+description = "Philips 3D TFE: qform (code 1) reads RPS while sform (code 1) reads LAS, i.e. x and y sign-flipped with the same origin; scaled int16 (scl_slope 0.0058, scl_inter 191.5); oblique (~0.14 rad)."

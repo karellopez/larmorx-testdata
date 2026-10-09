@@ -1,0 +1,48 @@
+# Provenance, licence and file rationale: docs/sources/openneuro-ds003592.md
+
+[collection]
+id = "openneuro-ds003592"
+title = "Neurocognitive aging data release (OpenNeuro ds003592)"
+licence = "CC0-1.0"
+source_url = "https://openneuro.org/datasets/ds003592/versions/1.0.13"
+version = "1.0.13 (git b751b53f4dcc73997bd14a3b07802c0fad8b4192)"
+citation = "Spreng RN, Setton R, Alter U, Cassidy BN, Darboh B, DuPre E, Kantarovich K, Lockrow AW, Mwilambwe-Tshilobo L, Luh W-M, Kundu P, Turner GR. Neurocognitive aging data release with behavioral, structural, and multi-echo functional MRI measures. OpenNeuro ds003592 v1.0.13, doi:10.18112/openneuro.ds003592.v1.0.13"
+description = "Older-adult T1w: an 82-year-old's MPRAGE with age-related atrophy."
+
+# --- metadata ---
+[[files]]
+path = "openneuro/ds003592/dataset_description.json"
+sha256 = "e623e6244d3106672abd70ce7443ef2ed4724bd287275823565b244512761e66"
+size = 606
+tier = "smoke"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds003592/dataset_description.json?versionId=69q.rjh99PgF5l6hfE.UeaFgeMpC2O1d", "https://openneuro.org/crn/datasets/ds003592/snapshots/1.0.13/files/dataset_description.json"]
+tags = ["json"]
+description = "BIDS dataset description; its License field (CC0) is the licence evidence."
+
+[[files]]
+path = "openneuro/ds003592/participants.tsv"
+sha256 = "c519fb19176d4fe9cc6665514d48e4efa789d81f49140e0c7adbe2c57f5db28d"
+size = 8130
+tier = "smoke"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds003592/participants.tsv?versionId=aMy_27SSD6uDTgdZRpIxsnwk8w4cwEyY", "https://openneuro.org/crn/datasets/ds003592/snapshots/1.0.13/files/participants.tsv"]
+tags = ["tsv"]
+description = "Participants table (age, sex, age group, site): the evidence for the subject's age."
+
+# --- anat ---
+[[files]]
+path = "openneuro/ds003592/sub-280/ses-1/anat/sub-280_ses-1_T1w.nii.gz"
+sha256 = "d3a7785714277f42a00c3101b9a99525ea867f8c0e785f41c64beb072f480921"
+size = 9364240
+tier = "standard"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds003592/sub-280/ses-1/anat/sub-280_ses-1_T1w.nii.gz?versionId=dZcn9YYJXxpSUp1SUCMh3ZraMMwlhm_x", "https://openneuro.org/crn/datasets/ds003592/objects/MD5E-s9364240--f1d49690f60e818f0382a41ad459bd71.nii.gz"]
+tags = ["nifti", "anat", "T1w", "real", "older-adult"]
+description = "Older-adult T1w of an 82-year-old woman (participants.tsv; Toronto site): MPRAGE 1 mm (192x256x256, RAS, AFNI header extension ecode 4 so vox_offset is 1008), with visible atrophy and enlarged ventricles that stress segmentation and template registration."
+
+[[files]]
+path = "openneuro/ds003592/sub-280/ses-1/anat/sub-280_ses-1_T1w.json"
+sha256 = "e839d61c5428f26457a18c0eaef25e49f2f2688f110a7f12508ea550a557c30f"
+size = 66
+tier = "smoke"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds003592/sub-301/ses-1/anat/sub-301_ses-1_T1w.json?versionId=sFB7pnap1hsKrsliXUKMbi2Wy1jpCn4Z", "https://openneuro.org/crn/datasets/ds003592/snapshots/1.0.13/files/sub-280:ses-1:anat:sub-280_ses-1_T1w.json"]
+tags = ["json", "anat", "T1w", "older-adult"]
+description = "BIDS sidecar of sub-280_ses-1_T1w.nii.gz."

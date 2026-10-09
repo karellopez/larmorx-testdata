@@ -1,0 +1,134 @@
+# Provenance, licence and file rationale: docs/sources/nibabel-testdata.md
+
+[collection]
+id = "nibabel-testdata"
+title = "nibabel test data (nibabel 5.3.2)"
+licence = "MIT"
+source_url = "https://github.com/nipy/nibabel/tree/7b5060e4bb105ed0c08c203db3dc5cf536d9c2aa/nibabel/tests/data"
+version = "5.3.2 (tag commit 7b5060e4bb105ed0c08c203db3dc5cf536d9c2aa)"
+citation = "Brett M, Markiewicz CJ, Hanke M, et al. nibabel (version 5.3.2). Zenodo. https://doi.org/10.5281/zenodo.591597"
+description = "nibabel's own NIfTI-1/NIfTI-2/Analyze/MGH test files at the 5.3.2 release (the nibabel version fMRIPrep uses), plus the two images of its coordinate-systems tutorial."
+
+# --- analyze ---
+[[files]]
+path = "nibabel/tests/data/analyze.hdr"
+sha256 = "e4f069fda1f7309160cc74ca76836c394723f152a62574ff8ef79c336539a331"
+size = 348
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/nipy/nibabel/7b5060e4bb105ed0c08c203db3dc5cf536d9c2aa/nibabel/tests/data/analyze.hdr"]
+tags = ["analyze", "edge-case"]
+description = "Analyze 7.5 (SPM2 flavour) header only, big-endian, 91x109x91x1 uint8 at 2 mm, LAS. nibabel ships no .img for it: a header-parsing case (shape, byte order, SPM origin) where data access must fail cleanly."
+
+# --- nifti1 ---
+[[files]]
+path = "nibabel/tests/data/anatomical.nii"
+sha256 = "1c089f37b6597a38bb4157a1e1b3f7f13f1bc9d4e7a8cfdfaf91d85cd8f66594"
+size = 68002
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/nipy/nibabel/7b5060e4bb105ed0c08c203db3dc5cf536d9c2aa/nibabel/tests/data/anatomical.nii"]
+tags = ["nifti"]
+description = "NIfTI-1 single file, BIG-endian int16, 33x41x25 at 2 mm, qform=sform=2 (aligned), LAS (qfac -1), SPM-normalised anatomical; the source image of the moved/resampled pair below."
+
+[[files]]
+path = "nibabel/tests/data/functional.nii"
+sha256 = "0591d9f8c21f1a0af46567c47f96307ae8faf6b70771a881f4cc477502af7b26"
+size = 43192
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/nipy/nibabel/7b5060e4bb105ed0c08c203db3dc5cf536d9c2aa/nibabel/tests/data/functional.nii"]
+tags = ["nifti"]
+description = "NIfTI-1 single file, little-endian int16 4D (17x21x3x20, 4x4x8 mm, TR 2 s) with real scaling (scl_slope 0.0754, scl_inter 3100.8), qform=sform=2, LAS: scaled 4D read path."
+
+[[files]]
+path = "nibabel/tests/data/reoriented_anat_moved.nii"
+sha256 = "fd54cf0ce7b52935ed63e02490a07c4f5d949ab2572d13d2626001aeecab17cf"
+size = 48400
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/nipy/nibabel/7b5060e4bb105ed0c08c203db3dc5cf536d9c2aa/nibabel/tests/data/reoriented_anat_moved.nii"]
+tags = ["nifti"]
+description = "NIfTI-1, big-endian float32, 21x26x22 at 4 mm, RAS (qfac +1), qform=sform=2: anatomical with a rotated/translated affine (make_moved_anat.py) re-oriented to RAS."
+
+[[files]]
+path = "nibabel/tests/data/resampled_anat_moved.nii"
+sha256 = "1840a0022a316e2acacab3e18e716a15a140f2057ff88b7770a0ab3f9dd31cc3"
+size = 4636
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/nipy/nibabel/7b5060e4bb105ed0c08c203db3dc5cf536d9c2aa/nibabel/tests/data/resampled_anat_moved.nii"]
+tags = ["nifti", "edge-case"]
+description = "NIfTI-1, big-endian float32, 17x21x3 at 4x4x8 mm, LAS: SPM's resampling of the moved anatomical onto the functional grid (resample_using_spm.m), i.e. an external reference output for resampling parity."
+
+[[files]]
+path = "nibabel/tests/data/example4d.nii.gz"
+sha256 = "42097dfbab9d2a036b41ae5c97a359591cf2cf5c3f8dc6ca6455c0b8a7f22696"
+size = 346451
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/nipy/nibabel/7b5060e4bb105ed0c08c203db3dc5cf536d9c2aa/nibabel/tests/data/example4d.nii.gz"]
+tags = ["nifti", "edge-case"]
+description = "Gzipped NIfTI-1 4D (128x96x24x2 int16) written by FSL 3.3: two NIfTI extensions (code 6, comment) so vox_offset is 416, dim_info 57, qform=sform=1, oblique (~0.16 rad), LAS; pixdim[4] = 2000 with xyzt_units 10 (seconds): a real TR-units inconsistency."
+
+# --- nifti2 ---
+[[files]]
+path = "nibabel/tests/data/example_nifti2.nii.gz"
+sha256 = "a53e59e70eb0d8275a4fe347422a89551aee92d0eb1137a3444b1932a28c3fe2"
+size = 21160
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/nipy/nibabel/7b5060e4bb105ed0c08c203db3dc5cf536d9c2aa/nibabel/tests/data/example_nifti2.nii.gz"]
+tags = ["nifti", "edge-case"]
+description = "Gzipped NIfTI-2 single file (540-byte header, magic n+2), 32x20x12x2 int16 with two comment extensions (vox_offset 608), oblique, qform=sform=1: the NIfTI-2 counterpart of example4d."
+
+# --- pairs ---
+[[files]]
+path = "nibabel/tests/data/nifti1.hdr"
+sha256 = "356435fb06b67d6a62a437561424282683ab14611923a2e3862925d89ae3d816"
+size = 352
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/nipy/nibabel/7b5060e4bb105ed0c08c203db3dc5cf536d9c2aa/nibabel/tests/data/nifti1.hdr"]
+tags = ["nifti", "edge-case"]
+description = "NIfTI-1 pair header (magic ni1) only, 91x109x91 int16 at 2 mm, qform=sform=4 (MNI), LAS; no .img is distributed: header parsing of the two-file NIfTI-1 variant."
+
+[[files]]
+path = "nibabel/tests/data/nifti2.hdr"
+sha256 = "ec314df24ffb06e1735513980e4b58ada54045a828bb8bbe890a9f67501b8491"
+size = 544
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/nipy/nibabel/7b5060e4bb105ed0c08c203db3dc5cf536d9c2aa/nibabel/tests/data/nifti2.hdr"]
+tags = ["nifti", "edge-case"]
+description = "NIfTI-2 pair header (magic ni2, 540 bytes) only, same geometry as nifti1.hdr: header parsing of the two-file NIfTI-2 variant."
+
+# --- nifti1 ---
+[[files]]
+path = "nibabel/tests/data/standard.nii.gz"
+sha256 = "f9556106668e78b5a3ef56a0e7bcaa06a9d6a4f9a5aab0cd5548e198095a0bbd"
+size = 143
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/nipy/nibabel/7b5060e4bb105ed0c08c203db3dc5cf536d9c2aa/nibabel/tests/data/standard.nii.gz"]
+tags = ["nifti", "edge-case"]
+description = "Tiny gzipped NIfTI-1 mask (4x5x7 uint8, 1x3x2 mm) generated by gen_standard.py: qform_code 0 with sform_code 2 (sform only) and xyzt_units 0 (unknown units)."
+
+# --- mgh ---
+[[files]]
+path = "nibabel/tests/data/test.mgz"
+sha256 = "ee0d09022fa30dca0c16959a769893141122fe8c04b19708e2264576d2b7a6e9"
+size = 680
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/nipy/nibabel/7b5060e4bb105ed0c08c203db3dc5cf536d9c2aa/nibabel/tests/data/test.mgz"]
+tags = ["mgh", "edge-case"]
+description = "Gzipped MGH (3x4x5x2 float32, big-endian as MGH always is) whose direction-cosine matrix Mdc = [[1,2,3],[2,3,1],[3,1,2]] is neither unit-norm nor orthogonal (readers must normalise; nibabel yields an oblique SAR affine), with TR 2 ms and FoV 3 in the scan-parameter footer: compact MGZ reader test."
+
+# --- docs ---
+[[files]]
+path = "nibabel/doc/source/downloads/someones_epi.nii.gz"
+sha256 = "612d459e8965dd292da88b5b08c45c33170fc9b2a0cb900592f79d3ecf3f100c"
+size = 93766
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/nipy/nibabel/7b5060e4bb105ed0c08c203db3dc5cf536d9c2aa/doc/source/downloads/someones_epi.nii.gz"]
+tags = ["nifti", "func", "real"]
+description = "nibabel's coordinate-systems tutorial EPI (53x61x33 at 3 mm, uint8 with scaling slope 0.377/inter 7.74, qform=sform=4, oblique ~0.3 rad, RAS)."
+
+[[files]]
+path = "nibabel/doc/source/downloads/someones_anatomy.nii.gz"
+sha256 = "90ac41bfa42c3368e8627e6acd42480a0b06a329ea23c398480102cfa8016bd3"
+size = 191449
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/nipy/nibabel/7b5060e4bb105ed0c08c203db3dc5cf536d9c2aa/doc/source/downloads/someones_anatomy.nii.gz"]
+tags = ["nifti", "anat", "real"]
+description = "nibabel's coordinate-systems tutorial anatomical (57x67x56 at 2.75 mm, uint8 scaled, qform=sform=4, RAS); pairs with someones_epi for affine/coordinate tests."

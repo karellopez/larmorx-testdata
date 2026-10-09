@@ -1,0 +1,39 @@
+# Provenance, licence and file rationale: docs/sources/openneuro-ds005371.md
+
+[collection]
+id = "openneuro-ds005371"
+title = "Multi-metabolite edited MRS test-retest (OpenNeuro ds005371)"
+licence = "CC0-1.0"
+source_url = "https://openneuro.org/datasets/ds005371/versions/2.3.3"
+version = "2.3.3 (git 7187f832f0a5700b45a1191d8eb737838e5c49a7)"
+citation = "Archibald J, Bouchard AE, Noeske R, Shungu DC, Mikkelsen M (2025). Test-retest reliability of multi-metabolite edited MRS at 3T using PRESS and sLASER. Magnetic Resonance in Medicine. doi:10.1002/mrm.70161. Dataset: OpenNeuro ds005371 v2.3.3, doi:10.18112/openneuro.ds005371.v2.3.3"
+description = "NIfTI-2 with complex128 data, 7 dimensions and a NIfTI-MRS extension."
+
+# --- metadata ---
+[[files]]
+path = "openneuro/ds005371/dataset_description.json"
+sha256 = "9c87c74bc3e136d8b61bbedd37e888696f80ff6a3b29a1622c9d6e9789937fa2"
+size = 1027
+tier = "smoke"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds005371/dataset_description.json?versionId=FyVez0_IQ5M29uFBJmJ8SOXmIrCkT4ye", "https://openneuro.org/crn/datasets/ds005371/snapshots/2.3.3/files/dataset_description.json"]
+tags = ["json"]
+description = "BIDS dataset description; its License field (CC0) is the licence evidence."
+
+# --- mrs ---
+[[files]]
+path = "openneuro/ds005371/sub-07/ses-02/mrs/sub-07_ses-02_acq-megaslaser_mrsref.nii.gz"
+sha256 = "4e3a67f7759e9fb75352ee30e301c3b8090360ee405c5a85203bcd24ec989a8e"
+size = 3660984
+tier = "standard"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds005371/sub-07/ses-02/mrs/sub-07_ses-02_acq-megaslaser_mrsref.nii.gz?versionId=7awqfqxJX3b1hAFm129acc19CbDPpRhL", "https://openneuro.org/crn/datasets/ds005371/objects/SHA256E-s3660984--4e3a67f7759e9fb75352ee30e301c3b8090360ee405c5a85203bcd24ec989a8e.nii.gz"]
+tags = ["nifti", "mrs", "edge-case", "real"]
+description = "NIfTI-MRS reference scan: NIfTI-2 (540-byte header), complex128, dim[0] = 7 (1x1x1x4096x32x2x2), header extension ecode 44 (NIfTI-MRS JSON), LPI."
+
+[[files]]
+path = "openneuro/ds005371/sub-07/ses-02/mrs/sub-07_ses-02_acq-megaslaser_mrsref.json"
+sha256 = "b660a16f37077310dee4e3113348450bab830b599cb83856a4fffb35c1ed1f4c"
+size = 805
+tier = "smoke"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds005371/sub-07/ses-02/mrs/sub-07_ses-02_acq-megaslaser_mrsref.json?versionId=u65ldo5U_mzmL1fcSMCA7DEiwxSBo8yX", "https://openneuro.org/crn/datasets/ds005371/snapshots/2.3.3/files/sub-07:ses-02:mrs:sub-07_ses-02_acq-megaslaser_mrsref.json"]
+tags = ["json", "mrs"]
+description = "BIDS sidecar of sub-07_ses-02_acq-megaslaser_mrsref.nii.gz."

@@ -1,0 +1,48 @@
+# Provenance, licence and file rationale: docs/sources/openneuro-ds000222.md
+
+[collection]
+id = "openneuro-ds000222"
+title = "Sequential Inference VBM (OpenNeuro ds000222)"
+licence = "CC0-1.0"
+source_url = "https://openneuro.org/datasets/ds000222/versions/1.0.1"
+version = "1.0.1 (git cea4ab912aba0d8302d4f20af5e8f994a27efec4)"
+citation = "FitzGerald THB, Haemmerer D, Friston KJ, Li S-C, Dolan RJ (2017). Sequential inference as a mode of cognition and its correlates in fronto-parietal and hippocampal brain regions. PLoS Computational Biology. Dataset: OpenNeuro ds000222 v1.0.1 (OpenfMRI accession ds000222), doi:10.18112/openneuro.ds000222.v1.0.1"
+description = "Rare storage orientations (ASR) and extreme obliquity (~43 degrees)."
+
+# --- metadata ---
+[[files]]
+path = "openneuro/ds000222/dataset_description.json"
+sha256 = "75c3759aef05fd00ffa2b6abded7b6740472b805f4c24bbf263c73c9ef124110"
+size = 604
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds000222/objects/4a6db14296847ee2f98aab2c22e97d8ee7c111b7?filename=dataset_description.json", "https://openneuro.org/crn/datasets/ds000222/snapshots/1.0.1/files/dataset_description.json"]
+tags = ["json"]
+description = "BIDS dataset description; its License field (CC0) is the licence evidence."
+
+# --- anat ---
+[[files]]
+path = "openneuro/ds000222/sub-3107/anat/sub-3107_T1w.nii.gz"
+sha256 = "5ba8188cf8614d297d39af59526bb0f2ecf11297be3793d2dfaea2921216d8ce"
+size = 10820873
+tier = "standard"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds000222/sub-3107/anat/sub-3107_T1w.nii.gz?versionId=wICAmt7fKijKW_7I0c8.2juBSLM18bm3", "https://openneuro.org/crn/datasets/ds000222/objects/MD5E-s10820873--e443d4e9ce79e23665775a0cac306cfa.nii.gz"]
+tags = ["nifti", "anat", "edge-case", "real", "T1w"]
+description = "ASR storage orientation (rare: first axis anterior), float32 FreeSurfer-written, oblique (~0.36 rad)."
+
+[[files]]
+path = "openneuro/ds000222/T1w.json"
+sha256 = "b0a4babf10affe481e4d0712a1a1485a4278852e1525fa7fbd368982b331e46b"
+size = 226
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds000222/objects/3ab4a0ed48c2a1c2001da9fca19db014c8c9976f?filename=T1w.json", "https://openneuro.org/crn/datasets/ds000222/snapshots/1.0.1/files/T1w.json"]
+tags = ["json", "anat", "T1w"]
+description = "BIDS top-level sidecar inherited by sub-3107_T1w.nii.gz."
+
+[[files]]
+path = "openneuro/ds000222/sub-4143/anat/sub-4143_T1w.nii.gz"
+sha256 = "2ef4eeef0922e4bd3d90f7a283ebe7a5e78fa52a49368094d847a6631dc4599e"
+size = 9493278
+tier = "standard"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds000222/sub-4143/anat/sub-4143_T1w.nii.gz?versionId=ACUmzRXdx3gocpTm0pWFSjd0wpfj2KP8", "https://openneuro.org/crn/datasets/ds000222/objects/MD5E-s9493278--69a144c4446a24c62c095832ab46d892.nii.gz"]
+tags = ["nifti", "anat", "edge-case", "real", "T1w"]
+description = "Extremely oblique T1w (obliquity ~0.75 rad, about 43 degrees) in PIR storage, float32: worst-case obliquity for reorientation and resampling."

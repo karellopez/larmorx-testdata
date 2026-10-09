@@ -1,0 +1,39 @@
+# Provenance, licence and file rationale: docs/sources/openneuro-ds003020.md
+
+[collection]
+id = "openneuro-ds003020"
+title = "Natural language listening fMRI (OpenNeuro ds003020)"
+licence = "CC0-1.0"
+source_url = "https://openneuro.org/datasets/ds003020/versions/4.0.0"
+version = "4.0.0 (git eabe82f1478de096d6a7670363b9088cc9584199)"
+citation = "LeBel A, Wagner L, Jain S, et al. (2023). A natural language fMRI dataset for voxelwise encoding models. Scientific Data 10:555. doi:10.1038/s41597-023-02437-z. Dataset: OpenNeuro ds003020 v4.0.0"
+description = "A truncated uncompressed NIfTI as published (negative test)."
+
+# --- metadata ---
+[[files]]
+path = "openneuro/ds003020/dataset_description.json"
+sha256 = "66d4051932d66b994b204352d4a8e75930027838d4ee59044c7cabf90f4651a3"
+size = 1233
+tier = "smoke"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds003020/dataset_description.json?versionId=Pr3BJJmh3Jsz50otkVQjPlrgTUAMvXQf", "https://openneuro.org/crn/datasets/ds003020/snapshots/4.0.0/files/dataset_description.json"]
+tags = ["json"]
+description = "BIDS dataset description; its License field (CC0) is the licence evidence."
+
+# --- func ---
+[[files]]
+path = "openneuro/ds003020/sub-UTS10/ses-5/func/sub-UTS10_ses-5_task-wheretheressmoke_run-4_bold.nii"
+sha256 = "a34234eec6355def016f35dc82f8793b48095596e915cee861ae0b8edc972348"
+size = 9906
+tier = "smoke"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds003020/sub-UTS10/ses-5/func/sub-UTS10_ses-5_task-wheretheressmoke_run-4_bold.nii?versionId=tBNgMyIOd0skeCUTDHxg52W_kRFSXtoY", "https://openneuro.org/crn/datasets/ds003020/objects/MD5E-s9906--fd81e8260d438adb58f6b07020dda687.nii"]
+tags = ["nifti", "func", "bold", "malformed", "real"]
+description = "CORRUPT as published: an uncompressed .nii of 9,906 bytes whose header declares 84x84x54x311 uint16 (~274 MB of voxels). Negative test: readers must report a truncated file instead of crashing or reading garbage."
+
+[[files]]
+path = "openneuro/ds003020/task-wheretheressmoke_bold.json"
+sha256 = "fa80bd418ad9e0626ec18c1cc2313faaf0e6e21ae713f33eb7cb07ba6dc5705b"
+size = 397
+tier = "smoke"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds003020/task-wheretheressmoke_bold.json?versionId=.abZ2NXVdUH6JvITzw3V4GlVuwLBzN5R", "https://openneuro.org/crn/datasets/ds003020/snapshots/4.0.0/files/task-wheretheressmoke_bold.json"]
+tags = ["json", "func", "bold"]
+description = "BIDS top-level sidecar inherited by sub-UTS10_ses-5_task-wheretheressmoke_run-4_bold.nii."

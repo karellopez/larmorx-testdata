@@ -1,0 +1,30 @@
+# Provenance, licence and file rationale: docs/sources/openneuro-ds001972.md
+
+[collection]
+id = "openneuro-ds001972"
+title = "SVNDL anatomical data (OpenNeuro ds001972)"
+licence = "CC0-1.0"
+source_url = "https://openneuro.org/datasets/ds001972/versions/1.0.3"
+version = "1.0.3 (git 8146bd33f872fefb0e066e7ce68cd8412c137fdf)"
+citation = "Kohler PJ, Norcia AM. SVNDL anatomical data. OpenNeuro ds001972 v1.0.3, doi:10.18112/openneuro.ds001972.v1.0.3; see Kohler PJ, Cottereau BR, Norcia AM (2019). Scientific Reports, doi:10.1038/s41598-019-45036-y"
+description = "A coronal-like LIP slab, ~43 degrees oblique, stored as 4D with one volume."
+
+# --- metadata ---
+[[files]]
+path = "openneuro/ds001972/dataset_description.json"
+sha256 = "43182781375524ee0ee69f472edd89d51fd195c37ea139f74f281b9187430466"
+size = 711
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds001972/objects/b80e67da0e8920c3f5711a9f37d955ec93386a85?filename=dataset_description.json", "https://openneuro.org/crn/datasets/ds001972/snapshots/1.0.3/files/dataset_description.json"]
+tags = ["json"]
+description = "BIDS dataset description; its License field (CC0) is the licence evidence."
+
+# --- anat ---
+[[files]]
+path = "openneuro/ds001972/sub-0018/ses-01/anat/sub-0018_ses-01_run-01_inplaneT1.nii.gz"
+sha256 = "ff145d008e4b1b41d35c998f6ead420d95f4965a2d6353a856f5f20ba5868026"
+size = 2108810
+tier = "standard"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds001972/sub-0018/ses-01/anat/sub-0018_ses-01_run-01_inplaneT1.nii.gz?versionId=ZREbyOY_XE288DaJesQcEKbUraT.eKco", "https://openneuro.org/crn/datasets/ds001972/objects/MD5E-s2108810--41f0784889db52e9a7fbc85d5530af83.nii.gz"]
+tags = ["nifti", "anat", "edge-case", "real", "inplaneT1"]
+description = "LIP storage (coronal-like slab), obliquity ~0.75 rad, and dim[0] = 4 with a singleton 4th dimension (256x256x28x1) for a 3D anatomical."

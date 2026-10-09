@@ -1,0 +1,39 @@
+# Provenance, licence and file rationale: docs/sources/openneuro-ds000240.md
+
+[collection]
+id = "openneuro-ds000240"
+title = "Resting State Perfusion in Healthy Aging (OpenNeuro ds000240)"
+licence = "CC0-1.0"
+source_url = "https://openneuro.org/datasets/ds000240/versions/2.0.0"
+version = "2.0.0 (git 6159260a20d5258d196bd2846b811f6b2d2d2a06)"
+citation = "Galiano A, Garcia de Eulate R, Vidorreta M, Recio M, Riverol M, Zubieta JL, Fernandez-Seara MA. Resting State Perfusion in Healthy Aging. OpenNeuro ds000240 v2.0.0, doi:10.18112/openneuro.ds000240.v2.0.0"
+description = "A 4D series without a time step in the header (pixdim[4] = 0)."
+
+# --- metadata ---
+[[files]]
+path = "openneuro/ds000240/dataset_description.json"
+sha256 = "ed7594c3c3fdbb4dadafc42c07a0a3b4a8630a959f797d9f34d034f65b808729"
+size = 474
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds000240/objects/d07e3903e78f4f0a3be0600cb0f453019b17f692?filename=dataset_description.json", "https://openneuro.org/crn/datasets/ds000240/snapshots/2.0.0/files/dataset_description.json"]
+tags = ["json"]
+description = "BIDS dataset description; its License field (CC0) is the licence evidence."
+
+# --- perf ---
+[[files]]
+path = "openneuro/ds000240/sub-01/perf/sub-01_asl.nii.gz"
+sha256 = "ed1b1dd0394af2a5b041e8d6653ebd6c042146703e58c60e7bd720effb273904"
+size = 8476183
+tier = "standard"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds000240/sub-01/func/sub-01_task-restEyesOpen_asl.nii.gz?versionId=Xag9BNexsx54RgkOla9pPTHTIhPadr9l", "https://openneuro.org/crn/datasets/ds000240/objects/MD5E-s8476183--09ff24b6601423f837caa311245f0f49.nii.gz"]
+tags = ["nifti", "perf", "asl", "edge-case", "real"]
+description = "4D ASL series (64x57x16x110) with pixdim[4] = 0 (no TR in the header), scaled int16."
+
+[[files]]
+path = "openneuro/ds000240/sub-01/perf/sub-01_asl.json"
+sha256 = "d3838902c4aea11a2327aa65d0297713ff4187887dce62a0a8683d2be1cbe875"
+size = 5143
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds000240/objects/deb0f100ae29bf16a7642df057c7d0eae36b99b3?filename=sub-01_asl.json", "https://openneuro.org/crn/datasets/ds000240/snapshots/2.0.0/files/sub-01:perf:sub-01_asl.json"]
+tags = ["json", "perf", "asl"]
+description = "BIDS sidecar of sub-01_asl.nii.gz."

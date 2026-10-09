@@ -1,0 +1,39 @@
+# Provenance, licence and file rationale: docs/sources/openneuro-ds002155.md
+
+[collection]
+id = "openneuro-ds002155"
+title = "Mesial-to-lateral orthographic dissociation (OpenNeuro ds002155)"
+licence = "CC0-1.0"
+source_url = "https://openneuro.org/datasets/ds002155/versions/1.0.0"
+version = "1.0.0 (git 1af1eafa2dd72377d629bcbf2f2929ea43b8dbb9)"
+citation = "Bouhali F, Bezagu Z, Dehaene S, Cohen L. A mesial-to-lateral dissociation for orthographic processing in the visual cortex. OpenNeuro ds002155 v1.0.0, doi:10.18112/openneuro.ds002155.v1.0.0"
+description = "A 329 KB header extension before the voxel data."
+
+# --- metadata ---
+[[files]]
+path = "openneuro/ds002155/dataset_description.json"
+sha256 = "54baa5745e9c1079133e0d1e9b7209fdcb84cb963c41f87e01b2bbdb254ab2ba"
+size = 420
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds002155/objects/a0517dbf71cbac840c38fef9d22f7272d5c89a42?filename=dataset_description.json", "https://openneuro.org/crn/datasets/ds002155/snapshots/1.0.0/files/dataset_description.json"]
+tags = ["json"]
+description = "BIDS dataset description; its License field (CC0) is the licence evidence."
+
+# --- anat ---
+[[files]]
+path = "openneuro/ds002155/sub-30/anat/sub-30_T1w.nii.gz"
+sha256 = "d5223762fd93981f20f623645fbc647a022b05fb49fbb142883e8a1571ca1a50"
+size = 12739725
+tier = "standard"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds002155/sub-30/anat/sub-30_T1w.nii.gz?versionId=iAva0eqNwGqT_XPQlF4rdyg21KX5yF6O", "https://openneuro.org/crn/datasets/ds002155/objects/MD5E-s12739725--f66a5b7fb7b9a9b5bf33fd2e554a5dc6.nii.gz"]
+tags = ["nifti", "anat", "edge-case", "real", "T1w"]
+description = "Huge header extension: one ecode-0 extension of 328,992 bytes (dcmstack JSON) puts vox_offset at 329,344; readers that assume vox_offset 352 or read only the first kilobytes break. Also pixdim[4] = 2400 on a 3D image."
+
+[[files]]
+path = "openneuro/ds002155/sub-30/anat/sub-30_T1w.json"
+sha256 = "0c0a5bf2984ae8624849441e6bb7527ae4da7a566fecfb142809593a6ea4d030"
+size = 152109
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds002155/objects/a0ee30fe3134d482cc4a510435dafef16120a7ea?filename=sub-30_T1w.json", "https://openneuro.org/crn/datasets/ds002155/snapshots/1.0.0/files/sub-30:anat:sub-30_T1w.json"]
+tags = ["json", "anat", "T1w"]
+description = "BIDS sidecar of sub-30_T1w.nii.gz."

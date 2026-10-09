@@ -1,0 +1,39 @@
+# Provenance, licence and file rationale: docs/sources/openneuro-ds003345.md
+
+[collection]
+id = "openneuro-ds003345"
+title = "PenaltyKik.02 (OpenNeuro ds003345)"
+licence = "CC0-1.0"
+source_url = "https://openneuro.org/datasets/ds003345/versions/1.0.2"
+version = "1.0.2 (git 667a0c7791a720879ceb78f4f970633f5c3b294f)"
+citation = "McDonald K, Broderick W, Huettel S, Pearson J. PenaltyKik.02. OpenNeuro ds003345 v1.0.2, doi:10.18112/openneuro.ds003345.v1.0.2; see McDonald et al. (2019) Nature Communications and McDonald et al. (2020) Social Cognitive and Affective Neuroscience 15(4):383."
+description = "A GE BOLD whose TR is stored in milliseconds."
+
+# --- metadata ---
+[[files]]
+path = "openneuro/ds003345/dataset_description.json"
+sha256 = "240e49c2b307ced406cbb4cff5e36060364edc4be24e4e6fd8e3b2560cf06571"
+size = 1496
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds003345/objects/6c9219fb4581f5545fad416b6a543e2c73b904e1?filename=dataset_description.json", "https://openneuro.org/crn/datasets/ds003345/snapshots/1.0.2/files/dataset_description.json"]
+tags = ["json"]
+description = "BIDS dataset description; its License field (CC0) is the licence evidence."
+
+# --- func ---
+[[files]]
+path = "openneuro/ds003345/sub-22973/func/sub-22973_task-PenaltyKik_run-02_bold.nii.gz"
+sha256 = "55901ea50e4bfd02c7c188470b071f33fa2b1378fc90b4bd09df943dabec3f7b"
+size = 41803329
+tier = "standard"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds003345/sub-22973/func/sub-22973_task-PenaltyKik_run-02_bold.nii.gz?versionId=zWOhXXlDKk3jED0tsI249nTxovL76zqu", "https://openneuro.org/crn/datasets/ds003345/objects/MD5E-s41803329--af7b2f6612d1146488a2c5ea695a2dc7.nii.gz"]
+tags = ["nifti", "func", "edge-case", "real", "bold"]
+description = "TR stored in milliseconds: xyzt_units 18 (mm + ms) and pixdim[4] = 2000, while the sidecar says RepetitionTime 2.0 s; LPS; GE."
+
+[[files]]
+path = "openneuro/ds003345/sub-22973/func/sub-22973_task-PenaltyKik_run-02_bold.json"
+sha256 = "5563c5cb45b83e946b8ffac7d31f92179b06388268fbd09f5c2d84eaad69c594"
+size = 1468
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds003345/objects/fe60b35931f7cccb6940c570b97cf25adc5dadff?filename=sub-22973_task-PenaltyKik_run-02_bold.json", "https://openneuro.org/crn/datasets/ds003345/snapshots/1.0.2/files/sub-22973:func:sub-22973_task-PenaltyKik_run-02_bold.json"]
+tags = ["json", "func", "bold"]
+description = "BIDS sidecar of sub-22973_task-PenaltyKik_run-02_bold.nii.gz."

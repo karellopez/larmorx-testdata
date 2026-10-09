@@ -1,0 +1,386 @@
+# Provenance, licence and file rationale: docs/sources/openneuro-ds001600.md
+
+[collection]
+id = "openneuro-ds001600"
+title = "Example fieldmaps (OpenNeuro ds001600)"
+licence = "CC-BY-SA"
+source_url = "https://openneuro.org/datasets/ds001600/versions/1.0.0"
+version = "1.0.0 (git b36f484f8def727a929b366691bafbb41f8aab8c)"
+citation = "Cieslak M., Elliott M., Satterthwaite T. Example Fieldmaps. OpenNeuro ds001600, version 1.0.0 (Siemens Prisma, University of Pennsylvania)."
+description = "One subject with every Siemens fieldmap flavour used by SDCFlows: phase-difference (acq-v4), two-phase (acq-v1, acq-v2) and a PEPOLAR pair (dir-AP/PA), plus the short BOLD runs each one is IntendedFor and the T1w."
+
+# --- metadata ---
+[[files]]
+path = "openneuro/ds001600/dataset_description.json"
+sha256 = "aeb2893634a91dd1f502ae7e7c5e4dbda34c4fa562653609be518ea1e47ce093"
+size = 396
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds001600/objects/9a234443fc56db5016969a5be58c77665f0cb942?filename=dataset_description.json", "https://openneuro.org/crn/datasets/ds001600/snapshots/1.0.0/files/dataset_description.json"]
+tags = ["json"]
+description = "BIDS dataset description; License field 'CC-BY-SA' (version unspecified) is the licence evidence."
+
+[[files]]
+path = "openneuro/ds001600/task-rest_acq-PA_bold.json"
+sha256 = "925343c4c2c11a9d1aea64c3f824a451e54d64ad4b3586f8a6dd28833d540226"
+size = 25
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds001600/objects/f0bbd7af1f9b254818394535d9d7f28b08a9e191?filename=task-rest_acq-PA_bold.json", "https://openneuro.org/crn/datasets/ds001600/snapshots/1.0.0/files/task-rest_acq-PA_bold.json"]
+tags = ["json", "func", "bold"]
+description = "Top-level sidecar (TaskName only) inherited by the acq-PA BOLD."
+
+[[files]]
+path = "openneuro/ds001600/task-rest_acq-v1_bold.json"
+sha256 = "925343c4c2c11a9d1aea64c3f824a451e54d64ad4b3586f8a6dd28833d540226"
+size = 25
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds001600/objects/f0bbd7af1f9b254818394535d9d7f28b08a9e191?filename=task-rest_acq-v1_bold.json", "https://openneuro.org/crn/datasets/ds001600/snapshots/1.0.0/files/task-rest_acq-v1_bold.json"]
+tags = ["json", "func", "bold"]
+description = "Top-level sidecar (TaskName only) inherited by the acq-v1 BOLD."
+
+[[files]]
+path = "openneuro/ds001600/task-rest_acq-v2_bold.json"
+sha256 = "925343c4c2c11a9d1aea64c3f824a451e54d64ad4b3586f8a6dd28833d540226"
+size = 25
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds001600/objects/f0bbd7af1f9b254818394535d9d7f28b08a9e191?filename=task-rest_acq-v2_bold.json", "https://openneuro.org/crn/datasets/ds001600/snapshots/1.0.0/files/task-rest_acq-v2_bold.json"]
+tags = ["json", "func", "bold"]
+description = "Top-level sidecar (TaskName only) inherited by the acq-v2 BOLD."
+
+[[files]]
+path = "openneuro/ds001600/task-rest_acq-v4_bold.json"
+sha256 = "925343c4c2c11a9d1aea64c3f824a451e54d64ad4b3586f8a6dd28833d540226"
+size = 25
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds001600/objects/f0bbd7af1f9b254818394535d9d7f28b08a9e191?filename=task-rest_acq-v4_bold.json", "https://openneuro.org/crn/datasets/ds001600/snapshots/1.0.0/files/task-rest_acq-v4_bold.json"]
+tags = ["json", "func", "bold"]
+description = "Top-level sidecar (TaskName only) inherited by the acq-v4 BOLD."
+
+# --- anat ---
+[[files]]
+path = "openneuro/ds001600/sub-1/anat/sub-1_T1w.nii.gz"
+sha256 = "a902179977c5c0611423642a25c87d9c5c412318392f6a13f01c58d41eeb6e5c"
+size = 7368404
+tier = "standard"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds001600/sub-1/anat/sub-1_T1w.nii.gz?versionId=9QGFnHWGph3t.VuqLr8LnlLRYXQ3IDW4", "https://openneuro.org/crn/datasets/ds001600/objects/MD5E-s7368404--6b9b7ed2fa2b5df1f72e4737d65b7783.nii.gz"]
+tags = ["nifti", "anat", "T1w", "real"]
+description = "Siemens Prisma T1w (176x256x256, 1 mm, sagittal slices stored RAS) with scaled int16 data (scl_slope 0.0121, scl_inter 396.5): anatomical reference for fieldmap/SDC workflows."
+
+[[files]]
+path = "openneuro/ds001600/sub-1/anat/sub-1_T1w.json"
+sha256 = "d060d85b839bfb9e2c264fd5c602ac60ce638b8fd2553143edabe0913ea85103"
+size = 1490
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds001600/objects/2c5587043e88efe77add51e8731dbe4c7212ca86?filename=sub-1_T1w.json", "https://openneuro.org/crn/datasets/ds001600/snapshots/1.0.0/files/sub-1:anat:sub-1_T1w.json"]
+tags = ["json", "anat", "T1w"]
+description = "T1w sidecar (Siemens Prisma_fit, 3 T, EchoTime/RepetitionTime)."
+
+# --- fmap-phasediff ---
+[[files]]
+path = "openneuro/ds001600/sub-1/fmap/sub-1_acq-v4_magnitude1.nii.gz"
+sha256 = "2e4adda3a5938e903c1239900b1e88494f071c1b8dc31ab614e0b98d87afdd4c"
+size = 165545
+tier = "smoke"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds001600/sub-1/fmap/sub-1_acq-v4_magnitude1.nii.gz?versionId=hT3U3ZN7nZaEFNX9Jvm52d539ZSZxXrn", "https://openneuro.org/crn/datasets/ds001600/objects/MD5E-s165545--3839906c7c43d10f8af60727cbb44e41.nii.gz"]
+tags = ["nifti", "fmap", "magnitude1", "real"]
+description = "Phase-difference fieldmap set (acq-v4): first-echo magnitude (TE 4 ms) of the phase-difference fieldmap. 64x64x44 at 3.75x3.75x4 mm, LAS."
+
+[[files]]
+path = "openneuro/ds001600/sub-1/fmap/sub-1_acq-v4_magnitude1.json"
+sha256 = "597c9376be2538b237610f6c4a4637cd6d5bf64984dcd57c3d39f0ba494520d0"
+size = 1509
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds001600/objects/aa6e433fa5a5d2ca6b01d31e70feb977b1b7ce2a?filename=sub-1_acq-v4_magnitude1.json", "https://openneuro.org/crn/datasets/ds001600/snapshots/1.0.0/files/sub-1:fmap:sub-1_acq-v4_magnitude1.json"]
+tags = ["json", "fmap", "magnitude1"]
+description = "Sidecar of acq-v4 magnitude1."
+
+[[files]]
+path = "openneuro/ds001600/sub-1/fmap/sub-1_acq-v4_magnitude2.nii.gz"
+sha256 = "d606ed01fe32edea9538ee5ea3c44e3affc4f6588ab27af0fd6857591ac5f01b"
+size = 153256
+tier = "smoke"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds001600/sub-1/fmap/sub-1_acq-v4_magnitude2.nii.gz?versionId=2DfMlgR382tmBj28Br546LhsREoUBxBT", "https://openneuro.org/crn/datasets/ds001600/objects/MD5E-s153256--94dbb69db9a8ec016ea6847e54767ff8.nii.gz"]
+tags = ["nifti", "fmap", "magnitude2", "real"]
+description = "Phase-difference fieldmap set (acq-v4): second-echo magnitude (TE 6.46 ms). 64x64x44 at 3.75x3.75x4 mm, LAS."
+
+[[files]]
+path = "openneuro/ds001600/sub-1/fmap/sub-1_acq-v4_magnitude2.json"
+sha256 = "e3785c3b08a00ce81e3fd63bdd69d0ee876be6802cca4fba829403764eb52919"
+size = 1530
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds001600/objects/1ff35987a488931490f6059af12c6b44d225172a?filename=sub-1_acq-v4_magnitude2.json", "https://openneuro.org/crn/datasets/ds001600/snapshots/1.0.0/files/sub-1:fmap:sub-1_acq-v4_magnitude2.json"]
+tags = ["json", "fmap", "magnitude2"]
+description = "Sidecar of acq-v4 magnitude2."
+
+[[files]]
+path = "openneuro/ds001600/sub-1/fmap/sub-1_acq-v4_phasediff.nii.gz"
+sha256 = "7838f803a76a84f0ccf963b35b64af1ee117785bc930f9dc31b75e52583eced4"
+size = 296126
+tier = "smoke"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds001600/sub-1/fmap/sub-1_acq-v4_phasediff.nii.gz?versionId=pChO9OxNit.pRizE5HGPFsg37w1AMwFO", "https://openneuro.org/crn/datasets/ds001600/objects/MD5E-s296126--964bf4b02e7f3aea632e2164e6c006ee.nii.gz"]
+tags = ["nifti", "fmap", "phasediff", "real"]
+description = "Phase-difference fieldmap set (acq-v4): phase-difference map (Siemens, int16 scanner units 0..4095 for -pi..pi) with EchoTime1/EchoTime2 and IntendedFor the acq-v4 BOLD: the most common SDC input. 64x64x44 at 3.75x3.75x4 mm, LAS."
+
+[[files]]
+path = "openneuro/ds001600/sub-1/fmap/sub-1_acq-v4_phasediff.json"
+sha256 = "bc5a80108e6a8745fba9ffc61dfb2efa963e2e4981838ff8f03a06eb0305ea02"
+size = 1518
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds001600/objects/f4163c3a5efef2a0c23fd53ab1a875b1047b74f4?filename=sub-1_acq-v4_phasediff.json", "https://openneuro.org/crn/datasets/ds001600/snapshots/1.0.0/files/sub-1:fmap:sub-1_acq-v4_phasediff.json"]
+tags = ["json", "fmap", "phasediff"]
+description = "Sidecar of acq-v4 phasediff."
+
+# --- fmap-twophase-v1 ---
+[[files]]
+path = "openneuro/ds001600/sub-1/fmap/sub-1_acq-v1_magnitude1.nii.gz"
+sha256 = "8fe8ee59def32a49f703522385fe5d837f83f9ea202f10ed5d6f49c5240fdc3f"
+size = 167536
+tier = "standard"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds001600/sub-1/fmap/sub-1_acq-v1_magnitude1.nii.gz?versionId=iSZaOcAwpCXt7y9BhOG5gLcoRV36_mWn", "https://openneuro.org/crn/datasets/ds001600/objects/MD5E-s167536--cb1dc07fac01e8bf1edc2e1ec18c127f.nii.gz"]
+tags = ["nifti", "fmap", "magnitude1", "real"]
+description = "Two-phase ('phase1/phase2') fieldmap set acq-v1: magnitude of echo 1; the fieldmap is computed from the two phase images and their EchoTimes, IntendedFor the acq-v1 BOLD."
+
+[[files]]
+path = "openneuro/ds001600/sub-1/fmap/sub-1_acq-v1_magnitude1.json"
+sha256 = "ec2ecd9f5f1c41c2fe830c4feddca0f6b0e6195f9ee691675370e4e0885f8f40"
+size = 1542
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds001600/objects/99423780e94da668042e66f904c8306824024d27?filename=sub-1_acq-v1_magnitude1.json", "https://openneuro.org/crn/datasets/ds001600/snapshots/1.0.0/files/sub-1:fmap:sub-1_acq-v1_magnitude1.json"]
+tags = ["json", "fmap", "magnitude1"]
+description = "Sidecar of acq-v1 magnitude1."
+
+[[files]]
+path = "openneuro/ds001600/sub-1/fmap/sub-1_acq-v1_magnitude2.nii.gz"
+sha256 = "558670a464818563004d1e05e0bc228af690e62f60ae0fc9cc68752bfb73ff66"
+size = 163002
+tier = "standard"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds001600/sub-1/fmap/sub-1_acq-v1_magnitude2.nii.gz?versionId=jSxwRkUfoaPlgTvx50wOUQFq6zG2JyP6", "https://openneuro.org/crn/datasets/ds001600/objects/MD5E-s163002--86f20afb1ed6b6175e85967b39f372c3.nii.gz"]
+tags = ["nifti", "fmap", "magnitude2", "real"]
+description = "Two-phase ('phase1/phase2') fieldmap set acq-v1: magnitude of echo 2; the fieldmap is computed from the two phase images and their EchoTimes, IntendedFor the acq-v1 BOLD."
+
+[[files]]
+path = "openneuro/ds001600/sub-1/fmap/sub-1_acq-v1_magnitude2.json"
+sha256 = "04cc2e2dc797c909c69f1ca3d1aa36d6df6ecafe689ae3403b3401139e72f7c6"
+size = 1563
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds001600/objects/a1f88f6909feeaae84a63bd5c8e5170cf232312f?filename=sub-1_acq-v1_magnitude2.json", "https://openneuro.org/crn/datasets/ds001600/snapshots/1.0.0/files/sub-1:fmap:sub-1_acq-v1_magnitude2.json"]
+tags = ["json", "fmap", "magnitude2"]
+description = "Sidecar of acq-v1 magnitude2."
+
+[[files]]
+path = "openneuro/ds001600/sub-1/fmap/sub-1_acq-v1_phase1.nii.gz"
+sha256 = "6aeba2060ea20e40ed5cc9ad3f27c715cd6e37d27c2eb065d73059bc8aa9596f"
+size = 306676
+tier = "standard"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds001600/sub-1/fmap/sub-1_acq-v1_phase1.nii.gz?versionId=nkvr1u6jBuKZtSuvOwMAtXk86YTk.dsr", "https://openneuro.org/crn/datasets/ds001600/objects/MD5E-s306676--8c2dd071885b8e71b9f5c92fd60e945a.nii.gz"]
+tags = ["nifti", "fmap", "phase1", "real"]
+description = "Two-phase ('phase1/phase2') fieldmap set acq-v1: phase of echo 1 (TE 4 ms); the fieldmap is computed from the two phase images and their EchoTimes, IntendedFor the acq-v1 BOLD."
+
+[[files]]
+path = "openneuro/ds001600/sub-1/fmap/sub-1_acq-v1_phase1.json"
+sha256 = "d6ca55437024d4b509ca5203b0c96c5ae2f05ccb26029c12ef375835c64ed66b"
+size = 1604
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds001600/objects/f30e1281131a16c273813764958b5093017a91b7?filename=sub-1_acq-v1_phase1.json", "https://openneuro.org/crn/datasets/ds001600/snapshots/1.0.0/files/sub-1:fmap:sub-1_acq-v1_phase1.json"]
+tags = ["json", "fmap", "phase1"]
+description = "Sidecar of acq-v1 phase1."
+
+[[files]]
+path = "openneuro/ds001600/sub-1/fmap/sub-1_acq-v1_phase2.nii.gz"
+sha256 = "718120635367b7ae9d57a8ef5a33b7b07ba009fade3e7c8847d3e2b168e7c1aa"
+size = 307809
+tier = "standard"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds001600/sub-1/fmap/sub-1_acq-v1_phase2.nii.gz?versionId=bwAgm59X_WO6is139QCP6Ei7WVVUt90f", "https://openneuro.org/crn/datasets/ds001600/objects/MD5E-s307809--6c791fdba874ef448eb6e182887fc791.nii.gz"]
+tags = ["nifti", "fmap", "phase2", "real"]
+description = "Two-phase ('phase1/phase2') fieldmap set acq-v1: phase of echo 2 (TE 7.11 ms); the fieldmap is computed from the two phase images and their EchoTimes, IntendedFor the acq-v1 BOLD."
+
+[[files]]
+path = "openneuro/ds001600/sub-1/fmap/sub-1_acq-v1_phase2.json"
+sha256 = "3019ad3192a17cd46e0729512e8f071321e538f906354894128dcd1d8769ae68"
+size = 1625
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds001600/objects/46a18c226b94c96d3ec1efdbaa67871d23232b7c?filename=sub-1_acq-v1_phase2.json", "https://openneuro.org/crn/datasets/ds001600/snapshots/1.0.0/files/sub-1:fmap:sub-1_acq-v1_phase2.json"]
+tags = ["json", "fmap", "phase2"]
+description = "Sidecar of acq-v1 phase2."
+
+# --- fmap-twophase-v2 ---
+[[files]]
+path = "openneuro/ds001600/sub-1/fmap/sub-1_acq-v2_magnitude1.nii.gz"
+sha256 = "e407d05ed7c0a4215a585c9f9621c03668ba06a244bae5ccdbe1d2100bbaa707"
+size = 167559
+tier = "standard"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds001600/sub-1/fmap/sub-1_acq-v2_magnitude1.nii.gz?versionId=LEBRGs1ovHi95vkvKxjW18nAh8VOiHQF", "https://openneuro.org/crn/datasets/ds001600/objects/MD5E-s167559--461b76e18d22fe0b6ebf5519bbad1766.nii.gz"]
+tags = ["nifti", "fmap", "magnitude1", "real"]
+description = "Two-phase ('phase1/phase2') fieldmap set acq-v2: magnitude of echo 1; the fieldmap is computed from the two phase images and their EchoTimes, IntendedFor the acq-v2 BOLD."
+
+[[files]]
+path = "openneuro/ds001600/sub-1/fmap/sub-1_acq-v2_magnitude1.json"
+sha256 = "6557d246443be6e2384606ed24de19f794e09166d80fe3dc1978fbb336241bc4"
+size = 1542
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds001600/objects/c3af77f65fbb412542bfd2776a428a8dbd0bfc47?filename=sub-1_acq-v2_magnitude1.json", "https://openneuro.org/crn/datasets/ds001600/snapshots/1.0.0/files/sub-1:fmap:sub-1_acq-v2_magnitude1.json"]
+tags = ["json", "fmap", "magnitude1"]
+description = "Sidecar of acq-v2 magnitude1."
+
+[[files]]
+path = "openneuro/ds001600/sub-1/fmap/sub-1_acq-v2_magnitude2.nii.gz"
+sha256 = "e699bbf216fc383bcc3ded868fa2f6c6ab40a7152cb8e4fb5c17cb41bc8585d8"
+size = 164498
+tier = "standard"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds001600/sub-1/fmap/sub-1_acq-v2_magnitude2.nii.gz?versionId=6np_.AGP3HVpLxt.1yHLhUew5A9zpULb", "https://openneuro.org/crn/datasets/ds001600/objects/MD5E-s164498--30c5455bcd2a1dae2f28bed23f30f4a3.nii.gz"]
+tags = ["nifti", "fmap", "magnitude2", "real"]
+description = "Two-phase ('phase1/phase2') fieldmap set acq-v2: magnitude of echo 2; the fieldmap is computed from the two phase images and their EchoTimes, IntendedFor the acq-v2 BOLD."
+
+[[files]]
+path = "openneuro/ds001600/sub-1/fmap/sub-1_acq-v2_magnitude2.json"
+sha256 = "7c3b20c450ad679035a0760d3a559e6d521affe62a58fc3c10060d1b430853c4"
+size = 1563
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds001600/objects/4b60dc76935bfed1911d809713bef7fb9f732409?filename=sub-1_acq-v2_magnitude2.json", "https://openneuro.org/crn/datasets/ds001600/snapshots/1.0.0/files/sub-1:fmap:sub-1_acq-v2_magnitude2.json"]
+tags = ["json", "fmap", "magnitude2"]
+description = "Sidecar of acq-v2 magnitude2."
+
+[[files]]
+path = "openneuro/ds001600/sub-1/fmap/sub-1_acq-v2_phase1.nii.gz"
+sha256 = "3c1a706aaea5ec43d6c19704ea020f39adfdd822f0c37e0f679d96755ae701ee"
+size = 306595
+tier = "standard"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds001600/sub-1/fmap/sub-1_acq-v2_phase1.nii.gz?versionId=b5JgPh6uO3bVEcYegLCV.RFckBLz4MnD", "https://openneuro.org/crn/datasets/ds001600/objects/MD5E-s306595--ab860d7cc303470298749cc3681f9a41.nii.gz"]
+tags = ["nifti", "fmap", "phase1", "real"]
+description = "Two-phase ('phase1/phase2') fieldmap set acq-v2: phase of echo 1 (TE 4 ms); the fieldmap is computed from the two phase images and their EchoTimes, IntendedFor the acq-v2 BOLD."
+
+[[files]]
+path = "openneuro/ds001600/sub-1/fmap/sub-1_acq-v2_phase1.json"
+sha256 = "90d672c82d23d3f4b6110ff0778194792743a1ca1ef65abf0b2b92677d2e4552"
+size = 1603
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds001600/objects/c5d8cbb24cbcdf291130ab503687f4d4f4d80778?filename=sub-1_acq-v2_phase1.json", "https://openneuro.org/crn/datasets/ds001600/snapshots/1.0.0/files/sub-1:fmap:sub-1_acq-v2_phase1.json"]
+tags = ["json", "fmap", "phase1"]
+description = "Sidecar of acq-v2 phase1."
+
+[[files]]
+path = "openneuro/ds001600/sub-1/fmap/sub-1_acq-v2_phase2.nii.gz"
+sha256 = "73ecefe4ca50db1acff2a4dbbe48ddbae3ef6675331f77795caf6afa90f867a0"
+size = 307377
+tier = "standard"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds001600/sub-1/fmap/sub-1_acq-v2_phase2.nii.gz?versionId=CSDkh8iOBnpv6pZ6xVI8jX81UhlZNswD", "https://openneuro.org/crn/datasets/ds001600/objects/MD5E-s307377--988adf207d6d2b6cb917b0f6b5d2f687.nii.gz"]
+tags = ["nifti", "fmap", "phase2", "real"]
+description = "Two-phase ('phase1/phase2') fieldmap set acq-v2: phase of echo 2 (TE 7.11 ms); the fieldmap is computed from the two phase images and their EchoTimes, IntendedFor the acq-v2 BOLD."
+
+[[files]]
+path = "openneuro/ds001600/sub-1/fmap/sub-1_acq-v2_phase2.json"
+sha256 = "3f811587928f141fe8681dca3fd146692c0503c6e0fced53a25fc083d0fd0b67"
+size = 1595
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds001600/objects/25753c031f5c0764d390d2b9624cb3d88dc91ef3?filename=sub-1_acq-v2_phase2.json", "https://openneuro.org/crn/datasets/ds001600/snapshots/1.0.0/files/sub-1:fmap:sub-1_acq-v2_phase2.json"]
+tags = ["json", "fmap", "phase2"]
+description = "Sidecar of acq-v2 phase2."
+
+# --- fmap-pepolar ---
+[[files]]
+path = "openneuro/ds001600/sub-1/fmap/sub-1_dir-AP_epi.nii.gz"
+sha256 = "2cd45879780a430e35d026150a10a80e4cf03d8cb7649f46b5eeecbd8cbfc7cd"
+size = 1666139
+tier = "standard"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds001600/sub-1/fmap/sub-1_dir-AP_epi.nii.gz?versionId=WmUobJI0RvgNlnEt8EMQ4RJzyUbwNDVe", "https://openneuro.org/crn/datasets/ds001600/objects/MD5E-s1666139--f302b4c236f690151c544a6e306dace3.nii.gz"]
+tags = ["nifti", "fmap", "epi", "real"]
+description = "PEPOLAR spin-echo EPI, PhaseEncodingDirection j- (80x80x60x5, 3 mm, TR 4 s). Quirk: its opposite-direction partner (dir-PA) has a different matrix, voxel size and TR (64x64x44x5, 3.75x3.75x4 mm, TR 3 s), so a PEPOLAR estimator must resample before combining."
+
+[[files]]
+path = "openneuro/ds001600/sub-1/fmap/sub-1_dir-AP_epi.json"
+sha256 = "8bdb03dc5468e36539aef8f773c09de06165673d47ae675c55dbc59e787e786a"
+size = 2153
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds001600/objects/53b79cc2271f208f3be1cce2d64b7b5b74e4f9f3?filename=sub-1_dir-AP_epi.json", "https://openneuro.org/crn/datasets/ds001600/snapshots/1.0.0/files/sub-1:fmap:sub-1_dir-AP_epi.json"]
+tags = ["json", "fmap", "epi"]
+description = "Sidecar of dir-AP epi (TotalReadoutTime 0.0427 s, IntendedFor the acq-PA BOLD)."
+
+[[files]]
+path = "openneuro/ds001600/sub-1/fmap/sub-1_dir-PA_epi.nii.gz"
+sha256 = "6736db03d262ba6e86a7c082f567152a11703902e060f2f03d6c805193bacc1b"
+size = 738598
+tier = "standard"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds001600/sub-1/fmap/sub-1_dir-PA_epi.nii.gz?versionId=RpT2JA4BhDz9fH24JhHO7wicqqnqWY0h", "https://openneuro.org/crn/datasets/ds001600/objects/MD5E-s738598--8bd2c79dc03d35a056323a0721e9a288.nii.gz"]
+tags = ["nifti", "fmap", "epi", "real"]
+description = "PEPOLAR EPI with PhaseEncodingDirection j (64x64x44x5): the reversed-blip partner of dir-AP with a mismatched grid."
+
+[[files]]
+path = "openneuro/ds001600/sub-1/fmap/sub-1_dir-PA_epi.json"
+sha256 = "0888dad552a2a39edf3f2bd80fe157fe662c3a8107e196f00326c3f9379d1dbf"
+size = 2044
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds001600/objects/3f15f5a8cd01b549e46bf7ee8569ff3b2d0a167d?filename=sub-1_dir-PA_epi.json", "https://openneuro.org/crn/datasets/ds001600/snapshots/1.0.0/files/sub-1:fmap:sub-1_dir-PA_epi.json"]
+tags = ["json", "fmap", "epi"]
+description = "Sidecar of dir-PA epi (TotalReadoutTime 0.0347 s)."
+
+# --- func ---
+[[files]]
+path = "openneuro/ds001600/sub-1/func/sub-1_task-rest_acq-v4_bold.nii.gz"
+sha256 = "c5d73eb224c2ae351ff19861f18a879f86c1576c44b1376411f05b4dbad30c48"
+size = 747219
+tier = "smoke"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds001600/sub-1/func/sub-1_task-rest_acq-v4_bold.nii.gz?versionId=yFNS05nReg93JEjjzOOsSYfwqHlneDjM", "https://openneuro.org/crn/datasets/ds001600/objects/MD5E-s747219--c69b546b5197310387783d7dac20cff4.nii.gz"]
+tags = ["nifti", "func", "bold", "real"]
+description = "The smoke-tier real BOLD: 64x64x44x5 (only 5 volumes, 0.75 MB), 3.75x3.75x4 mm, TR 3 s, LAS, SliceTiming in the sidecar; target of the phasediff fieldmap. Byte-identical to the acq-v1 and acq-v2 BOLDs (the dataset reuses one acquisition for every fieldmap variant)."
+
+[[files]]
+path = "openneuro/ds001600/sub-1/func/sub-1_task-rest_acq-v4_bold.json"
+sha256 = "8b28a010cc434d5ef4ae732c92ab9e48ed479ac97e0d28b9e428648e0864b1f9"
+size = 1969
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds001600/objects/3f8672ad2b22b682659a97e4c4d3e8f25ee16d69?filename=sub-1_task-rest_acq-v4_bold.json", "https://openneuro.org/crn/datasets/ds001600/snapshots/1.0.0/files/sub-1:func:sub-1_task-rest_acq-v4_bold.json"]
+tags = ["json", "func", "bold"]
+description = "Sidecar of the acq-v4 BOLD (PhaseEncodingDirection j-, TotalReadoutTime, SliceTiming for 44 slices)."
+
+[[files]]
+path = "openneuro/ds001600/sub-1/func/sub-1_task-rest_acq-v1_bold.nii.gz"
+sha256 = "c5d73eb224c2ae351ff19861f18a879f86c1576c44b1376411f05b4dbad30c48"
+size = 747219
+tier = "standard"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds001600/sub-1/func/sub-1_task-rest_acq-v4_bold.nii.gz?versionId=yFNS05nReg93JEjjzOOsSYfwqHlneDjM", "https://openneuro.org/crn/datasets/ds001600/objects/MD5E-s747219--c69b546b5197310387783d7dac20cff4.nii.gz"]
+tags = ["nifti", "func", "bold", "real"]
+description = "Target of the acq-v1 two-phase fieldmap (same bytes as acq-v4; kept so IntendedFor resolves inside the BIDS tree)."
+
+[[files]]
+path = "openneuro/ds001600/sub-1/func/sub-1_task-rest_acq-v1_bold.json"
+sha256 = "8b28a010cc434d5ef4ae732c92ab9e48ed479ac97e0d28b9e428648e0864b1f9"
+size = 1969
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds001600/objects/3f8672ad2b22b682659a97e4c4d3e8f25ee16d69?filename=sub-1_task-rest_acq-v1_bold.json", "https://openneuro.org/crn/datasets/ds001600/snapshots/1.0.0/files/sub-1:func:sub-1_task-rest_acq-v1_bold.json"]
+tags = ["json", "func", "bold"]
+description = "Sidecar of the acq-v1 BOLD."
+
+[[files]]
+path = "openneuro/ds001600/sub-1/func/sub-1_task-rest_acq-v2_bold.nii.gz"
+sha256 = "c5d73eb224c2ae351ff19861f18a879f86c1576c44b1376411f05b4dbad30c48"
+size = 747219
+tier = "standard"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds001600/sub-1/func/sub-1_task-rest_acq-v4_bold.nii.gz?versionId=yFNS05nReg93JEjjzOOsSYfwqHlneDjM", "https://openneuro.org/crn/datasets/ds001600/objects/MD5E-s747219--c69b546b5197310387783d7dac20cff4.nii.gz"]
+tags = ["nifti", "func", "bold", "real"]
+description = "Target of the acq-v2 two-phase fieldmap (same bytes as acq-v4)."
+
+[[files]]
+path = "openneuro/ds001600/sub-1/func/sub-1_task-rest_acq-v2_bold.json"
+sha256 = "8b28a010cc434d5ef4ae732c92ab9e48ed479ac97e0d28b9e428648e0864b1f9"
+size = 1969
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds001600/objects/3f8672ad2b22b682659a97e4c4d3e8f25ee16d69?filename=sub-1_task-rest_acq-v2_bold.json", "https://openneuro.org/crn/datasets/ds001600/snapshots/1.0.0/files/sub-1:func:sub-1_task-rest_acq-v2_bold.json"]
+tags = ["json", "func", "bold"]
+description = "Sidecar of the acq-v2 BOLD."
+
+[[files]]
+path = "openneuro/ds001600/sub-1/func/sub-1_task-rest_acq-PA_bold.nii.gz"
+sha256 = "7ab82f915e552ec9168e11949b821a905aed6cd8d1d22d59b745d4bb67267974"
+size = 1659583
+tier = "standard"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds001600/sub-1/func/sub-1_task-rest_acq-PA_bold.nii.gz?versionId=fSGcKDnyxcvvXHabtVO1yf.b7mQkoyIP", "https://openneuro.org/crn/datasets/ds001600/objects/MD5E-s1659583--1eb9772cb38cb4ffdac9ce421688c48f.nii.gz"]
+tags = ["nifti", "func", "bold", "real"]
+description = "Target of the PEPOLAR pair: 80x80x60x5, 3 mm, TR 4 s, PhaseEncodingDirection j."
+
+[[files]]
+path = "openneuro/ds001600/sub-1/func/sub-1_task-rest_acq-PA_bold.json"
+sha256 = "4723965d97ca83b8206669540564a05acab14b4cc5cd7032970488efd12d1a41"
+size = 2102
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds001600/objects/e2eff9daa1c835ae2461b39e1403de9bd000cd4a?filename=sub-1_task-rest_acq-PA_bold.json", "https://openneuro.org/crn/datasets/ds001600/snapshots/1.0.0/files/sub-1:func:sub-1_task-rest_acq-PA_bold.json"]
+tags = ["json", "func", "bold"]
+description = "Sidecar of the acq-PA BOLD (PhaseEncodingDirection j, TotalReadoutTime 0.0427 s, SliceTiming for 60 slices)."

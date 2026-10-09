@@ -1,0 +1,30 @@
+# Provenance, licence and file rationale: docs/sources/openneuro-ds003012.md
+
+[collection]
+id = "openneuro-ds003012"
+title = "Action in auctions (OpenNeuro ds003012)"
+licence = "CC0-1.0"
+source_url = "https://openneuro.org/datasets/ds003012/versions/1.0.4"
+version = "1.0.4 (git 2dcbca21214df7ec0d26bca8a11ec740195fb570)"
+citation = "Martinez-Saito M, Konovalov R, Piradov MA, Shestakova A, Gutkin B, Klucharev V (2019). Action in auctions: neural and computational mechanisms of bidding behaviour. European Journal of Neuroscience 50(8):3327-3348. doi:10.1111/ejn.14492. Dataset: OpenNeuro ds003012 v1.0.4"
+description = "int32 data type in a real file."
+
+# --- metadata ---
+[[files]]
+path = "openneuro/ds003012/dataset_description.json"
+sha256 = "29398f00f70598e94ca643cb1d51982e9ee3a1967d4367a6d568ada34539dfd9"
+size = 619
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds003012/objects/a885d7596c40aaac55e459c6668a2bf0775c8218?filename=dataset_description.json", "https://openneuro.org/crn/datasets/ds003012/snapshots/1.0.4/files/dataset_description.json"]
+tags = ["json"]
+description = "BIDS dataset description; its License field (CC0) is the licence evidence."
+
+# --- fmap ---
+[[files]]
+path = "openneuro/ds003012/sub-01/fmap/sub-01_magnitude1.nii.gz"
+sha256 = "c0628c5e60609c151a8a1c84e79efae9fc00296a93f36ef5bf255685d3ee30f6"
+size = 246299
+tier = "smoke"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds003012/sub-01/fmap/sub-01_magnitude1.nii.gz?versionId=ZQB7sl834cxiYj7DIIF3okyR9fv.kJ50", "https://openneuro.org/crn/datasets/ds003012/objects/MD5E-s246299--16fa4a331e12effe3cde8125908704a8.nii.gz"]
+tags = ["nifti", "fmap", "magnitude1", "edge-case", "real"]
+description = "Fieldmap magnitude stored as int32 (written by FSL 6.0.1 from the authors' data), 64x64x36, strongly oblique (~0.59 rad); 0.25 MB."

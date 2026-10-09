@@ -1,0 +1,76 @@
+# Provenance, licence and file rationale: docs/sources/openneuro-ds006010.md
+
+[collection]
+id = "openneuro-ds006010"
+title = "Geometric shape regularity fMRI (OpenNeuro ds006010)"
+licence = "CC0-1.0"
+source_url = "https://openneuro.org/datasets/ds006010/versions/1.0.1"
+version = "1.0.1 (git f5e79b03e0904f02702bba4c29ac533a63132442)"
+citation = "Sable-Meyer M, Benjamin L, Potier Watkins C, He C, Pajot M, Morfoisse T, Al Roumi F, Dehaene S. A geometric shape regularity effect in the human brain: fMRI dataset. OpenNeuro ds006010, version 1.0.1. doi:10.18112/openneuro.ds006010.v1.0.1"
+description = "Adult subject 206: a modest-size CMRR multiband BOLD run with its single-band reference (sbref), plus the T1w."
+
+# --- metadata ---
+[[files]]
+path = "openneuro/ds006010/dataset_description.json"
+sha256 = "07acef7188dff0bc390e87a819288e6490b01016815a6940f21a4c504b828f87"
+size = 2426
+tier = "smoke"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds006010/dataset_description.json?versionId=xXRpn7ZvOAtKjFYEz_anAJcf4yGhmgcd", "https://openneuro.org/crn/datasets/ds006010/snapshots/1.0.1/files/dataset_description.json"]
+tags = ["json"]
+description = "BIDS dataset description; License 'CC0'."
+
+# --- anat ---
+[[files]]
+path = "openneuro/ds006010/sub-206/anat/sub-206_T1w.nii.gz"
+sha256 = "c6052f2674716cbe59febaf0e3cfbe8857e7c6807f6a9d2f54203ae7f7c452bc"
+size = 7618128
+tier = "standard"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds006010/sub-206/anat/sub-206_T1w.nii.gz?versionId=YM..l6Nu6nRTqycyLyUHC1jNJvzbJMXc", "https://openneuro.org/crn/datasets/ds006010/objects/SHA256E-s7618128--c6052f2674716cbe59febaf0e3cfbe8857e7c6807f6a9d2f54203ae7f7c452bc.nii.gz"]
+tags = ["nifti", "anat", "T1w", "real"]
+description = "1 mm T1w (MPRAGE, Siemens Prisma, 160x240x256, int16 scaled with scl_slope 0.0186/scl_inter 608, RAS; defaced) so the multiband run can go through a whole pipeline."
+
+[[files]]
+path = "openneuro/ds006010/sub-206/anat/sub-206_T1w.json"
+sha256 = "94730ada02cdfa1383546ff3775e7581ac00eeb49d5d8a33c121b6c66c134eb6"
+size = 1850
+tier = "smoke"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds006010/sub-206/anat/sub-206_T1w.json?versionId=dkjdAeyqjYXPMxZNDTNUr7Vj0wPz7siY", "https://openneuro.org/crn/datasets/ds006010/snapshots/1.0.1/files/sub-206:anat:sub-206_T1w.json"]
+tags = ["json", "anat", "T1w"]
+description = "Sidecar of the T1w."
+
+# --- func ---
+[[files]]
+path = "openneuro/ds006010/sub-206/func/sub-206_task-category_run-01_bold.nii.gz"
+sha256 = "0a79e0b9c2ee7bd432f0cb393702c2f12e85a4ae58dedfcf6a623b1e15c79a9a"
+size = 113698932
+tier = "standard"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds006010/sub-206/func/sub-206_task-category_run-01_bold.nii.gz?versionId=A43ZdGM8u5N9WH2jZXcydDVeXSvv6w.S", "https://openneuro.org/crn/datasets/ds006010/objects/SHA256E-s113698932--0a79e0b9c2ee7bd432f0cb393702c2f12e85a4ae58dedfcf6a623b1e15c79a9a.nii.gz"]
+tags = ["nifti", "func", "bold", "real", "multiband"]
+description = "CMRR multiband BOLD (MultibandAccelerationFactor 3; 96x96x69x113 at 2 mm, TR 1.81 s, oblique ~0.14 rad, LAS) stored as **uint16**: multiband slice timing (23 unique times for 69 slices) and an unsigned data type."
+
+[[files]]
+path = "openneuro/ds006010/sub-206/func/sub-206_task-category_run-01_bold.json"
+sha256 = "e2808af7e5fe10ba490936eff370826af15cd9928db718d1a82e7ffd0876ca11"
+size = 3000
+tier = "smoke"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds006010/sub-206/func/sub-206_task-category_run-01_bold.json?versionId=Ob67q9XxatnZN2FkLBzVsSTXuGl9T7Y3", "https://openneuro.org/crn/datasets/ds006010/snapshots/1.0.1/files/sub-206:func:sub-206_task-category_run-01_bold.json"]
+tags = ["json", "func", "bold", "multiband"]
+description = "Per-run sidecar: MultibandAccelerationFactor 3, SliceTiming with repeated times, PhaseEncodingDirection j, TotalReadoutTime 0.0646 s, cmrr_mbep2d_bold."
+
+[[files]]
+path = "openneuro/ds006010/sub-206/func/sub-206_task-category_run-01_sbref.nii.gz"
+sha256 = "ea8dc463f9aa77119a39172bacbe4f5061af1b6333500a24f712053f2ddf41df"
+size = 1077594
+tier = "smoke"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds006010/sub-206/func/sub-206_task-category_run-01_sbref.nii.gz?versionId=wJglJhEnbiisA35SK0UrLzj5RgPCEsmS", "https://openneuro.org/crn/datasets/ds006010/objects/SHA256E-s1077594--ea8dc463f9aa77119a39172bacbe4f5061af1b6333500a24f712053f2ddf41df.nii.gz"]
+tags = ["nifti", "func", "sbref", "real", "multiband"]
+description = "Single-band reference of the multiband run (96x96x69 uint16, same grid): the high-contrast image fMRIPrep uses as the BOLD reference instead of averaging volumes."
+
+[[files]]
+path = "openneuro/ds006010/sub-206/func/sub-206_task-category_run-01_sbref.json"
+sha256 = "36d747821fcd1f9f8157f60220f5ca7863b3c587fc3eb0d5478e073854ab673d"
+size = 2949
+tier = "smoke"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds006010/sub-206/func/sub-206_task-category_run-01_sbref.json?versionId=RBvbIEpo.FTQuDX3K8XmsTU6hmZJ5X7F", "https://openneuro.org/crn/datasets/ds006010/snapshots/1.0.1/files/sub-206:func:sub-206_task-category_run-01_sbref.json"]
+tags = ["json", "func", "sbref", "multiband"]
+description = "Sidecar of the sbref (69 unique slice times: acquired single-band)."

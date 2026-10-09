@@ -1,0 +1,30 @@
+# Provenance, licence and file rationale: docs/sources/openneuro-ds004199.md
+
+[collection]
+id = "openneuro-ds004199"
+title = "Epilepsy presurgery MRI with FCD type II (OpenNeuro ds004199)"
+licence = "CC0-1.0"
+source_url = "https://openneuro.org/datasets/ds004199/versions/1.0.6"
+version = "1.0.6 (git df7eff349056648098d3e080b7577d6f22fdd67f)"
+citation = "Schuch F, Walger L, Schmitz M, David B, Bauer T, et al. An open presurgery MRI dataset of people with epilepsy and focal cortical dysplasia type II. OpenNeuro ds004199 v1.0.6, doi:10.18112/openneuro.ds004199.v1.0.6"
+description = "A label image with intent_code NIFTI_INTENT_LABEL."
+
+# --- metadata ---
+[[files]]
+path = "openneuro/ds004199/dataset_description.json"
+sha256 = "70cca68d3ca246a63ce23f281a445b364ab019ca24427628d555d4d07d42297c"
+size = 1034
+tier = "smoke"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds004199/dataset_description.json?versionId=F_J7sv_AXFF3aPLn7z6o3TgM6Tg2c1HV", "https://openneuro.org/crn/datasets/ds004199/snapshots/1.0.6/files/dataset_description.json"]
+tags = ["json"]
+description = "BIDS dataset description; its License field (CC0) is the licence evidence."
+
+# --- anat ---
+[[files]]
+path = "openneuro/ds004199/sub-00053/anat/sub-00053_acq-traacpcVNS_FLAIR_roi.nii.gz"
+sha256 = "2ccd8698e2aad76fa2a63f2fd2e8310880791b8ba367a9448877a363e9c09d86"
+size = 6457
+tier = "smoke"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds004199/sub-00053/anat/sub-00053_acq-traacpcVNS_FLAIR_roi.nii.gz?versionId=eSaTvtc.Ig7TdFl2iQfPWRynz8jYakpT", "https://openneuro.org/crn/datasets/ds004199/objects/SHA256E-s6457--2ccd8698e2aad76fa2a63f2fd2e8310880791b8ba367a9448877a363e9c09d86.nii.gz"]
+tags = ["nifti", "anat", "edge-case", "real", "mask"]
+description = "Lesion ROI with intent_code 1002 (NIFTI_INTENT_LABEL), int16, raw scl_slope 0; 6.5 KB."

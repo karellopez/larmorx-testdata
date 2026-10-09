@@ -1,0 +1,30 @@
+# Provenance, licence and file rationale: docs/sources/openneuro-ds001547.md
+
+[collection]
+id = "openneuro-ds001547"
+title = "Layer VASO in visual system (OpenNeuro ds001547)"
+licence = "CC0-1.0"
+source_url = "https://openneuro.org/datasets/ds001547/versions/1.1.0"
+version = "1.1.0 (git e3076bdd19f5eaceda5bd9a01d6fb43232d41840)"
+citation = "Huber R. Layer VASO in visual system. OpenNeuro ds001547 v1.1.0, doi:10.18112/openneuro.ds001547.v1.1.0"
+description = "An uncompressed statistic map with intent_code NIFTI_INTENT_ZSCORE."
+
+# --- metadata ---
+[[files]]
+path = "openneuro/ds001547/dataset_description.json"
+sha256 = "a30df39884e425560298e49c4cc1a985e5f8aa13a6bdb52beb33dda56dad36a0"
+size = 1432
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds001547/objects/ab81446da19af46dbdbadc4f1e557a2a80a66018?filename=dataset_description.json", "https://openneuro.org/crn/datasets/ds001547/snapshots/1.1.0/files/dataset_description.json"]
+tags = ["json"]
+description = "BIDS dataset description; its License field (CC0) is the licence evidence."
+
+# --- stat ---
+[[files]]
+path = "openneuro/ds001547/sub-181004LEEV1LGN/stat/BOLDzstat2.nii"
+sha256 = "54e85a97722631b1e707655a656d31545b5ce2b25492c155c0091bc210c5fc63"
+size = 3639520
+tier = "standard"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds001547/sub-181004LEEV1LGN/stat/BOLDzstat2.nii?versionId=.XjdPnKBU0bjmdSf3j7hB9x8YCRDz28X", "https://openneuro.org/crn/datasets/ds001547/objects/MD5E-s3639520--3fb54b5ee41303ca0761e04fcbacb0af.nii"]
+tags = ["nifti", "edge-case", "real"]
+description = "Uncompressed z-statistic map with intent_code 5 (NIFTI_INTENT_ZSCORE), float32 162x216x26; stored outside the BIDS layout (sub-*/stat/)."

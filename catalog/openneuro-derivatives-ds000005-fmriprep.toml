@@ -1,0 +1,470 @@
+# Provenance, licence and file rationale: docs/sources/openneuro-derivatives-ds000005-fmriprep.md
+
+[collection]
+id = "openneuro-derivatives-ds000005-fmriprep"
+title = "fMRIPrep 21.0.1 derivatives of OpenNeuro ds000005 (OpenNeuroDerivatives)"
+licence = "PDDL-1.0"
+source_url = "https://github.com/OpenNeuroDerivatives/ds000005-fmriprep/tree/11079ee98c26cb189832c2cb7853408016c51a63"
+version = "git 11079ee98c26cb189832c2cb7853408016c51a63 (fMRIPrep 21.0.1, FreeSurfer 6.0.1)"
+citation = "Esteban O, et al. fMRIPrep: a robust preprocessing pipeline for functional MRI. Nat Methods 16, 111-116 (2019). doi:10.1038/s41592-018-0235-4. Outputs published by the OpenNeuro Preprocessing Team (OpenNeuroDerivatives/ds000005-fmriprep). Raw data: Tom S.M., Fox C.R., Trepel C., Poldrack R.A. (2007), Science 315(5811):515-8 (OpenNeuro ds000005)."
+description = "Published fMRIPrep 21.0.1 outputs for ds000005 sub-01 (anatomical derivatives, transforms, run-1 BOLD derivatives and confounds) and the FreeSurfer 6.0.1 outputs that ship with them (MGZ volumes, uncompressed MGH overlays, LTA/XFM transforms)."
+
+# --- metadata ---
+[[files]]
+path = "openneuro-derivatives/ds000005-fmriprep/dataset_description.json"
+sha256 = "8d740ff9f7019d3e9c52e4afef8568cecd36095a84f9ae05748ac4aeefe9f007"
+size = 995
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/OpenNeuroDerivatives/ds000005-fmriprep/11079ee98c26cb189832c2cb7853408016c51a63/dataset_description.json", "https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/dataset_description.json?versionId=884s1kQu7CtP.1mZKP_hxjzop2Aueqxw"]
+tags = ["json", "derivative"]
+description = "Derivatives dataset description: GeneratedBy fMRIPrep 21.0.1; its License field (PDDL-1.0, same text as the raw dataset) is the licence evidence."
+
+[[files]]
+path = "openneuro-derivatives/ds000005-fmriprep/sub-01/log/20220218-132241_fe726fb4-ea26-43dc-aff3-092ebdeeec45/fmriprep.toml"
+sha256 = "10a9d80606430502dc8dcaf162381fae1f60cb24240833dd444acad6d875e4ee"
+size = 2567
+tier = "smoke"
+urls = ["https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/sub-01/log/20220218-132241_fe726fb4-ea26-43dc-aff3-092ebdeeec45/fmriprep.toml?versionId=lzaT8gN3_LBTbz6h004BBOGOG7xFzmwO", "https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/sub-01/log/20220218-132241_fe726fb4-ea26-43dc-aff3-092ebdeeec45/fmriprep.toml"]
+tags = ["text", "derivative"]
+description = "fMRIPrep 21.0.1 run configuration for sub-01 (versions, output spaces, skull-strip template, --ignore slicetiming, bold2t1w_dof 6, AROMA, CIFTI): what a parity run has to reproduce."
+
+[[files]]
+path = "openneuro-derivatives/ds000005-fmriprep/logs/CITATION.md"
+sha256 = "a84b2bd9b843d48300b58b63d052a82df5cdb108d69b6bcf40eda8fee7bd8788"
+size = 7565
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/OpenNeuroDerivatives/ds000005-fmriprep/11079ee98c26cb189832c2cb7853408016c51a63/logs/CITATION.md", "https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/logs/CITATION.md?versionId=5SbmbpWQ4fZTedRMYm27kmFurejpZScP"]
+tags = ["text", "derivative"]
+description = "fMRIPrep's generated methods boilerplate for this run (tool versions: ANTs 2.3.3, FreeSurfer 6.0.1, ...), CC0 per the dataset README."
+
+[[files]]
+path = "openneuro-derivatives/ds000005-fmriprep/desc-aseg_dseg.tsv"
+sha256 = "be53e1cd18634bb4091297d5f6ec51e44626c0fa4d57030ebd63a3281fe34582"
+size = 49926
+tier = "standard"
+urls = ["https://raw.githubusercontent.com/OpenNeuroDerivatives/ds000005-fmriprep/11079ee98c26cb189832c2cb7853408016c51a63/desc-aseg_dseg.tsv", "https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/desc-aseg_dseg.tsv?versionId=btBeC207gvGR62r_HnwgSFp90sbjWkQk"]
+tags = ["tsv", "derivative", "dseg"]
+description = "Label lookup table (index/name) for the desc-aseg and desc-aparcaseg segmentations (the dataset's desc-aparcaseg_dseg.tsv is byte-identical)."
+
+# --- anat ---
+[[files]]
+path = "openneuro-derivatives/ds000005-fmriprep/sub-01/anat/sub-01_desc-preproc_T1w.nii.gz"
+sha256 = "b3240fd0468f61348f93a7af624f25f9d5af55dea22ba4399573983905d617fe"
+size = 8705267
+tier = "standard"
+urls = ["https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/sub-01/anat/sub-01_desc-preproc_T1w.nii.gz?versionId=ONW5vdKnXKaEjMcwg_9ykmZ0CRIec1rA", "https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/sub-01/anat/sub-01_desc-preproc_T1w.nii.gz"]
+tags = ["nifti", "anat", "T1w", "derivative"]
+description = "fMRIPrep's preprocessed (INU-corrected) T1w in native T1w space, 160x192x192 at 1x1.33x1.33 mm like the raw input; int16 with scl_slope 0.038/inter 1254 (scaled output written by fMRIPrep/nibabel)."
+
+[[files]]
+path = "openneuro-derivatives/ds000005-fmriprep/sub-01/anat/sub-01_desc-preproc_T1w.json"
+sha256 = "712a5cc49f8cfadc094e7697e54560894375206126275b55175cbb5a049a4bf3"
+size = 28
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/OpenNeuroDerivatives/ds000005-fmriprep/11079ee98c26cb189832c2cb7853408016c51a63/sub-01/anat/sub-01_desc-preproc_T1w.json", "https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/sub-01/anat/sub-01_desc-preproc_T1w.json?versionId=GRK1gmBwcmJXG5JTYCb8Pjz8JelmMRke"]
+tags = ["json", "anat", "derivative"]
+description = "Sidecar of the preprocessed T1w (SkullStripped flag)."
+
+[[files]]
+path = "openneuro-derivatives/ds000005-fmriprep/sub-01/anat/sub-01_desc-brain_mask.nii.gz"
+sha256 = "a4006af9a118fff174f27c47771f387d012545d92b0af2dcddb879e88239755f"
+size = 28706
+tier = "smoke"
+urls = ["https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/sub-01/anat/sub-01_desc-brain_mask.nii.gz?versionId=tvs.B4igVr79w_q044.nxMjTIoUcULgR", "https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/sub-01/anat/sub-01_desc-brain_mask.nii.gz"]
+tags = ["nifti", "anat", "mask", "derivative"]
+description = "fMRIPrep T1w brain mask (uint8; antsBrainExtraction with OASIS30ANTs): reference output for brain-extraction parity (Dice)."
+
+[[files]]
+path = "openneuro-derivatives/ds000005-fmriprep/sub-01/anat/sub-01_desc-brain_mask.json"
+sha256 = "474e6c13fea191a787a68eec293416edbc16778d35d070b7df85e9b8af0c2c54"
+size = 80
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/OpenNeuroDerivatives/ds000005-fmriprep/11079ee98c26cb189832c2cb7853408016c51a63/sub-01/anat/sub-01_desc-brain_mask.json", "https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/sub-01/anat/sub-01_desc-brain_mask.json?versionId=THHQAHskGegGlwvmXJPPgyL56HABOXdJ"]
+tags = ["json", "anat", "mask", "derivative"]
+description = "Sidecar of the T1w brain mask (Type, RawSources; upstream quirk: RawSources spells 'run-01' while derivative names use 'run-1')."
+
+[[files]]
+path = "openneuro-derivatives/ds000005-fmriprep/sub-01/anat/sub-01_dseg.nii.gz"
+sha256 = "839f8a3db70b3a42b72f0fa1661b51d8d9c3d087e161657a7f87627debdb1f66"
+size = 145812
+tier = "smoke"
+urls = ["https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/sub-01/anat/sub-01_dseg.nii.gz?versionId=jnMVWmNAKOQ7jeT4kl7lm0WJ5BVOzivM", "https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/sub-01/anat/sub-01_dseg.nii.gz"]
+tags = ["nifti", "anat", "dseg", "derivative"]
+description = "3-class tissue segmentation (int16 labels 1=GM, 2=WM, 3=CSF) from fMRIPrep's FAST step: reference for segmentation parity."
+
+[[files]]
+path = "openneuro-derivatives/ds000005-fmriprep/sub-01/anat/sub-01_label-GM_probseg.nii.gz"
+sha256 = "f5a42c3dd83960424f5ff7a451daf68c25147654eec0eb80676683649174806c"
+size = 675015
+tier = "standard"
+urls = ["https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/sub-01/anat/sub-01_label-GM_probseg.nii.gz?versionId=ufoiIHTgEs9g3RETrbPd9LJjT89LXjsA", "https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/sub-01/anat/sub-01_label-GM_probseg.nii.gz"]
+tags = ["nifti", "anat", "probseg", "derivative"]
+description = "Grey-matter probability map (float32) in T1w space."
+
+[[files]]
+path = "openneuro-derivatives/ds000005-fmriprep/sub-01/anat/sub-01_label-WM_probseg.nii.gz"
+sha256 = "36e912517d730666a55c221f0dfbed1b16ea13f7daedf1adaf677e24e8bd058c"
+size = 357137
+tier = "standard"
+urls = ["https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/sub-01/anat/sub-01_label-WM_probseg.nii.gz?versionId=pewRkjjn3DF0.i5xdaoFLGdiQJairhmh", "https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/sub-01/anat/sub-01_label-WM_probseg.nii.gz"]
+tags = ["nifti", "anat", "probseg", "derivative"]
+description = "White-matter probability map (float32), used for the WM mask of BBR/CompCor."
+
+[[files]]
+path = "openneuro-derivatives/ds000005-fmriprep/sub-01/anat/sub-01_label-CSF_probseg.nii.gz"
+sha256 = "a4e4fc5feb5625aeb5e568dc7383ee447d324935bac34fba78acb1f5d72c530c"
+size = 385850
+tier = "standard"
+urls = ["https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/sub-01/anat/sub-01_label-CSF_probseg.nii.gz?versionId=xRiw7l_dl5RYzw57kduH9oU7IHcRpfot", "https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/sub-01/anat/sub-01_label-CSF_probseg.nii.gz"]
+tags = ["nifti", "anat", "probseg", "derivative"]
+description = "CSF probability map (float32), used for CSF CompCor/confounds."
+
+[[files]]
+path = "openneuro-derivatives/ds000005-fmriprep/sub-01/anat/sub-01_desc-aseg_dseg.nii.gz"
+sha256 = "1509b23fadaf272a70d9a9901f35b1994f6abc782e1bcd9ac439c95c611cd70f"
+size = 127428
+tier = "standard"
+urls = ["https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/sub-01/anat/sub-01_desc-aseg_dseg.nii.gz?versionId=DFyoHXz7D_Qq54.UqGUyE8O4FdhV6eIq", "https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/sub-01/anat/sub-01_desc-aseg_dseg.nii.gz"]
+tags = ["nifti", "anat", "dseg", "derivative"]
+description = "FreeSurfer aseg resampled to the T1w grid (int16 labels, FreeSurfer LUT): label-volume resampling reference."
+
+[[files]]
+path = "openneuro-derivatives/ds000005-fmriprep/sub-01/anat/sub-01_desc-aparcaseg_dseg.nii.gz"
+sha256 = "b6be1176c5da0279f3940ac71cc465d96fc346f24d60b90fe51a4e990d6be4b2"
+size = 153262
+tier = "standard"
+urls = ["https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/sub-01/anat/sub-01_desc-aparcaseg_dseg.nii.gz?versionId=2aJ6fFh6tuelbfG90nB6SbQXtZ4GHsuL", "https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/sub-01/anat/sub-01_desc-aparcaseg_dseg.nii.gz"]
+tags = ["nifti", "anat", "dseg", "derivative"]
+description = "FreeSurfer aparc+aseg resampled to the T1w grid (int16 labels)."
+
+# --- anat-transforms ---
+[[files]]
+path = "openneuro-derivatives/ds000005-fmriprep/sub-01/anat/sub-01_from-T1w_to-MNI152NLin2009cAsym_mode-image_xfm.h5"
+sha256 = "568008ec2d314a69015f58ca647d89634716c060340ce3d93d7e0ebb6b1cb656"
+size = 89798707
+tier = "standard"
+urls = ["https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/sub-01/anat/sub-01_from-T1w_to-MNI152NLin2009cAsym_mode-image_xfm.h5?versionId=T2_7etx8AFSEYGmOip2wWlzPhhtCFwlZ", "https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/sub-01/anat/sub-01_from-T1w_to-MNI152NLin2009cAsym_mode-image_xfm.h5"]
+tags = ["transform", "anat", "derivative"]
+description = "ANTs composite transform (HDF5: affine + SyN displacement field) T1w -> MNI152NLin2009cAsym, as written by antsRegistration: input for reading ITK/ANTs .h5 transforms and for applying normalisation to BOLD."
+
+[[files]]
+path = "openneuro-derivatives/ds000005-fmriprep/sub-01/anat/sub-01_from-MNI152NLin2009cAsym_to-T1w_mode-image_xfm.h5"
+sha256 = "3cae46b6aa421ed5cfd684ba05b034479667963d97bc50eb2f99dae582dcd54c"
+size = 89803172
+tier = "standard"
+urls = ["https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/sub-01/anat/sub-01_from-MNI152NLin2009cAsym_to-T1w_mode-image_xfm.h5?versionId=lDtEnsOsFExqBSKd_fQvK4K4sMJEFubv", "https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/sub-01/anat/sub-01_from-MNI152NLin2009cAsym_to-T1w_mode-image_xfm.h5"]
+tags = ["transform", "anat", "derivative"]
+description = "Inverse composite transform MNI152NLin2009cAsym -> T1w (HDF5), used to bring template masks/priors into T1w space."
+
+[[files]]
+path = "openneuro-derivatives/ds000005-fmriprep/sub-01/anat/sub-01_from-fsnative_to-T1w_mode-image_xfm.txt"
+sha256 = "f8545c3e70450057052cbcfdfbd5f22a0c64a437e14927759133a3f8ad8c587a"
+size = 230
+tier = "smoke"
+urls = ["https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/sub-01/anat/sub-01_from-fsnative_to-T1w_mode-image_xfm.txt?versionId=r2BXpotxKrCDMCAGmQSiS6yLKsOKqtWh", "https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/sub-01/anat/sub-01_from-fsnative_to-T1w_mode-image_xfm.txt"]
+tags = ["transform", "anat", "derivative"]
+description = "ITK text transform file (AffineTransform_float_3_3, near-identity) FreeSurfer native -> T1w."
+
+[[files]]
+path = "openneuro-derivatives/ds000005-fmriprep/sub-01/anat/sub-01_from-T1w_to-fsnative_mode-image_xfm.txt"
+sha256 = "1ee2e862eb611a133ae8e97befa5462347ab3aa0b62c1abf716495e772110c5d"
+size = 229
+tier = "smoke"
+urls = ["https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/sub-01/anat/sub-01_from-T1w_to-fsnative_mode-image_xfm.txt?versionId=HHWc61YNyBsbNtAMNG2UrKi.4w4Jzgrf", "https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/sub-01/anat/sub-01_from-T1w_to-fsnative_mode-image_xfm.txt"]
+tags = ["transform", "anat", "derivative"]
+description = "ITK text affine T1w -> FreeSurfer native (inverse of the above)."
+
+# --- anat-mni ---
+[[files]]
+path = "openneuro-derivatives/ds000005-fmriprep/sub-01/anat/sub-01_space-MNI152NLin2009cAsym_res-2_desc-preproc_T1w.nii.gz"
+sha256 = "676c414d66fbfe7da6418e3f0f3b7249bf937c504982198aebdfe374a722b95e"
+size = 1072313
+tier = "standard"
+urls = ["https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/sub-01/anat/sub-01_space-MNI152NLin2009cAsym_res-2_desc-preproc_T1w.nii.gz?versionId=M1ySYhLlrZfeGUJwpyHKtM.E9nakyfXO", "https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/sub-01/anat/sub-01_space-MNI152NLin2009cAsym_res-2_desc-preproc_T1w.nii.gz"]
+tags = ["nifti", "anat", "T1w", "derivative"]
+description = "Preprocessed T1w resampled to MNI152NLin2009cAsym res-2 (97x115x97 float32, q/s code 4): end-to-end reference for applying the .h5 transform."
+
+[[files]]
+path = "openneuro-derivatives/ds000005-fmriprep/sub-01/anat/sub-01_space-MNI152NLin2009cAsym_res-2_desc-preproc_T1w.json"
+sha256 = "1306f445f4e95530a287a1523a980816e903b9547713d1b3fc080dfc56fa6ef4"
+size = 27
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/OpenNeuroDerivatives/ds000005-fmriprep/11079ee98c26cb189832c2cb7853408016c51a63/sub-01/anat/sub-01_space-MNI152NLin2009cAsym_res-2_desc-preproc_T1w.json", "https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/sub-01/anat/sub-01_space-MNI152NLin2009cAsym_res-2_desc-preproc_T1w.json?versionId=Isp_Q7AoafHfWsk8iLGmfbGIIbKq.zo."]
+tags = ["json", "anat", "derivative"]
+description = "Sidecar of the MNI-space T1w."
+
+[[files]]
+path = "openneuro-derivatives/ds000005-fmriprep/sub-01/anat/sub-01_space-MNI152NLin2009cAsym_res-2_desc-brain_mask.nii.gz"
+sha256 = "c2a5c66bd6988fb62684b97ece81b4be9ba0f64ed3c9663649a7ef6f44e61330"
+size = 10872
+tier = "standard"
+urls = ["https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/sub-01/anat/sub-01_space-MNI152NLin2009cAsym_res-2_desc-brain_mask.nii.gz?versionId=894eN1Uz5CQrrKcqMIgune_k6QrxIdJd", "https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/sub-01/anat/sub-01_space-MNI152NLin2009cAsym_res-2_desc-brain_mask.nii.gz"]
+tags = ["nifti", "anat", "mask", "derivative"]
+description = "T1w brain mask in MNI152NLin2009cAsym res-2 (label resampling through the .h5 transform)."
+
+[[files]]
+path = "openneuro-derivatives/ds000005-fmriprep/sub-01/anat/sub-01_space-MNI152NLin2009cAsym_res-2_desc-brain_mask.json"
+sha256 = "9f806760a9aaba4a0120936e222c4c38ae6d7ff74301102e466fcc43223e24af"
+size = 118
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/OpenNeuroDerivatives/ds000005-fmriprep/11079ee98c26cb189832c2cb7853408016c51a63/sub-01/anat/sub-01_space-MNI152NLin2009cAsym_res-2_desc-brain_mask.json", "https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/sub-01/anat/sub-01_space-MNI152NLin2009cAsym_res-2_desc-brain_mask.json?versionId=7wpX3SaXZNsc5JjFw_rGjN4E2YqEnj9l"]
+tags = ["json", "anat", "mask", "derivative"]
+description = "Sidecar of the MNI-space brain mask."
+
+# --- func ---
+[[files]]
+path = "openneuro-derivatives/ds000005-fmriprep/sub-01/func/sub-01_task-mixedgamblestask_run-1_boldref.nii.gz"
+sha256 = "da16120fc979d676a6db0920392dfd79a5f73b6b068a5bdb454a791cd79738c5"
+size = 135112
+tier = "smoke"
+urls = ["https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/sub-01/func/sub-01_task-mixedgamblestask_run-1_boldref.nii.gz?versionId=qh130vmp0ZfGkY3ZN6WpzwILhxHDTtuh", "https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/sub-01/func/sub-01_task-mixedgamblestask_run-1_boldref.nii.gz"]
+tags = ["nifti", "func", "boldref", "derivative"]
+description = "BOLD reference of run 1 in native BOLD space (64x64x34 int16, scaled, LAS): reference output for boldref estimation."
+
+[[files]]
+path = "openneuro-derivatives/ds000005-fmriprep/sub-01/func/sub-01_task-mixedgamblestask_run-1_desc-preproc_bold.nii.gz"
+sha256 = "860900ad8596b754b0a75a07053375df7f6138aaeb19965ddf1e769e77e842ad"
+size = 26496152
+tier = "standard"
+urls = ["https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/sub-01/func/sub-01_task-mixedgamblestask_run-1_desc-preproc_bold.nii.gz?versionId=rDFx8IxJgfB9titBBvcigic0SOCO3OoO", "https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/sub-01/func/sub-01_task-mixedgamblestask_run-1_desc-preproc_bold.nii.gz"]
+tags = ["nifti", "func", "bold", "derivative"]
+description = "Preprocessed run-1 BOLD in native BOLD space (64x64x34x240, motion-corrected, scaled int16): reference for head-motion correction + resampling parity."
+
+[[files]]
+path = "openneuro-derivatives/ds000005-fmriprep/sub-01/func/sub-01_task-mixedgamblestask_run-1_desc-preproc_bold.json"
+sha256 = "aa761d70badc708e7b3b31f00252c022e7107864a0a5aadc3794d9de2a60202e"
+size = 122
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/OpenNeuroDerivatives/ds000005-fmriprep/11079ee98c26cb189832c2cb7853408016c51a63/sub-01/func/sub-01_task-mixedgamblestask_run-1_desc-preproc_bold.json", "https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/sub-01/func/sub-01_task-mixedgamblestask_run-1_desc-preproc_bold.json?versionId=J.ggRo1HV2_cjZDNWZ_AZTJjWf07bdGY"]
+tags = ["json", "func", "derivative"]
+description = "Sidecar of the native-space preprocessed BOLD (RepetitionTime, SkullStripped, ...)."
+
+[[files]]
+path = "openneuro-derivatives/ds000005-fmriprep/sub-01/func/sub-01_task-mixedgamblestask_run-1_desc-brain_mask.nii.gz"
+sha256 = "662994e1f4b239f269f28255386d61675f425673c57552e652588e3b771e7f9f"
+size = 2177
+tier = "smoke"
+urls = ["https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/sub-01/func/sub-01_task-mixedgamblestask_run-1_desc-brain_mask.nii.gz?versionId=Ja5rxlJZcoDgvQKXMS1Pi6QhsqX.GITl", "https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/sub-01/func/sub-01_task-mixedgamblestask_run-1_desc-brain_mask.nii.gz"]
+tags = ["nifti", "func", "mask", "derivative"]
+description = "BOLD brain mask in native BOLD space (uint8)."
+
+[[files]]
+path = "openneuro-derivatives/ds000005-fmriprep/sub-01/func/sub-01_task-mixedgamblestask_run-1_desc-brain_mask.json"
+sha256 = "3e91f9807710cbf19c7f5f0b058e7d77c50ac6542a956583fd502d5711687441"
+size = 91
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/OpenNeuroDerivatives/ds000005-fmriprep/11079ee98c26cb189832c2cb7853408016c51a63/sub-01/func/sub-01_task-mixedgamblestask_run-1_desc-brain_mask.json", "https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/sub-01/func/sub-01_task-mixedgamblestask_run-1_desc-brain_mask.json?versionId=vkc_jB.84iTLwcdvD3HfNeBwCvdLMOM."]
+tags = ["json", "func", "mask", "derivative"]
+description = "Sidecar of the native BOLD mask."
+
+# --- func-t1w ---
+[[files]]
+path = "openneuro-derivatives/ds000005-fmriprep/sub-01/func/sub-01_task-mixedgamblestask_run-1_space-T1w_boldref.nii.gz"
+sha256 = "ef28058b0f3772cdd83dc3ac5eacd55150ae9441fe2142bb1538c3dd61da0e8e"
+size = 133693
+tier = "standard"
+urls = ["https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/sub-01/func/sub-01_task-mixedgamblestask_run-1_space-T1w_boldref.nii.gz?versionId=Yn1Cymq1akqp2NjS4QypqTqmdoauS1dQ", "https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/sub-01/func/sub-01_task-mixedgamblestask_run-1_space-T1w_boldref.nii.gz"]
+tags = ["nifti", "func", "boldref", "derivative"]
+description = "BOLD reference resampled into T1w space (49x52x37 at 3.125x3.125x4 mm, q/s code 2, RAS): fMRIPrep's 'T1w-space, BOLD-resolution' grid."
+
+[[files]]
+path = "openneuro-derivatives/ds000005-fmriprep/sub-01/func/sub-01_task-mixedgamblestask_run-1_space-T1w_desc-preproc_bold.nii.gz"
+sha256 = "401f01111265114900dcf868d408190d9e141f5f27c30972148f6729e565b787"
+size = 27996128
+tier = "standard"
+urls = ["https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/sub-01/func/sub-01_task-mixedgamblestask_run-1_space-T1w_desc-preproc_bold.nii.gz?versionId=DA.z1I0Y4aDKFV.TxTbuwQJ2gLv2gd4g", "https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/sub-01/func/sub-01_task-mixedgamblestask_run-1_space-T1w_desc-preproc_bold.nii.gz"]
+tags = ["nifti", "func", "bold", "derivative"]
+description = "Preprocessed run-1 BOLD in T1w space (49x52x37x240, scaled int16): reference for the one-shot HMC + coregistration resampling."
+
+[[files]]
+path = "openneuro-derivatives/ds000005-fmriprep/sub-01/func/sub-01_task-mixedgamblestask_run-1_space-T1w_desc-preproc_bold.json"
+sha256 = "aa761d70badc708e7b3b31f00252c022e7107864a0a5aadc3794d9de2a60202e"
+size = 122
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/OpenNeuroDerivatives/ds000005-fmriprep/11079ee98c26cb189832c2cb7853408016c51a63/sub-01/func/sub-01_task-mixedgamblestask_run-1_space-T1w_desc-preproc_bold.json", "https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/sub-01/func/sub-01_task-mixedgamblestask_run-1_space-T1w_desc-preproc_bold.json?versionId=fMuaUMtRs1kn0ecW1bAnh_RGpDOXZaQM"]
+tags = ["json", "func", "derivative"]
+description = "Sidecar of the T1w-space preprocessed BOLD."
+
+[[files]]
+path = "openneuro-derivatives/ds000005-fmriprep/sub-01/func/sub-01_task-mixedgamblestask_run-1_space-T1w_desc-brain_mask.nii.gz"
+sha256 = "4d48dc1e895b26d1d9a79e149ec37876bb960cd6efaa5c9c3073f38a960ae664"
+size = 2014
+tier = "smoke"
+urls = ["https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/sub-01/func/sub-01_task-mixedgamblestask_run-1_space-T1w_desc-brain_mask.nii.gz?versionId=enORztJeBsLj7IpgsWS.hXN1iFopweuL", "https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/sub-01/func/sub-01_task-mixedgamblestask_run-1_space-T1w_desc-brain_mask.nii.gz"]
+tags = ["nifti", "func", "mask", "derivative"]
+description = "BOLD brain mask in T1w space."
+
+[[files]]
+path = "openneuro-derivatives/ds000005-fmriprep/sub-01/func/sub-01_task-mixedgamblestask_run-1_space-T1w_desc-brain_mask.json"
+sha256 = "3e91f9807710cbf19c7f5f0b058e7d77c50ac6542a956583fd502d5711687441"
+size = 91
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/OpenNeuroDerivatives/ds000005-fmriprep/11079ee98c26cb189832c2cb7853408016c51a63/sub-01/func/sub-01_task-mixedgamblestask_run-1_space-T1w_desc-brain_mask.json", "https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/sub-01/func/sub-01_task-mixedgamblestask_run-1_space-T1w_desc-brain_mask.json?versionId=PccRkHEghai2i6ofipgN1zYChmtIZdtz"]
+tags = ["json", "func", "mask", "derivative"]
+description = "Sidecar of the T1w-space BOLD mask."
+
+# --- func-mni ---
+[[files]]
+path = "openneuro-derivatives/ds000005-fmriprep/sub-01/func/sub-01_task-mixedgamblestask_run-1_space-MNI152NLin2009cAsym_res-2_boldref.nii.gz"
+sha256 = "61cd0c4abcea38146f2556a722192d4743592a1fc15986e184d72b5fe763a362"
+size = 1009712
+tier = "standard"
+urls = ["https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/sub-01/func/sub-01_task-mixedgamblestask_run-1_space-MNI152NLin2009cAsym_res-2_boldref.nii.gz?versionId=1NZG7YxwLNiFoItTZ5rcpqAZgJHuSD46", "https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/sub-01/func/sub-01_task-mixedgamblestask_run-1_space-MNI152NLin2009cAsym_res-2_boldref.nii.gz"]
+tags = ["nifti", "func", "boldref", "derivative"]
+description = "BOLD reference in MNI152NLin2009cAsym res-2 (97x115x97): composition of BOLD->T1w affine and the T1w->MNI .h5 transform."
+
+# --- func ---
+[[files]]
+path = "openneuro-derivatives/ds000005-fmriprep/sub-01/func/sub-01_task-mixedgamblestask_run-1_desc-confounds_timeseries.tsv"
+sha256 = "8663e810ec437fe12b65ca87886ee7f8f20a9cfb1814372d2db43692ac2024a6"
+size = 771816
+tier = "smoke"
+urls = ["https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/sub-01/func/sub-01_task-mixedgamblestask_run-1_desc-confounds_timeseries.tsv?versionId=OTdrYP4gYYd2alWQwh3PkxTgAlfvoS5M", "https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/sub-01/func/sub-01_task-mixedgamblestask_run-1_desc-confounds_timeseries.tsv"]
+tags = ["tsv", "func", "confounds", "derivative"]
+description = "fMRIPrep confounds table for run 1 (240 rows: motion parameters, FD, DVARS, CompCor, global signals, ...), with n/a in first rows: reference for confound-computation parity and TSV parsing."
+
+[[files]]
+path = "openneuro-derivatives/ds000005-fmriprep/sub-01/func/sub-01_task-mixedgamblestask_run-1_desc-confounds_timeseries.json"
+sha256 = "dfd94d498f75594f1a383285b2e68118fbd2231950ac0f8cab18de5c61715a28"
+size = 48795
+tier = "smoke"
+urls = ["https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/sub-01/func/sub-01_task-mixedgamblestask_run-1_desc-confounds_timeseries.json?versionId=zLnOS8WRjEneXLjqpqf2_78jz67zbaWM", "https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/sub-01/func/sub-01_task-mixedgamblestask_run-1_desc-confounds_timeseries.json"]
+tags = ["json", "func", "confounds", "derivative"]
+description = "Confounds metadata (CompCor variance explained, retained components, masks)."
+
+# --- func-transforms ---
+[[files]]
+path = "openneuro-derivatives/ds000005-fmriprep/sub-01/func/sub-01_task-mixedgamblestask_run-1_from-scanner_to-T1w_mode-image_xfm.txt"
+sha256 = "14b5ceed9a8e53f5e66a9e5e580027d29490384478baaa49076abaf6d7104280"
+size = 230
+tier = "smoke"
+urls = ["https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/sub-01/func/sub-01_task-mixedgamblestask_run-1_from-scanner_to-T1w_mode-image_xfm.txt?versionId=DQ.k7V04V59RHQ9yYhwdHy6d0QgGnMVT", "https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/sub-01/func/sub-01_task-mixedgamblestask_run-1_from-scanner_to-T1w_mode-image_xfm.txt"]
+tags = ["transform", "func", "derivative"]
+description = "ITK text affine from the BOLD reference ('scanner' in fMRIPrep 21) to T1w (AffineTransform_float_3_3, bbregister 6 dof). It encodes a ~37.5 degree rotation: the BOLD and T1w headers disagree strongly about head orientation, a demanding real case for initialising BOLD-to-T1w registration."
+
+[[files]]
+path = "openneuro-derivatives/ds000005-fmriprep/sub-01/func/sub-01_task-mixedgamblestask_run-1_from-T1w_to-scanner_mode-image_xfm.txt"
+sha256 = "b0795c4fcc0a86e257ee9a83cb481165c7000336b716d99253409181eed9685d"
+size = 227
+tier = "smoke"
+urls = ["https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/sub-01/func/sub-01_task-mixedgamblestask_run-1_from-T1w_to-scanner_mode-image_xfm.txt?versionId=XZB0L3BYtxuZv8lmCF9LoLhLNRXmURa8", "https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/sub-01/func/sub-01_task-mixedgamblestask_run-1_from-T1w_to-scanner_mode-image_xfm.txt"]
+tags = ["transform", "func", "derivative"]
+description = "Inverse ITK text affine T1w -> BOLD reference."
+
+# --- freesurfer ---
+[[files]]
+path = "openneuro-derivatives/ds000005-fmriprep/sourcedata/freesurfer/sub-01/mri/T1.mgz"
+sha256 = "4e7cda61457811c97ea95ebcf0c664ba7a4cf3d7dd4a59610826ade3fb47db61"
+size = 6186274
+tier = "standard"
+urls = ["https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/sourcedata/freesurfer/sub-01/mri/T1.mgz?versionId=yK0Q7RKolFKALXKMoxfumeYPz0Sc4w6D", "https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/sourcedata/freesurfer/sub-01/mri/T1.mgz"]
+tags = ["mgh", "anat", "derivative"]
+description = "FreeSurfer conformed, intensity-normalised T1 (256^3 uint8, 1 mm, LIA via Mdc): the canonical MGZ volume."
+
+[[files]]
+path = "openneuro-derivatives/ds000005-fmriprep/sourcedata/freesurfer/sub-01/mri/orig.mgz"
+sha256 = "d32a5497c29f154e19d4546fe0f14daf4f33375496bc8d8fc173ede1db76ec0a"
+size = 6832245
+tier = "standard"
+urls = ["https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/sourcedata/freesurfer/sub-01/mri/orig.mgz?versionId=F79mz8XAqhX.XLCLhOBYo5ctJl6C_uC0", "https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/sourcedata/freesurfer/sub-01/mri/orig.mgz"]
+tags = ["mgh", "anat", "derivative"]
+description = "FreeSurfer conformed input (256^3 uint8): conform step reference (resampling the raw T1w to 256^3 LIA)."
+
+[[files]]
+path = "openneuro-derivatives/ds000005-fmriprep/sourcedata/freesurfer/sub-01/mri/rawavg.mgz"
+sha256 = "29517c91fdc7448793061c5c7fadb183e7d3a2d6623004a3dec7b0ae29b986a9"
+size = 6746818
+tier = "standard"
+urls = ["https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/sourcedata/freesurfer/sub-01/mri/rawavg.mgz?versionId=Z7w_tNWRisi.9HWBSE9Vt8QffrLZUZd6", "https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/sourcedata/freesurfer/sub-01/mri/rawavg.mgz"]
+tags = ["mgh", "anat", "derivative"]
+description = "FreeSurfer unconformed input average (160x192x192 float32, 1x1.33x1.33 mm, identity Mdc): MGZ with non-isotropic voxels and a non-LIA direction matrix."
+
+[[files]]
+path = "openneuro-derivatives/ds000005-fmriprep/sourcedata/freesurfer/sub-01/mri/norm.mgz"
+sha256 = "c35f2fc58e6d752b96c086bea53a313c9bb6a269260f861e367a75a94373288f"
+size = 1208365
+tier = "standard"
+urls = ["https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/sourcedata/freesurfer/sub-01/mri/norm.mgz?versionId=xvwTnSafAFIRdY.IRtMV0V0QafON2RU.", "https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/sourcedata/freesurfer/sub-01/mri/norm.mgz"]
+tags = ["mgh", "anat", "derivative"]
+description = "FreeSurfer normalised brain (uint8)."
+
+[[files]]
+path = "openneuro-derivatives/ds000005-fmriprep/sourcedata/freesurfer/sub-01/mri/brainmask.mgz"
+sha256 = "da1538e3e4052438c4a997a936d66e52bf97bafd9299d41b29274ddd4faaf704"
+size = 1589693
+tier = "standard"
+urls = ["https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/sourcedata/freesurfer/sub-01/mri/brainmask.mgz?versionId=ZB6eFBvX9TjPd3IJj1TSWykevPalmgi_", "https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/sourcedata/freesurfer/sub-01/mri/brainmask.mgz"]
+tags = ["mgh", "anat", "mask", "derivative"]
+description = "FreeSurfer skull-stripped brain (brainmask.mgz, int16 per header)."
+
+[[files]]
+path = "openneuro-derivatives/ds000005-fmriprep/sourcedata/freesurfer/sub-01/mri/aseg.mgz"
+sha256 = "3d0c524b434cababfc7d450616bd88fa6f1973edcc15007379476268c868ff49"
+size = 317307
+tier = "smoke"
+urls = ["https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/sourcedata/freesurfer/sub-01/mri/aseg.mgz?versionId=suWdHsdo1bwSatLkJRTsyWKxNT5rP7Wc", "https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/sourcedata/freesurfer/sub-01/mri/aseg.mgz"]
+tags = ["mgh", "anat", "dseg", "derivative"]
+description = "FreeSurfer subcortical segmentation (256^3 int32 labels, gzip-compressed MGH): small real MGZ label volume for the smoke tier."
+
+[[files]]
+path = "openneuro-derivatives/ds000005-fmriprep/sourcedata/freesurfer/sub-01/mri/aparc+aseg.mgz"
+sha256 = "d03546b414017f13d29587bb4226f25ec4b748da06bf2b449f7e327a134e3c7a"
+size = 370438
+tier = "standard"
+urls = ["https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/sourcedata/freesurfer/sub-01/mri/aparc%2Baseg.mgz?versionId=bR75dzwvWMNEMH48ORfNUez9p_6NiFXr", "https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/sourcedata/freesurfer/sub-01/mri/aparc%2Baseg.mgz"]
+tags = ["mgh", "anat", "dseg", "derivative"]
+description = "FreeSurfer cortical parcellation + aseg (int32 labels). Its name contains '+', which must be URL-encoded as %2B on S3: a real path edge case."
+
+[[files]]
+path = "openneuro-derivatives/ds000005-fmriprep/sourcedata/freesurfer/sub-01/mri/ribbon.mgz"
+sha256 = "620854e6dcf8d75123e81de743f584b5f1a842fcd43e8908c7e60ba7f5c78273"
+size = 194138
+tier = "standard"
+urls = ["https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/sourcedata/freesurfer/sub-01/mri/ribbon.mgz?versionId=Z3jMkSx5YknDb8Oh3_rJCnDXl0.r8EO.", "https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/sourcedata/freesurfer/sub-01/mri/ribbon.mgz"]
+tags = ["mgh", "anat", "dseg", "derivative"]
+description = "FreeSurfer cortical ribbon (uint8 labels)."
+
+[[files]]
+path = "openneuro-derivatives/ds000005-fmriprep/sourcedata/freesurfer/sub-01/surf/lh.w-g.pct.mgh"
+sha256 = "22d1f5a1a19dd3a9b5e2687cb0621825ab5e80c82ad99b28d37cce6e81bb4784"
+size = 518592
+tier = "smoke"
+urls = ["https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/sourcedata/freesurfer/sub-01/surf/lh.w-g.pct.mgh?versionId=OEU9fiyhKIJEH1mfr4Oh2YPKWA0HDBf5", "https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/sourcedata/freesurfer/sub-01/surf/lh.w-g.pct.mgh"]
+tags = ["mgh", "anat", "derivative"]
+description = "Uncompressed .mgh surface overlay (126182x1x1 float32, white/grey contrast): a real uncompressed MGH file with a 'vertices x 1 x 1' shape."
+
+[[files]]
+path = "openneuro-derivatives/ds000005-fmriprep/sourcedata/freesurfer/sub-01/surf/rh.w-g.pct.mgh"
+sha256 = "886ae26c93332018f5ccda88313b57beedbb7e0e1ad857066389ecbbe8cd556e"
+size = 513608
+tier = "standard"
+urls = ["https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/sourcedata/freesurfer/sub-01/surf/rh.w-g.pct.mgh?versionId=uZumPShMFqL7g0KfNgEIeenwIJk77rZR", "https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/sourcedata/freesurfer/sub-01/surf/rh.w-g.pct.mgh"]
+tags = ["mgh", "anat", "derivative"]
+description = "Right-hemisphere uncompressed .mgh overlay (124936x1x1 float32)."
+
+[[files]]
+path = "openneuro-derivatives/ds000005-fmriprep/sourcedata/freesurfer/sub-01/mri/transforms/talairach.xfm"
+sha256 = "370215144def9fbe95c83ea7c12bfc9229b2aabe392034d91389f8d86eb1e54d"
+size = 191
+tier = "smoke"
+urls = ["https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/sourcedata/freesurfer/sub-01/mri/transforms/talairach.xfm?versionId=qcQ4G5oqHeE2EtLdcipN1dxLw15ITgXi", "https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/sourcedata/freesurfer/sub-01/mri/transforms/talairach.xfm"]
+tags = ["transform", "text", "derivative"]
+description = "MNI .xfm text transform (FreeSurfer talairach registration)."
+
+[[files]]
+path = "openneuro-derivatives/ds000005-fmriprep/sourcedata/freesurfer/sub-01/mri/transforms/talairach.lta"
+sha256 = "7978dd3602274620a72783d1521b09209ec9e5e55723cf4a3c54cf687cc3c0aa"
+size = 1550
+tier = "smoke"
+urls = ["https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/sourcedata/freesurfer/sub-01/mri/transforms/talairach.lta?versionId=IHLGAThdpVw2n6tZYh__Dv.EkEbktWOA", "https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/sourcedata/freesurfer/sub-01/mri/transforms/talairach.lta"]
+tags = ["transform", "text", "derivative"]
+description = "FreeSurfer LTA text transform (talairach): LTA parsing reference."
+
+[[files]]
+path = "openneuro-derivatives/ds000005-fmriprep/sourcedata/freesurfer/sub-01/scripts/build-stamp.txt"
+sha256 = "8ed8477aaa24bb885e8aefeb14b03c0ec1bc2d11ccdfe6ea932433888947c0da"
+size = 58
+tier = "smoke"
+urls = ["https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/sourcedata/freesurfer/sub-01/scripts/build-stamp.txt?versionId=_kLoHm8yPpPXZAry0kIiQlMggtyu4_Cg", "https://openneuro-derivatives.s3.amazonaws.com/fmriprep/ds000005-fmriprep/sourcedata/freesurfer/sub-01/scripts/build-stamp.txt"]
+tags = ["text", "derivative"]
+description = "FreeSurfer build stamp (v6.0.1) of the run that produced these files."

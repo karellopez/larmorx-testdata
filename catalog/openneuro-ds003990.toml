@@ -1,0 +1,39 @@
+# Provenance, licence and file rationale: docs/sources/openneuro-ds003990.md
+
+[collection]
+id = "openneuro-ds003990"
+title = "Fingertip tuning at 7T (OpenNeuro ds003990)"
+licence = "CC0-1.0"
+source_url = "https://openneuro.org/datasets/ds003990/versions/1.0.3"
+version = "1.0.3 (git 565e9d14d228fe85d9c4627aa319124eebb1356c)"
+citation = "Khalife S, Francis ST, Schluppeck D, Sanchez-Panchuelo R-M, Besle J (2022). Fast Event-Related Mapping of Population Fingertip Tuning Properties in Human Sensorimotor Cortex at 7T. eNeuro 9. doi:10.1523/ENEURO.0069-22.2022. Dataset: OpenNeuro ds003990 v1.0.3"
+description = "A placeholder qform (identity) next to the real geometry in the sform."
+
+# --- metadata ---
+[[files]]
+path = "openneuro/ds003990/dataset_description.json"
+sha256 = "e4bc690e999ce85a2b136b3c6c8547070e1078d8601ee59092844293d5b00bb7"
+size = 1043
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds003990/objects/0a31e202ea36b73cc34b204e01d8109c5354e3ea?filename=dataset_description.json", "https://openneuro.org/crn/datasets/ds003990/snapshots/1.0.3/files/dataset_description.json"]
+tags = ["json"]
+description = "BIDS dataset description; its License field (CC0) is the licence evidence."
+
+# --- anat ---
+[[files]]
+path = "openneuro/ds003990/sub-05/ses-02/anat/sub-05_ses-02_part-phase_T2starw.nii.gz"
+sha256 = "16b04692fdf4dfdbf6098747da4d87c855f41b800061f57f8380ed73533ae39c"
+size = 1834959
+tier = "standard"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds003990/sub-05/ses-02/anat/sub-05_ses-02_part-phase_T2starw.nii.gz?versionId=5CGKjZJU4BGH7_e70IY1i5ZNCmq.WtYv", "https://openneuro.org/crn/datasets/ds003990/objects/MD5E-s1834959--0d6f412d0ca7c951d931288e13b46ea0.nii.gz"]
+tags = ["nifti", "anat", "edge-case", "real", "T2starw"]
+description = "qform_code 1 but the qform is a bare identity (RAS, zero offsets) while sform_code 1 holds the real oblique LAS geometry: a left-right flip plus ~120 mm shift between the two. Also float32 768x768x4 at 0.25x0.25x1.5 mm (7 T phase image) and pixdim[4] = 287000 on a 3D image."
+
+[[files]]
+path = "openneuro/ds003990/T2starw.json"
+sha256 = "9368fd394f2582ea773ef811cd53d56fbab56d9148a85fa09becb69c8dee9ad1"
+size = 529
+tier = "smoke"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds003990/T2starw.json?versionId=UUnbUncXqUxfFrkG2PLk5QXS2YSI9su9", "https://openneuro.org/crn/datasets/ds003990/snapshots/1.0.3/files/T2starw.json"]
+tags = ["json", "anat", "T2starw"]
+description = "BIDS top-level sidecar inherited by sub-05_ses-02_part-phase_T2starw.nii.gz."

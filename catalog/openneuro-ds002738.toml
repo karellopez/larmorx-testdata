@@ -1,0 +1,49 @@
+# Provenance, licence and file rationale: docs/sources/openneuro-ds002738.md
+
+[collection]
+id = "openneuro-ds002738"
+title = "rewardBeast (OpenNeuro ds002738)"
+licence = "CC0-1.0"
+source_url = "https://openneuro.org/datasets/ds002738/versions/1.0.2"
+version = "1.0.2 (git 205cc43a60649c3a46c98bdc9f634de9777d92db)"
+citation = "Wimmer GE, Li J, Gorgolewski KJ, Poldrack RA. rewardBeast. OpenNeuro ds002738 v1.0.2, doi:10.18112/openneuro.ds002738.v1.0.2 (related preprint doi:10.1101/158964)"
+description = "float64 data and a real 5D image."
+
+# --- metadata ---
+[[files]]
+path = "openneuro/ds002738/dataset_description.json"
+sha256 = "97a6e79af01ca3f65995849eef8c555f5236169108bf8478a766b58e1eca8843"
+size = 494
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds002738/objects/31bbb565ab26e6d385daac08a10342b51cc4e290?filename=dataset_description.json", "https://openneuro.org/crn/datasets/ds002738/snapshots/1.0.2/files/dataset_description.json"]
+tags = ["json"]
+description = "BIDS dataset description; its License field (CC0) is the licence evidence."
+
+# --- func ---
+[[files]]
+path = "openneuro/ds002738/sub-269/func/sub-269_task-reward_run-1_sbref.nii.gz"
+sha256 = "37e1e40cb61d1daa3d9ec8cafe9140a78482dedbed6dda009bf75109880199d8"
+size = 3120507
+tier = "standard"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds002738/sub-269/func/sub-269_task-reward_run-1_sbref.nii.gz?versionId=xfin28S1FMDBKNjK5MMlb7sj5xtsp4s8", "https://openneuro.org/crn/datasets/ds002738/objects/MD5E-s3120507--04b10c8c1cbc98bd73bef3b8c27d1801.nii.gz"]
+tags = ["nifti", "func", "edge-case", "real", "sbref"]
+description = "Single-band reference stored as float64, 100x100x64, LPS."
+
+[[files]]
+path = "openneuro/ds002738/task-reward_sbref.json"
+sha256 = "75edce9da85f8ec100ff42304eefd7d2287d1a23fca54457933d2a339d305511"
+size = 1465
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds002738/objects/f9f4fb36c62465d55af180935122a2fb3280e9fe?filename=task-reward_sbref.json", "https://openneuro.org/crn/datasets/ds002738/snapshots/1.0.2/files/task-reward_sbref.json"]
+tags = ["json", "func", "sbref"]
+description = "BIDS top-level sidecar inherited by sub-269_task-reward_run-1_sbref.nii.gz."
+
+# --- fmap ---
+[[files]]
+path = "openneuro/ds002738/sub-384/fmap/sub-384_magnitude.nii.gz"
+sha256 = "4bfeedc5f70b0ad83bc220a28e5d7a2dd4041e9d603731faa3b8c74fd2f2f277"
+size = 4164236
+tier = "standard"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds002738/sub-384/fmap/sub-384_magnitude.nii.gz?versionId=9j4agF9yhG5bjG0nDbHKPF7ryjtKGYZ8", "https://openneuro.org/crn/datasets/ds002738/objects/MD5E-s4164236--cf3f658b8372457647e01d8669f5312b.nii.gz"]
+tags = ["nifti", "fmap", "magnitude", "edge-case", "real"]
+description = "Real 5D image: dim[0] = 5, shape 128x128x36x2x1 (two echoes along the 4th axis plus a singleton 5th), float32, LPS."

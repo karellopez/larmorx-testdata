@@ -1,0 +1,67 @@
+# Provenance, licence and file rationale: docs/sources/openneuro-ds000258.md
+
+[collection]
+id = "openneuro-ds000258"
+title = "Multi-echo Cambridge (OpenNeuro ds000258)"
+licence = "CC0-1.0"
+source_url = "https://openneuro.org/datasets/ds000258/versions/1.0.1"
+version = "1.0.1 (git 0f274e6244a246ba7588cab117326fd90aa75fa1)"
+citation = "Power JD, Voon V, Kundu P, Bhogawar S, Bandettini PA, Martin A. Multi-echo Cambridge. OpenNeuro ds000258 v1.0.1, doi:10.18112/openneuro.ds000258.v1.0.1 (https://www.jonathanpower.net/paper-multiecho.html)"
+description = "Real big-endian NIfTI files: a 3D T1w and a 4D BOLD."
+
+# --- metadata ---
+[[files]]
+path = "openneuro/ds000258/dataset_description.json"
+sha256 = "a1a114cb0750883b196bec922aac0bb67e768f0a21bd19c8c57449801ef05ab0"
+size = 579
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds000258/objects/46c76dd7935e9df616a20014f89eba4e70a382eb?filename=dataset_description.json", "https://openneuro.org/crn/datasets/ds000258/snapshots/1.0.1/files/dataset_description.json"]
+tags = ["json"]
+description = "BIDS dataset description; its License field (CC0) is the licence evidence."
+
+# --- anat ---
+[[files]]
+path = "openneuro/ds000258/sub-21262/anat/sub-21262_T1w.nii.gz"
+sha256 = "c3d62466bfeeb96635e3570f54c63034d254692ca3e49b6f713260153e2dcc7a"
+size = 8824667
+tier = "standard"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds000258/sub-21262/anat/sub-21262_T1w.nii.gz?versionId=7YzIm6mvj_RbpB0pBsU4R_LQG9.2ayal", "https://openneuro.org/crn/datasets/ds000258/objects/MD5E-s8824667--03d6c949b279dd1ba559ad1b6f40cabc.nii.gz"]
+tags = ["nifti", "anat", "edge-case", "real", "T1w"]
+description = "BIG-endian header and data (>i2), PIL storage, scaled (scl_slope 0.011, scl_inter 360.5), slightly oblique (~0.07 rad)."
+
+[[files]]
+path = "openneuro/ds000258/sub-21262/anat/sub-21262_T1w.json"
+sha256 = "44cd0e6dc4a74102973d9a8b14241f529c4f4ecb32bc7828e04f820ab351137a"
+size = 267
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds000258/objects/9b2cfdf9e2c218c54bc7f9e1d10974553a084149?filename=sub-21262_T1w.json", "https://openneuro.org/crn/datasets/ds000258/snapshots/1.0.1/files/sub-21262:anat:sub-21262_T1w.json"]
+tags = ["json", "anat", "T1w"]
+description = "BIDS sidecar of sub-21262_T1w.nii.gz."
+
+# --- func ---
+[[files]]
+path = "openneuro/ds000258/sub-21262/func/sub-21262_task-rest_echo-4_bold.nii.gz"
+sha256 = "b9ada420add4d729b2d8cb1a7271b78e9f15cb781cb77ad9d9bd55d9fc60877b"
+size = 28347382
+tier = "standard"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds000258/sub-21262/func/sub-21262_task-rest_echo-4_bold.nii.gz?versionId=Toj7VZx9R_wHODBFqbJX79vqkkNsjX1x", "https://openneuro.org/crn/datasets/ds000258/objects/MD5E-s28347382--6189d24d9238df668e9b7c774286e1c2.nii.gz"]
+tags = ["nifti", "func", "edge-case", "real", "bold", "multi-echo"]
+description = "BIG-endian 4D BOLD (>i2, 64x64x30x239, echo 4 of a multi-echo run), LPS, oblique; dim[6] = dim[7] = 0 where unused dimensions should be 1."
+
+[[files]]
+path = "openneuro/ds000258/task-rest_bold.json"
+sha256 = "ecd80f38eb7ae9545b622675ecf193f163285077d6c65ae61de1fee98faee386"
+size = 56
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds000258/objects/64eb8830a180928f7abd06b426625f12dcbe42db?filename=task-rest_bold.json", "https://openneuro.org/crn/datasets/ds000258/snapshots/1.0.1/files/task-rest_bold.json"]
+tags = ["json", "func", "bold", "multi-echo"]
+description = "BIDS top-level sidecar inherited by sub-21262_task-rest_echo-4_bold.nii.gz."
+
+[[files]]
+path = "openneuro/ds000258/sub-21262/func/sub-21262_task-rest_echo-4_bold.json"
+sha256 = "dfc0eb151ab5e87fedd65c3b8b88cac5ceb8d715a31c1ee7a4b4584e44c05293"
+size = 822
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds000258/objects/237d5d2777789b7823959e34b4cd5bae284f328e?filename=sub-21262_task-rest_echo-4_bold.json", "https://openneuro.org/crn/datasets/ds000258/snapshots/1.0.1/files/sub-21262:func:sub-21262_task-rest_echo-4_bold.json"]
+tags = ["json", "func", "bold", "multi-echo"]
+description = "BIDS sidecar of sub-21262_task-rest_echo-4_bold.nii.gz."

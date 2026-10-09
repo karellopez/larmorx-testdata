@@ -1,0 +1,112 @@
+# Provenance, licence and file rationale: docs/sources/templateflow-MNI152NLin2009cAsym.md
+
+[collection]
+id = "templateflow-MNI152NLin2009cAsym"
+title = "MNI152NLin2009cAsym template (TemplateFlow)"
+licence = "MNI-ICBM152"
+source_url = "https://github.com/templateflow/tpl-MNI152NLin2009cAsym/tree/15d7c02160f79f5218d2545b4febebeecc11531d"
+version = "tpl-MNI152NLin2009cAsym git 15d7c02160f79f5218d2545b4febebeecc11531d"
+citation = "Fonov V, Evans AC, Botteron K, Almli CR, McKinstry RC, Collins DL. ICBM 152 Nonlinear Asymmetrical template version 2009c. https://doi.org/10.1016/j.neuroimage.2010.07.033; https://doi.org/10.1016/S1053-8119(09)70884-5; http://nist.mni.mcgill.ca/?p=904; https://doi.org/10.1007/3-540-48714-X_16. Distributed by TemplateFlow: Ciric R, et al. TemplateFlow: FAIR-sharing of multi-scale, multi-species brain models. Nat Methods 19, 1568-1571 (2022). doi:10.1038/s41592-022-01681-2"
+description = "ICBM 152 Nonlinear Asymmetrical 2009c, fMRIPrep's default output space: T1w at 1 and 2 mm, brain masks, probability maps and fMRIPrep's BOLD reference."
+
+# --- metadata ---
+[[files]]
+path = "templateflow/tpl-MNI152NLin2009cAsym/template_description.json"
+sha256 = "6b1b199ecc5fce65967e820f9a6a73247103ed6aa47b9df904d85a0d0c817571"
+size = 1551
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/templateflow/tpl-MNI152NLin2009cAsym/15d7c02160f79f5218d2545b4febebeecc11531d/template_description.json", "https://templateflow.s3.amazonaws.com/tpl-MNI152NLin2009cAsym/template_description.json?versionId=7eEx7F2XoFwYrQmQMg9I0CbmccA5FzdW"]
+tags = ["json", "template"]
+description = "TemplateFlow metadata of the template (name, authors, references, RRID, licence pointer 'See LICENSE file')."
+
+[[files]]
+path = "templateflow/tpl-MNI152NLin2009cAsym/LICENSE"
+sha256 = "46e280fe1a24c6f37feef2445ed288435e0ad063504a06030b206b12fdd2629d"
+size = 682
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/templateflow/tpl-MNI152NLin2009cAsym/15d7c02160f79f5218d2545b4febebeecc11531d/LICENSE", "https://templateflow.s3.amazonaws.com/tpl-MNI152NLin2009cAsym/LICENSE?versionId=8slzmzCAqqrxG_31bGyODrxItKQNNsvE"]
+tags = ["text", "template"]
+description = "The template's licence text (McConnell Brain Imaging Centre / MNI permissive notice); the licence evidence for this collection."
+
+# --- res-02 ---
+[[files]]
+path = "templateflow/tpl-MNI152NLin2009cAsym/tpl-MNI152NLin2009cAsym_res-02_T1w.nii.gz"
+sha256 = "7c4e551ae8150ac1f468595bd62074aa15aed747cd334fce6d177182972b6220"
+size = 1763084
+tier = "smoke"
+urls = ["https://templateflow.s3.amazonaws.com/tpl-MNI152NLin2009cAsym/tpl-MNI152NLin2009cAsym_res-02_T1w.nii.gz?versionId=vXtA2SWoTjLO0BB7iXpxceMU3oWxRW7w", "https://templateflow.s3.amazonaws.com/tpl-MNI152NLin2009cAsym/tpl-MNI152NLin2009cAsym_res-02_T1w.nii.gz"]
+tags = ["nifti", "template", "T1w"]
+description = "fMRIPrep's default standard space at 2 mm (97x115x97, int16, qform=sform=4 'MNI_152', RAS): the smoke-tier registration target and the most common 'res-2' output grid."
+
+[[files]]
+path = "templateflow/tpl-MNI152NLin2009cAsym/tpl-MNI152NLin2009cAsym_res-02_desc-brain_mask.nii.gz"
+sha256 = "7a71e9ce99d2af7b68bb5c163908c8e25f4c7a198806fb0893a5c1759b480ecd"
+size = 29576
+tier = "smoke"
+urls = ["https://templateflow.s3.amazonaws.com/tpl-MNI152NLin2009cAsym/tpl-MNI152NLin2009cAsym_res-02_desc-brain_mask.nii.gz?versionId=Lh6YaFu_aEmX8DArVqamB8AH5mHDXTx0", "https://templateflow.s3.amazonaws.com/tpl-MNI152NLin2009cAsym/tpl-MNI152NLin2009cAsym_res-02_desc-brain_mask.nii.gz"]
+tags = ["nifti", "template", "mask"]
+description = "2 mm brain mask on the res-02 grid. Real-world quirk: stored as uint8 0/255 with scl_slope = 1/255, so a reader that ignores scaling sees 0/255 and a float32 scaling-aware reader gets 0 and 1.00000006 (not exactly 1); tests scl_slope handling and mask binarisation (> 0.5 versus == 1)."
+
+[[files]]
+path = "templateflow/tpl-MNI152NLin2009cAsym/tpl-MNI152NLin2009cAsym_res-02_desc-fMRIPrep_boldref.nii.gz"
+sha256 = "c6524103102987daa7365a5e4c2d45667e6525bb6982f368ba47113a02bef224"
+size = 1751209
+tier = "standard"
+urls = ["https://templateflow.s3.amazonaws.com/tpl-MNI152NLin2009cAsym/tpl-MNI152NLin2009cAsym_res-02_desc-fMRIPrep_boldref.nii.gz?versionId=I8U.UusJXnzdACvTRCRaTrn5Fe9sBV3Q", "https://templateflow.s3.amazonaws.com/tpl-MNI152NLin2009cAsym/tpl-MNI152NLin2009cAsym_res-02_desc-fMRIPrep_boldref.nii.gz"]
+tags = ["nifti", "template", "boldref"]
+description = "fMRIPrep's BOLD reference template at 2 mm (float32, qform=sform=1): target for BOLD-to-template registration tests; codes differ from the T1w (1 vs 4) on the same grid."
+
+[[files]]
+path = "templateflow/tpl-MNI152NLin2009cAsym/tpl-MNI152NLin2009cAsym_res-02_label-GM_probseg.nii.gz"
+sha256 = "66aab92950c4256a6560e7c5293484c5e62de1f8bfddee4e20e35ba725b2cf7d"
+size = 1044456
+tier = "standard"
+urls = ["https://templateflow.s3.amazonaws.com/tpl-MNI152NLin2009cAsym/tpl-MNI152NLin2009cAsym_res-02_label-GM_probseg.nii.gz?versionId=6bKxZYLIrAQwNW6PjLnlr.46CZq.uOeP", "https://templateflow.s3.amazonaws.com/tpl-MNI152NLin2009cAsym/tpl-MNI152NLin2009cAsym_res-02_label-GM_probseg.nii.gz"]
+tags = ["nifti", "template", "probseg"]
+description = "Grey-matter probability map at 2 mm (float32). Stands in for the requested res-02 label-brain_probseg, which TemplateFlow does not publish for this template."
+
+[[files]]
+path = "templateflow/tpl-MNI152NLin2009cAsym/tpl-MNI152NLin2009cAsym_res-02_label-WM_probseg.nii.gz"
+sha256 = "88d15b840383ab37dfd2d7355b89a9eadc23d5d93ab681afc3131be266fd1969"
+size = 993575
+tier = "standard"
+urls = ["https://templateflow.s3.amazonaws.com/tpl-MNI152NLin2009cAsym/tpl-MNI152NLin2009cAsym_res-02_label-WM_probseg.nii.gz?versionId=Z0MZMfc0v8HmhcQS7iU7rjIBN_tJE4ph", "https://templateflow.s3.amazonaws.com/tpl-MNI152NLin2009cAsym/tpl-MNI152NLin2009cAsym_res-02_label-WM_probseg.nii.gz"]
+tags = ["nifti", "template", "probseg"]
+description = "White-matter probability map at 2 mm (float32); with GM/CSF gives a full 3-class prior set on one grid."
+
+[[files]]
+path = "templateflow/tpl-MNI152NLin2009cAsym/tpl-MNI152NLin2009cAsym_res-02_label-CSF_probseg.nii.gz"
+sha256 = "c98c2fb2beb6ebca86742a0580e8c7accb1df5b012da38fce0e93b057983c02c"
+size = 886518
+tier = "standard"
+urls = ["https://templateflow.s3.amazonaws.com/tpl-MNI152NLin2009cAsym/tpl-MNI152NLin2009cAsym_res-02_label-CSF_probseg.nii.gz?versionId=vxncHSkCIkIu9n5D4kmrDu2UxW9ev7yE", "https://templateflow.s3.amazonaws.com/tpl-MNI152NLin2009cAsym/tpl-MNI152NLin2009cAsym_res-02_label-CSF_probseg.nii.gz"]
+tags = ["nifti", "template", "probseg"]
+description = "CSF probability map at 2 mm (float32)."
+
+# --- res-01 ---
+[[files]]
+path = "templateflow/tpl-MNI152NLin2009cAsym/tpl-MNI152NLin2009cAsym_res-01_T1w.nii.gz"
+sha256 = "1f27aabea9f7183dc0c69dafa71e1787b921ca778d655d9c1bf302b273d5627a"
+size = 13685075
+tier = "standard"
+urls = ["https://templateflow.s3.amazonaws.com/tpl-MNI152NLin2009cAsym/tpl-MNI152NLin2009cAsym_res-01_T1w.nii.gz?versionId=TRRzRhgxEMxpNQDW_CZbInvRiTIUPlV5", "https://templateflow.s3.amazonaws.com/tpl-MNI152NLin2009cAsym/tpl-MNI152NLin2009cAsym_res-01_T1w.nii.gz"]
+tags = ["nifti", "template", "T1w"]
+description = "The 1 mm MNI152NLin2009cAsym T1w (193x229x193, int16, qform=sform=4): full-resolution registration target used by fMRIPrep's anatomical normalisation."
+
+[[files]]
+path = "templateflow/tpl-MNI152NLin2009cAsym/tpl-MNI152NLin2009cAsym_res-01_desc-brain_mask.nii.gz"
+sha256 = "e40bb1816736504d4c25abc243c1c8503df1d308f64c048318aa4b829e09a7ae"
+size = 159538
+tier = "smoke"
+urls = ["https://templateflow.s3.amazonaws.com/tpl-MNI152NLin2009cAsym/tpl-MNI152NLin2009cAsym_res-01_desc-brain_mask.nii.gz?versionId=XQ.H8wamCA.Jsnx6J4qdA.gMJbEXWP7i", "https://templateflow.s3.amazonaws.com/tpl-MNI152NLin2009cAsym/tpl-MNI152NLin2009cAsym_res-01_desc-brain_mask.nii.gz"]
+tags = ["nifti", "template", "mask"]
+description = "1 mm brain mask (uint8, unscaled): mask on the res-01 grid; compare with the scaled res-02 mask."
+
+[[files]]
+path = "templateflow/tpl-MNI152NLin2009cAsym/tpl-MNI152NLin2009cAsym_res-01_label-brain_probseg.nii.gz"
+sha256 = "bbf8b268fc925e6d0eb554f2f179077abf710dc115eb25cb69bcd8facb9492b2"
+size = 3926061
+tier = "standard"
+urls = ["https://templateflow.s3.amazonaws.com/tpl-MNI152NLin2009cAsym/tpl-MNI152NLin2009cAsym_res-01_label-brain_probseg.nii.gz?versionId=PBryx_1ZIOh8CaMcXilb1cIadvnC.RSr", "https://templateflow.s3.amazonaws.com/tpl-MNI152NLin2009cAsym/tpl-MNI152NLin2009cAsym_res-01_label-brain_probseg.nii.gz"]
+tags = ["nifti", "template", "probseg"]
+description = "1 mm brain probability map (float32), the prior used for brain extraction and normalisation masking."
