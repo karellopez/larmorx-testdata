@@ -6,8 +6,9 @@ The repository holds a **catalog** (what each file is, where it comes from, its 
 
 ## Using it
 
+The repository is not published yet; it lives next to `larmorx/` in the development workspace.
+
 ```bash
-git clone https://github.com/karellopez/larmorx-testdata.git
 pip install -e larmorx-testdata            # editable: the package reads catalog/ from the checkout
 
 python -m larmorx_testdata list --tier smoke
