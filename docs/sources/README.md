@@ -7,7 +7,7 @@ This directory documents where every downloaded (non-synthetic) file in the cata
 - **Citation.**
 - **File rationale:** for each file, *why it is in the set*.
 
-Synthetic files under `data/synthetic/` are documented by their generator in `generators/`.
+Synthetic files under `data/synthetic/` are documented by their generator in `generators/` and by a page here: [synthetic-nifti.md](synthetic-nifti.md), [synthetic-resampling.md](synthetic-resampling.md).
 
 **Conventions shared by all collections**
 - **Pinned URLs.** Every URL is pinned to a version:
@@ -215,12 +215,18 @@ Tags follow the README vocabulary, extended where needed:
 - **Upstream content not edited.** The two truncated files (ds003020, ds003763) and the duplicated BOLD files of ds001600 are exactly what upstream publishes.
 
 ## Tooling notes
-These are bugs found in `src/larmorx_testdata` while building the catalog. They were reported, not fixed.
+While the catalog was built, the first version of `src/larmorx_testdata` had five bugs:
 
-1. **Scaling is never indexed.** `index.describe_nifti` reads `scl_slope`/`scl_inter` and `get_slope_inter()` from `img.header` after `nib.load`. nibabel resets the header scaling to NaN on load and keeps it in `img.dataobj`. So `scl_slope` is `null` and `scaled` is `false` for every file, even `functional.nii`, whose scl_slope is 0.0754. `vox_offset` has the same problem: nibabel zeroes it in the loaded header, so the index records 0.0 even for files with extensions, which have vox_offset 416, 608, 1008 or 329,344. The fix is to read the raw header (`type(img.header).from_fileobj(...)`), or `img.dataobj.slope/inter/offset`.
-2. **CIFTI files crash the index.** For CIFTI-2 files, `nib.load` returns a `Cifti2Image`, whose header has no `get_data_dtype()` and whose image has no `.affine`. The resulting `AttributeError` escapes `describe_nifti` and aborts `index`.
-3. **Misnamed files crash the index.** `_sizeof_hdr` opens anything ending in `.gz` with `gzip.open`, and its errors are not caught. A file named `.nii.gz` that is not gzip-compressed, such as `synthetic/nifti/layouts/plain-content-named-gz.nii.gz`, makes `python -m larmorx_testdata index --tier full` crash. Because of this, `catalog/index.json` was generated from the real-data catalogs only (the same `index` command, run on a checkout without `synthetic-nifti.toml`).
-4. **Gaps in the index.**
-   - `.mgh`/`.mgz`, `.img` and transform files get `{"format": "other"}`, so no MGH properties are indexed.
-   - The `.hdr` of a pair is indexed from its header alone, because its `.img` is not next to it in the cache (see Caveats).
-5. **File-descriptor leak.** In `fetch._download`, the file descriptor from `tempfile.mkstemp` is leaked when `urlopen` raises, because `os.fdopen` is never reached. Large downloads also restart from zero on any error, since there is no resume.
+1. scaling and `vox_offset` were read from nibabel's in-memory header, which resets them;
+2. CIFTI-2 files crashed the indexer;
+3. gzip was detected by the file name, so misnamed files crashed it;
+4. MGH files were not described;
+5. a failed download leaked a file descriptor and restarted from zero.
+
+The indexer and the downloader were rewritten before the first commit (1059ecb):
+- it reads the raw header bytes;
+- it detects gzip by its magic number;
+- it describes MGH files, catches malformed files and records formats it does not describe (transforms) as `other`;
+- downloads resume.
+
+`catalog/index.json` now covers every collection, the synthetic ones included.

@@ -1,3 +1,6 @@
-# Versions that wrote data/synthetic/ (see catalog/synthetic-nifti.toml).
+# Versions that wrote data/synthetic/ (see catalog/synthetic-*.toml).
 nibabel==5.4.2
 numpy==2.3.5
+# resampling_synthetic.py: ITK writes the transforms (ANTsPy 0.6.3 = ANTs 2.6.5 on ITK 5.4.5).
+antspyx==0.6.3
+h5py==3.16.0

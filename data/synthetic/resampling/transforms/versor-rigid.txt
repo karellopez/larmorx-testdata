@@ -1,0 +1,5 @@
+#Insight Transform File V1.0
+#Transform 0
+Transform: VersorRigid3DTransform_double_3_3
+Parameters: 0.04 -0.03 0.06 -1.5 0.75 1.25
+FixedParameters: 0.5 -0.25 1
