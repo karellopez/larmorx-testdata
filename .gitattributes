@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.nii binary
+*.nii.gz binary
+*.gz binary
+*.hdr binary
+*.img binary
+*.npy binary

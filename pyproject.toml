@@ -1,0 +1,39 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "larmorx-testdata"
+version = "0.1.0"
+description = "Curated, hash-verified neuroimaging test data for larmorx"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+dependencies = []
+
+[project.optional-dependencies]
+# Regenerating catalog/index.json and the synthetic files.
+index = ["nibabel>=5.3", "numpy>=1.26"]
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff==0.16.10"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/larmorx_testdata"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+src = ["src", "generators", "tests"]
+extend-exclude = ["*.md"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "SIM", "RUF"]
+# Line length is enforced by the formatter; it leaves long string literals alone.
+ignore = ["E501"]
+# Typographic characters used on purpose in descriptions.
+allowed-confusables = ["×", "−", "–"]
