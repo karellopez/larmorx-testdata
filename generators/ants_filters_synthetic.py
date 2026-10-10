@@ -37,7 +37,7 @@ DESCRIP = b"larmorx-testdata ants-filters phantom"
 
 #: name -> (description, builder writing the file)
 BUILDERS: dict[str, tuple[str, Callable[[Path], None]]] = {}
-TAGS = {'head-float32': ('image', 'float32', 'oblique'), 'head-int16-scaled': ('image', 'int16', 'scaled', 'oblique'), 'head-outliers': ('image', 'float32', 'outliers', 'nonfinite'), 'head-first-voxel-max': ('image', 'float32', 'edge-case'), 'head-posinf': ('image', 'float32', 'nonfinite', 'edge-case'), 'operand-zeros': ('image', 'float32', 'operand'), 'operand-larger': ('image', 'float32', 'operand', 'edge-case'), 'constant': ('image', 'float32', 'edge-case'), 'int32-large': ('image', 'int32', 'edge-case'), 'series-4d': ('image', 'float32', '4d'), 'slice-2d': ('image', 'float32', '2d'), 'negative-pixdim-qform': ('image', 'float32', 'geometry'), 'las-sform-only': ('image', 'float32', 'geometry'), 'brain-uint8': ('mask', 'uint8'), 'fractional-float32': ('mask', 'float32', 'edge-case'), 'tissues-int16': ('mask', 'labels', 'int16'), 'gm-probseg': ('probseg', 'float32'), 'components-uint8': ('labels', 'uint8', 'components'), 'holes-uint8': ('labels', 'uint8', 'holes')}
+TAGS = {'head-float32': ('image', 'float32', 'oblique'), 'head-int16-scaled': ('image', 'int16', 'scaled', 'oblique'), 'head-outliers': ('image', 'float32', 'outliers', 'nonfinite'), 'head-first-voxel-max': ('image', 'float32', 'edge-case'), 'head-posinf': ('image', 'float32', 'nonfinite', 'edge-case'), 'operand-zeros': ('image', 'float32', 'operand'), 'operand-larger': ('image', 'float32', 'operand', 'edge-case'), 'constant': ('image', 'float32', 'edge-case'), 'int32-large': ('image', 'int32', 'edge-case'), 'series-4d': ('image', 'float32', '4d'), 'slice-2d': ('image', 'float32', '2d'), 'negative-pixdim-qform': ('image', 'float32', 'geometry'), 'las-sform-only': ('image', 'float32', 'geometry'), 'brain-uint8': ('mask', 'uint8'), 'fractional-float32': ('mask', 'float32', 'edge-case'), 'tissues-int16': ('mask', 'labels', 'int16'), 'gm-probseg': ('probseg', 'float32'), 'components-uint8': ('labels', 'uint8', 'components'), 'holes-uint8': ('labels', 'uint8', 'holes'), 'thin-3-slices': ('image', 'float32', 'edge-case'), 'tiny-4': ('image', 'float32', 'edge-case')}
 
 
 def builder(name: str):
@@ -310,6 +310,20 @@ def _(t):
     d[0:4, 0:2, 0:28] = 1
     d[1:3, 0:1, 10:12] = 0
     save(d, t)
+
+
+@builder("thin-3-slices")
+def _(t):
+    """Three slices of the phantom (32 x 40 x 3): too thin for ITK's recursive Gaussian filters
+    along z (they need four voxels)."""
+    save(np.ascontiguousarray(head(15)[:, :, 12:15]), t)
+
+
+@builder("tiny-4")
+def _(t):
+    """A 4 x 4 x 4 corner of the phantom, the smallest image the recursive filters accept,
+    with 1 mm voxels."""
+    save(np.ascontiguousarray(head(16)[10:14, 12:16, 8:12]), t, affine=np.eye(4))
 
 
 # ------------------------------------------------------------------------------------------------

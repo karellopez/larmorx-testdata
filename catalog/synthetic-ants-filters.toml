@@ -152,6 +152,22 @@ tags = ["ants-filters", "synthetic", "image", "float32", "2d"]
 description = "A 2D float32 image (32 x 40)."
 
 [[files]]
+path = "synthetic/ants-filters/thin-3-slices.nii.gz"
+sha256 = "0365212076f9d2976f01eaf6e92c93e5bfd50dd0a362c1e50121216176416ff3"
+size = 14034
+tier = "smoke"
+tags = ["ants-filters", "synthetic", "image", "float32", "edge-case"]
+description = "Three slices of the phantom (32 x 40 x 3): too thin for ITK's recursive Gaussian filters along z (they need four voxels)."
+
+[[files]]
+path = "synthetic/ants-filters/tiny-4.nii.gz"
+sha256 = "358ef394be53b8d4465a136b515ba1a8cb623fbbe09bbe359236dadc09bcd683"
+size = 340
+tier = "smoke"
+tags = ["ants-filters", "synthetic", "image", "float32", "edge-case"]
+description = "A 4 x 4 x 4 corner of the phantom, the smallest image the recursive filters accept, with 1 mm voxels."
+
+[[files]]
 path = "synthetic/ants-filters/tissues-int16.nii.gz"
 sha256 = "0817e42ceabfc09bd2eb62cbded49eab01b9575b9cf1e7b6cf0e44e004be5b0d"
 size = 4334
