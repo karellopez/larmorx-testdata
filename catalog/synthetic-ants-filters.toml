@@ -32,6 +32,14 @@ tags = ["ants-filters", "synthetic", "image", "float32", "edge-case"]
 description = "A constant image (42)."
 
 [[files]]
+path = "synthetic/ants-filters/equal-components-uint8.nii.gz"
+sha256 = "543f7581587aa66c92fc8e5c79ba2bf54cfa8ba0d2d380fa5313ed1557fd3e3c"
+size = 162
+tier = "smoke"
+tags = ["ants-filters", "synthetic", "labels", "uint8", "components"]
+description = "Two components of 27 voxels (the largest, tied) and one of 8, on a 1.5 x 1 x 2.5 mm grid."
+
+[[files]]
 path = "synthetic/ants-filters/fractional-float32.nii.gz"
 sha256 = "b2cfeee183b8c0fa5288f4a6f0722353c8cde5b1b314348dca3076e5ce4fa848"
 size = 13869
@@ -88,6 +96,22 @@ tags = ["ants-filters", "synthetic", "image", "float32", "nonfinite", "edge-case
 description = "The phantom with one +inf voxel."
 
 [[files]]
+path = "synthetic/ants-filters/hole-first-slice-uint8.nii.gz"
+sha256 = "a564c92a7909a9e2c995263ee85ffff1ccb11365a144b206375348bbbfc6ce1d"
+size = 214
+tier = "smoke"
+tags = ["ants-filters", "synthetic", "labels", "uint8", "holes", "edge-case"]
+description = "A binary object (20 x 20 x 12) with a background pocket that touches the first slice: FillHoles' ``holeparam ≤ 1`` branch reads outside the image's memory for it."
+
+[[files]]
+path = "synthetic/ants-filters/holes-labels-4d.nii.gz"
+sha256 = "9034963ec502fd44d117e48cd3a9c8015ccf435a71e51e0ddde5c927b99212c0"
+size = 386
+tier = "smoke"
+tags = ["ants-filters", "synthetic", "labels", "uint8", "holes", "4d"]
+description = "A 4D mask (12 x 12 x 10 x 6, TR 2 s) whose holes are closed only across time."
+
+[[files]]
 path = "synthetic/ants-filters/holes-uint8.nii.gz"
 sha256 = "6510f087b91b02398c2feccafca6e2abed9dd50da9b66135af18ce78ac21c7b2"
 size = 1095
@@ -113,8 +137,8 @@ description = "sform only (code 2), LAS orientation with an offset."
 
 [[files]]
 path = "synthetic/ants-filters/negative-pixdim-qform.nii.gz"
-sha256 = "6b6cdd07263172b06a895bd5e00f7e58a9a5f3f821db7f46a89d8d3027d76651"
-size = 129842
+sha256 = "3253983085dbde4ecd9b60069a78d9aecbc713c49930e0dcf766cc376863194c"
+size = 129816
 tier = "smoke"
 tags = ["ants-filters", "synthetic", "image", "float32", "geometry"]
 description = "qform only, with a negative pixdim[1] (patched into the header bytes: nibabel refuses to write it)."
@@ -144,12 +168,28 @@ tags = ["ants-filters", "synthetic", "image", "float32", "4d"]
 description = "A 4D float32 series (16 x 20 x 14 x 5, TR 2 s)."
 
 [[files]]
+path = "synthetic/ants-filters/signed-zeros-float32.nii.gz"
+sha256 = "b2d71f1dccb2ba682d2e18ffabd3cdca8c1aa0dd2739e7f26beb17803259047b"
+size = 1499
+tier = "smoke"
+tags = ["ants-filters", "synthetic", "image", "float32", "edge-case"]
+description = "A float image of -0.0, +0.0, -1 and -2 in random order: grayscale maxima are zero with both signs in the neighbourhood."
+
+[[files]]
 path = "synthetic/ants-filters/slice-2d.nii.gz"
 sha256 = "fa61d50a1d271144fa4d6d1d092b86f064f0148b5f39f1949df40abfb493c073"
 size = 4763
 tier = "smoke"
 tags = ["ants-filters", "synthetic", "image", "float32", "2d"]
 description = "A 2D float32 image (32 x 40)."
+
+[[files]]
+path = "synthetic/ants-filters/sparse-points-uint8.nii.gz"
+sha256 = "70100b62c35529600bcee25c4731518749b01d8945a2361ab860c68a07b87719"
+size = 688
+tier = "smoke"
+tags = ["ants-filters", "synthetic", "labels", "uint8", "components", "distance"]
+description = "About 0.3 % of voxels set, at random, on an anisotropic 0.7 x 1.3 x 2.9 mm grid: where Danielsson's propagation is not exactly Euclidean."
 
 [[files]]
 path = "synthetic/ants-filters/thin-3-slices.nii.gz"
@@ -174,3 +214,11 @@ size = 4334
 tier = "smoke"
 tags = ["ants-filters", "synthetic", "mask", "labels", "int16"]
 description = "Three-tissue labels (1 CSF, 2 GM, 3 WM)."
+
+[[files]]
+path = "synthetic/ants-filters/zeros-uint8.nii.gz"
+sha256 = "4e6a841f7d9422f9e8db8baa236d25049a914dfe0088ce0804f5e77da742ed93"
+size = 139
+tier = "smoke"
+tags = ["ants-filters", "synthetic", "mask", "uint8", "edge-case"]
+description = "An empty mask (uint8 zeros, 20 x 18 x 12)."

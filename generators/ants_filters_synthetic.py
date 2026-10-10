@@ -37,7 +37,7 @@ DESCRIP = b"larmorx-testdata ants-filters phantom"
 
 #: name -> (description, builder writing the file)
 BUILDERS: dict[str, tuple[str, Callable[[Path], None]]] = {}
-TAGS = {'head-float32': ('image', 'float32', 'oblique'), 'head-int16-scaled': ('image', 'int16', 'scaled', 'oblique'), 'head-outliers': ('image', 'float32', 'outliers', 'nonfinite'), 'head-first-voxel-max': ('image', 'float32', 'edge-case'), 'head-posinf': ('image', 'float32', 'nonfinite', 'edge-case'), 'operand-zeros': ('image', 'float32', 'operand'), 'operand-larger': ('image', 'float32', 'operand', 'edge-case'), 'constant': ('image', 'float32', 'edge-case'), 'int32-large': ('image', 'int32', 'edge-case'), 'series-4d': ('image', 'float32', '4d'), 'slice-2d': ('image', 'float32', '2d'), 'negative-pixdim-qform': ('image', 'float32', 'geometry'), 'las-sform-only': ('image', 'float32', 'geometry'), 'brain-uint8': ('mask', 'uint8'), 'fractional-float32': ('mask', 'float32', 'edge-case'), 'tissues-int16': ('mask', 'labels', 'int16'), 'gm-probseg': ('probseg', 'float32'), 'components-uint8': ('labels', 'uint8', 'components'), 'holes-uint8': ('labels', 'uint8', 'holes'), 'thin-3-slices': ('image', 'float32', 'edge-case'), 'tiny-4': ('image', 'float32', 'edge-case')}
+TAGS = {'head-float32': ('image', 'float32', 'oblique'), 'head-int16-scaled': ('image', 'int16', 'scaled', 'oblique'), 'head-outliers': ('image', 'float32', 'outliers', 'nonfinite'), 'head-first-voxel-max': ('image', 'float32', 'edge-case'), 'head-posinf': ('image', 'float32', 'nonfinite', 'edge-case'), 'operand-zeros': ('image', 'float32', 'operand'), 'operand-larger': ('image', 'float32', 'operand', 'edge-case'), 'constant': ('image', 'float32', 'edge-case'), 'int32-large': ('image', 'int32', 'edge-case'), 'series-4d': ('image', 'float32', '4d'), 'slice-2d': ('image', 'float32', '2d'), 'negative-pixdim-qform': ('image', 'float32', 'geometry'), 'las-sform-only': ('image', 'float32', 'geometry'), 'brain-uint8': ('mask', 'uint8'), 'fractional-float32': ('mask', 'float32', 'edge-case'), 'tissues-int16': ('mask', 'labels', 'int16'), 'gm-probseg': ('probseg', 'float32'), 'components-uint8': ('labels', 'uint8', 'components'), 'holes-uint8': ('labels', 'uint8', 'holes'), 'thin-3-slices': ('image', 'float32', 'edge-case'), 'tiny-4': ('image', 'float32', 'edge-case'), 'hole-first-slice-uint8': ('labels', 'uint8', 'holes', 'edge-case'), 'holes-labels-4d': ('labels', 'uint8', 'holes', '4d'), 'signed-zeros-float32': ('image', 'float32', 'edge-case'), 'zeros-uint8': ('mask', 'uint8', 'edge-case'), 'equal-components-uint8': ('labels', 'uint8', 'components'), 'sparse-points-uint8': ('labels', 'uint8', 'components', 'distance')}
 
 
 def builder(name: str):
@@ -231,7 +231,8 @@ def _(t):
     # pixdim[1] is the float32 at byte 80 (pixdim starts at 76).
     raw[80:84] = np.array([-2.0], dtype=img.header.endianness + "f4").tobytes()
     data = np.asfortranarray(head(11)).tobytes(order="F")
-    with gzip.open(t, "wb") as f:
+    # mtime 0 and no file name, as nibabel writes, so the file's bytes do not change between runs.
+    with open(t, "wb") as out, gzip.GzipFile(filename="", mode="wb", fileobj=out, mtime=0) as f:
         f.write(bytes(raw) + b"\0" * 4 + data)
 
 
@@ -324,6 +325,68 @@ def _(t):
     """A 4 x 4 x 4 corner of the phantom, the smallest image the recursive filters accept,
     with 1 mm voxels."""
     save(np.ascontiguousarray(head(16)[10:14, 12:16, 8:12]), t, affine=np.eye(4))
+
+
+@builder("hole-first-slice-uint8")
+def _(t):
+    """A binary object (20 x 20 x 12) with a background pocket that touches the first slice:
+    FillHoles' ``holeparam ≤ 1`` branch reads outside the image's memory for it."""
+    d = np.zeros((20, 20, 12), np.uint8)
+    d[2:18, 2:18, 0:10] = 1
+    d[8:11, 8:11, 0:3] = 0
+    save(d, t, affine=np.eye(4))
+
+
+@builder("holes-labels-4d")
+def _(t):
+    """A 4D mask (12 x 12 x 10 x 6, TR 2 s) whose holes are closed only across time."""
+    import nibabel as nib
+
+    d = np.zeros((12, 12, 10, 6), np.uint8)
+    d[2:10, 2:10, 2:8, 1:5] = 1
+    d[5, 5, 4, 2] = 0
+    d[4:6, 6:8, 3:5, 2:4] = 0
+    img = nib.Nifti1Image(d, AFFINE)
+    img.header.set_xyzt_units("mm", "sec")
+    img.header.set_zooms((*img.header.get_zooms()[:3], 2.0))
+    img.header.set_qform(AFFINE, code=1)
+    img.header.set_sform(AFFINE, code=1)
+    nib.save(img, t)
+
+
+@builder("signed-zeros-float32")
+def _(t):
+    """A float image of -0.0, +0.0, -1 and -2 in random order: grayscale maxima are zero with
+    both signs in the neighbourhood."""
+    rng = np.random.default_rng(17)
+    values = np.array([-0.0, 0.0, -1.0, -2.0], np.float32)
+    save(values[rng.integers(0, 4, (14, 12, 10))], t, affine=np.eye(4))
+
+
+@builder("zeros-uint8")
+def _(t):
+    """An empty mask (uint8 zeros, 20 x 18 x 12)."""
+    save(np.zeros((20, 18, 12), np.uint8), t, affine=np.diag([1.5, 1.2, 2.0, 1.0]))
+
+
+@builder("equal-components-uint8")
+def _(t):
+    """Two components of 27 voxels (the largest, tied) and one of 8, on a 1.5 x 1 x 2.5 mm
+    grid."""
+    d = np.zeros((16, 14, 10), np.uint8)
+    d[1:4, 1:4, 1:4] = 1
+    d[8:11, 6:9, 4:7] = 1
+    d[13:15, 11:13, 7:9] = 1
+    save(d, t, affine=np.diag([1.5, 1.0, 2.5, 1.0]))
+
+
+@builder("sparse-points-uint8")
+def _(t):
+    """About 0.3 % of voxels set, at random, on an anisotropic 0.7 x 1.3 x 2.9 mm grid: where
+    Danielsson's propagation is not exactly Euclidean."""
+    rng = np.random.default_rng(19)
+    d = (rng.uniform(size=(40, 37, 23)) < 0.003).astype(np.uint8)
+    save(d, t, affine=np.diag([0.7, 1.3, 2.9, 1.0]))
 
 
 # ------------------------------------------------------------------------------------------------
