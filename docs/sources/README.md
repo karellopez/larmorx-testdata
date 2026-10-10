@@ -7,7 +7,7 @@ This directory documents where every downloaded (non-synthetic) file in the cata
 - **Citation.**
 - **File rationale:** for each file, *why it is in the set*.
 
-Synthetic files under `data/synthetic/` are documented by their generator in `generators/` and by a page here: [synthetic-nifti.md](synthetic-nifti.md), [synthetic-resampling.md](synthetic-resampling.md), [synthetic-tshift.md](synthetic-tshift.md), [synthetic-hmc.md](synthetic-hmc.md).
+Synthetic files under `data/synthetic/` are documented by their generator in `generators/` and by a page here: [synthetic-nifti.md](synthetic-nifti.md), [synthetic-resampling.md](synthetic-resampling.md), [synthetic-tshift.md](synthetic-tshift.md), [synthetic-series-resampling.md](synthetic-series-resampling.md), [synthetic-hmc.md](synthetic-hmc.md).
 
 **Conventions shared by all collections**
 - **Pinned URLs.** Every URL is pinned to a version:
