@@ -7,7 +7,7 @@ The repository holds a **catalog** (what each file is, where it comes from, its 
 ## Using it
 
 Published at <https://github.com/karellopez/larmorx-testdata> (since 2026-10-23). In the
-development workspace it lives next to `larmorx/` (`larmorx/scripts/bootstrap_workspace.sh` clones it).
+development workspace it is cloned next to `larmorx/`.
 
 ```bash
 git clone https://github.com/karellopez/larmorx-testdata.git
