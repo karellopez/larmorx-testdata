@@ -22,7 +22,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "src"))
-import larmorx_testdata as td  # noqa: E402
+import larmorx_testdata as td
 
 SUFFIXES = ("_T1w.nii.gz", "_T1w.nii", "_T2w.nii.gz", "_FLAIR.nii.gz", "_UNIT1.nii.gz",
             "_T1wRMS.nii.gz", "_inplaneT2.nii.gz")  # fmt: skip
@@ -132,7 +132,9 @@ def montage(path: Path, out: Path) -> None:
         ax.axis("off")
     for ax, x in zip(axes.ravel(), xs, strict=False):
         sl = a[x].T
-        ax.imshow(sl, origin="lower", cmap="gray", vmin=np.percentile(sl, 1), vmax=np.percentile(sl, 99.5))
+        ax.imshow(
+            sl, origin="lower", cmap="gray", vmin=np.percentile(sl, 1), vmax=np.percentile(sl, 99.5)
+        )
         ax.set_title(f"{path.name[:30]} x {x - x0:+d} mm", fontsize=7)
     fig.tight_layout()
     out.parent.mkdir(parents=True, exist_ok=True)
@@ -177,8 +179,12 @@ def main() -> None:
     ap.add_argument("out", type=Path)
     ap.add_argument("--fraction", type=float, default=0.08)
     ap.add_argument("--dataset", action="append")
-    ap.add_argument("--closeup", action="append", help="a catalog path: front and left at a higher resolution")
-    ap.add_argument("--noise", action="store_true", help="with --closeup: MP2RAGE-style noisy background")
+    ap.add_argument(
+        "--closeup", action="append", help="a catalog path: front and left at a higher resolution"
+    )
+    ap.add_argument(
+        "--noise", action="store_true", help="with --closeup: MP2RAGE-style noisy background"
+    )
     args = ap.parse_args()
     if args.closeup:
         for p in args.closeup:

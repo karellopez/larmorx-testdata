@@ -6,6 +6,7 @@ title = "Neurocognitive aging data release (OpenNeuro ds003592)"
 licence = "CC0-1.0"
 source_url = "https://openneuro.org/datasets/ds003592/versions/1.0.13"
 version = "1.0.13 (git b751b53f4dcc73997bd14a3b07802c0fad8b4192)"
+doi = "10.18112/openneuro.ds003592.v1.0.13"
 citation = "Spreng RN, Setton R, Alter U, Cassidy BN, Darboh B, DuPre E, Kantarovich K, Lockrow AW, Mwilambwe-Tshilobo L, Luh W-M, Kundu P, Turner GR. Neurocognitive aging data release with behavioral, structural, and multi-echo functional MRI measures. OpenNeuro ds003592 v1.0.13, doi:10.18112/openneuro.ds003592.v1.0.13"
 description = "Older-adult T1w: an 82-year-old's MPRAGE with age-related atrophy."
 

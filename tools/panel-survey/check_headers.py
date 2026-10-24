@@ -17,7 +17,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "src"))
-import larmorx_testdata as td  # noqa: E402
+import larmorx_testdata as td
 
 FIELDS = (
     "Manufacturer", "ManufacturersModelName", "MagneticFieldStrength", "RepetitionTime",
@@ -124,8 +124,13 @@ def main() -> None:
                 "extensions": extensions(p),
                 "integrity": integrity(p),
             }  # fmt: skip
-            ok = "complete" if r["integrity"]["complete"] else (
-                f"TRUNCATED: {r['integrity']['bytes']:,} of {r['integrity']['header_bytes']:,} bytes")
+            ok = (
+                "complete"
+                if r["integrity"]["complete"]
+                else (
+                    f"TRUNCATED: {r['integrity']['bytes']:,} of {r['integrity']['header_bytes']:,} bytes"
+                )
+            )
             print(f"IMG  {e.path}: {r['shape']} {r['dtype']} {r['zooms']} scl {r['scl']} "
                   f"{r['axcodes']} q/s {r['codes']} ext {len(r['extensions'])} {ok}")  # fmt: skip
             for x in r["extensions"]:

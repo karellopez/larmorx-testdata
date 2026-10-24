@@ -71,12 +71,20 @@ def main() -> None:
         if OLD in rel:
             rel = rel.replace(OLD, NEW)
             f = lookup(rel)
-            snap = f"https://openneuro.org/crn/datasets/{DS}/snapshots/{TAG}/files/" + urllib.parse.quote(rel.replace("/", ":"))
-            urls = [u for u in (f.get("urls") or []) if u.startswith("https://")][:1] + [snap]
+            snap = (
+                f"https://openneuro.org/crn/datasets/{DS}/snapshots/{TAG}/files/"
+                + urllib.parse.quote(rel.replace("/", ":"))
+            )
+            urls = [*[u for u in (f.get("urls") or []) if u.startswith("https://")][:1], snap]
             b = b.replace(m.group(0), f'path = "openneuro/ds004958/{rel}"')
             b = re.sub(r"^sha256 = .*$", 'sha256 = ""  # filled in at fetch', b, flags=re.M)
             b = re.sub(r"^size = \d+$", f"size = {int(f['size'])}", b, flags=re.M)
-            b = re.sub(r"^urls = \[.*\]$", "urls = [" + ", ".join(f'"{u}"' for u in dict.fromkeys(urls)) + "]", b, flags=re.M)
+            b = re.sub(
+                r"^urls = \[.*\]$",
+                "urls = [" + ", ".join(f'"{u}"' for u in dict.fromkeys(urls)) + "]",
+                b,
+                flags=re.M,
+            )
             b = b.replace(OLD, NEW)
         out.append(b)
     path.write_text("\n[[files]]\n".join(out), encoding="utf-8")

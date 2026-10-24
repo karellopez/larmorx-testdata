@@ -6,6 +6,7 @@ title = "Political Moralization (OpenNeuro ds005040)"
 licence = "CC0-1.0"
 source_url = "https://openneuro.org/datasets/ds005040/versions/1.2.0"
 version = "1.2.0 (git 0a447e59e8280e5a5b2c7538cc7a26e70d1fbdeb)"
+doi = "10.18112/openneuro.ds005040.v1.2.0"
 citation = "Cohen MS, Cao Q, Decety J. Political Moralization (PMM). OpenNeuro ds005040 v1.2.0, doi:10.18112/openneuro.ds005040.v1.2.0"
 description = "Philips PEPOLAR case: gradient-echo EPI blip-up/blip-down references (dir-A/dir-P) with IntendedFor, the BOLD they correct and a strongly scaled Philips T1w."
 

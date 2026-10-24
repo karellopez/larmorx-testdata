@@ -6,6 +6,7 @@ title = "fMRIPrep boot camp 7T training dataset (OpenNeuro ds005454)"
 licence = "CC-BY-4.0"
 source_url = "https://openneuro.org/datasets/ds005454/versions/1.0.0"
 version = "1.0.0 (git cdd3369413f11e817fe5c72bfe73b0b9e035d839)"
+doi = "10.18112/openneuro.ds005454.v1.0.0"
 citation = "Sleight EC, Esteban O, Grouiller F. fMRIPrep boot camp -- 7T training dataset. OpenNeuro ds005454, version 1.0.0. doi:10.18112/openneuro.ds005454.v1.0.0"
 description = "7 T (Siemens MAGNETOM Terra.X) subject 16: 0.8 mm MP2RAGE UNI (raw and denoised), a GRE phase-difference fieldmap linked with B0FieldIdentifier/B0FieldSource, and a 1.4 mm multiband resting-state BOLD."
 

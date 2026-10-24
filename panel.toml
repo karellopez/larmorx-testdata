@@ -1,0 +1,256 @@
+# The larmorx data panel: the fixed set of shareable datasets every larmorx tool is validated and
+# shown on (approved by the user on 2026-10-24). Read by larmorx_testdata.panel(), by
+# tools/panel-survey/panel_doc.py (the tables of docs/panel.md) and by larmorx's evidence exporter
+# (the documentation site's Data panel page and the credit line under every example).
+# The files of each dataset are the catalog's files tagged "panel" in its collection:
+#   python -m larmorx_testdata fetch --tier full --tag panel
+# Defacing: every anatomical image was looked at after the fetch (tools/panel-survey/deface_check.py:
+# mid-sagittal and para-sagittal slices, the head's surface from the front and the side at 8 % of the
+# 99th percentile, or sagittal slices across the face's width where noise hides the surface).
+# "show" says what the site may show of an image and of everything computed from it: "head" (the
+# face is removed: the head may be shown, cropped to it), "brain" (only brain-masked views).
+
+[panel]
+approved = "2026-10-24"
+summary = "Fourteen OpenNeuro subjects at 1.5 T, 3 T and 7 T from Siemens, GE and Philips scanners: single-band, multiband (4 and 8), multi-echo and sparse BOLD, every kind of field map, MPRAGE, MP2RAGE, T2w and FLAIR anatomy, two children, four older adults, a brain tumour and a stroke with its manual lesion mask, strong head motion and low quality."
+
+# The criteria, in the order of docs/panel.md's coverage matrix: (id, label, group).
+criteria = [
+  ["1.5T", "1.5 T", "Field"],
+  ["3T", "3 T", "Field"],
+  ["7T", "7 T", "Field"],
+  ["siemens", "Siemens", "Vendor"],
+  ["ge", "GE", "Vendor"],
+  ["philips", "Philips", "Vendor"],
+  ["single-band", "Single-band BOLD", "BOLD"],
+  ["multiband", "Multiband BOLD", "BOLD"],
+  ["multi-echo", "Multi-echo BOLD", "BOLD"],
+  ["sparse", "Sparse acquisition (TR far above the acquisition)", "BOLD"],
+  ["short-run", "Short run (at most 63 volumes)", "BOLD"],
+  ["long-run", "Long run (at least 280 volumes)", "BOLD"],
+  ["no-slice-timing", "No slice timing", "BOLD"],
+  ["ascending", "Ascending slices", "BOLD"],
+  ["descending", "Descending slices", "BOLD"],
+  ["interleaved", "Interleaved slices", "BOLD"],
+  ["pepolar", "Reversed phase encoding field map", "Field map"],
+  ["phasediff", "Phase-difference field map", "Field map"],
+  ["phase12", "Two-phase field map", "Field map"],
+  ["fieldmap", "Direct field map (Hz)", "Field map"],
+  ["fmap-unlinked", "Field map not linked to the BOLD", "Field map"],
+  ["no-fmap", "No field map", "Field map"],
+  ["mprage", "T1w MPRAGE (or TFE, FSPGR)", "Anatomy"],
+  ["mp2rage", "MP2RAGE", "Anatomy"],
+  ["t2w", "T2w", "Anatomy"],
+  ["flair", "FLAIR", "Anatomy"],
+  ["anisotropic", "Strongly anisotropic voxels", "Anatomy"],
+  ["child", "Child", "Population"],
+  ["older", "Older adult (64 or more)", "Population"],
+  ["tumour", "Brain tumour", "Population"],
+  ["stroke", "Stroke", "Population"],
+  ["lesion-mask", "Manual lesion mask", "Population"],
+  ["motion-bold", "Strong head motion (BOLD)", "Quality"],
+  ["motion-t1w", "Strong head motion (T1w)", "Quality"],
+  ["low-quality", "Low SNR or artefacts", "Quality"],
+  ["fmriprep", "fMRIPrep 25.2.6 oracle run", "Pipeline"],
+]
+
+[[dataset]]
+id = "ds000005"
+collection = "openneuro-ds000005"
+subject = "sub-01"
+scanner = "Siemens 3 T (the study's; the files do not record it)"
+role = "fMRIPrep's own test subject: single-band BOLD without slice timing or a field map, 4 mm slices; every tool's reference case."
+covers = ["3T", "siemens", "single-band", "no-slice-timing", "no-fmap", "mprage", "anisotropic", "fmriprep"]
+fmriprep_run = "ds000005-sub-01-noreconall"
+anat = [
+  {path = "openneuro/ds000005/sub-01/anat/sub-01_T1w.nii.gz", defacing = "defaced: the face's voxels set to 0 (OpenfMRI's defacing); no nose, mouth or eyes in the slices or on the surface", show = "head"},
+  {path = "openneuro/ds000005/sub-01/anat/sub-01_inplaneT2.nii.gz", defacing = "34 axial slices of 4 mm that end above the eyes: no face in the field of view", show = "head"},
+]
+
+[[dataset]]
+id = "ds001600"
+collection = "openneuro-ds001600"
+subject = "sub-1"
+scanner = "Siemens Prisma (fit), 3 T"
+role = "Field maps of every Siemens kind on one subject: phase difference, two phases, and a reversed-phase-encoding pair on mismatched grids; 5-volume runs."
+covers = ["3T", "siemens", "single-band", "short-run", "interleaved", "pepolar", "phasediff", "phase12", "mprage", "fmriprep"]
+fmriprep_run = "ds001600-sub-1-noreconall"
+anat = [
+  {path = "openneuro/ds001600/sub-1/anat/sub-1_T1w.nii.gz", defacing = "defaced: the face cut away below the brow (pydeface-like plane); no nose, mouth or eyes", show = "head"},
+]
+
+[[dataset]]
+id = "ds005040"
+collection = "openneuro-ds005040"
+subject = "sub-002"
+scanner = "Philips Achieva dStream, 3 T"
+role = "Philips: a reversed-phase-encoding pair linked by IntendedFor, ascending slices, strongly scaled integers, a 63-volume run."
+covers = ["3T", "philips", "single-band", "short-run", "ascending", "pepolar", "mprage", "fmriprep"]
+fmriprep_run = "ds005040-sub-002-noreconall"
+anat = [
+  {path = "openneuro/ds005040/sub-002/anat/sub-002_T1w.nii.gz", defacing = "defaced: the face cut away below the brow; no nose, mouth or eyes", show = "head"},
+]
+
+[[dataset]]
+id = "ds005752"
+collection = "openneuro-ds005752"
+subject = "sub-ON01016"
+scanner = "GE DISCOVERY MR750, 3 T"
+role = "GE: a direct field map in Hz that no BOLD names (fMRIPrep does not use it), an IR-FSPGR T1w, interleaved slices."
+covers = ["3T", "ge", "single-band", "interleaved", "fieldmap", "fmap-unlinked", "mprage", "fmriprep"]
+fmriprep_run = "ds005752-sub-ON01016-noreconall"
+anat = [
+  {path = "openneuro/ds005752/sub-ON01016/ses-01/anat/sub-ON01016_ses-01_acq-FSPGR_rec-SCIC_T1w.nii.gz", defacing = "defaced: the face cut away below the brow (the chin below the cut); no nose, mouth or eyes", show = "head"},
+]
+
+[[dataset]]
+id = "ds005454"
+collection = "openneuro-ds005454"
+subject = "sub-16"
+scanner = "Siemens MAGNETOM Terra.X, 7 T"
+role = "7 T: a 0.8 mm MP2RAGE (denoised and raw uniform image), multiband-4 BOLD at 1.4 mm with 280 volumes, a phase difference linked by B0FieldIdentifier."
+covers = ["7T", "siemens", "multiband", "long-run", "phasediff", "mp2rage", "low-quality", "fmriprep"]
+fmriprep_run = "ds005454-sub-16-noreconall"
+anat = [
+  {path = "openneuro/ds005454/sub-16/anat/sub-16_acq-denoised_T1w.nii.gz", defacing = "defaced: the face cut away below the brow; no nose, mouth or eyes", show = "head"},
+  {path = "openneuro/ds005454/sub-16/anat/sub-16_acq-mp2rage_T1w.nii.gz", defacing = "defaced: the same zeroed block as the denoised image (same grid); sagittal slices across the face's width show no nose or lips", show = "head"},
+]
+
+[[dataset]]
+id = "ds004958"
+collection = "openneuro-ds004958"
+subject = "sub-fsm64ps"
+age = "68"
+sex = "F"
+scanner = "Siemens Prisma (fit), 3 T"
+role = "The HCP/ABCD-style protocol of FreeSurfer's maintenance dataset: multiband-8 BOLD (600 volumes, TR 0.8 s) with its sbref, a spin-echo pair and a GRE phase difference (neither linked), 3 T MP2RAGE, a navigated multi-echo MPRAGE and T2-SPACE, in an older adult."
+covers = ["3T", "siemens", "multiband", "long-run", "interleaved", "pepolar", "phasediff", "fmap-unlinked", "mprage", "mp2rage", "t2w", "older", "fmriprep"]
+fmriprep_run = "ds004958-sub-fsm64ps-noreconall"
+note = "sub-fsm02cd, the proposal's subject, was replaced: its BOLD is truncated as published (101.7 of its 563 volumes)."
+anat = [
+  {path = "openneuro/ds004958/sub-fsm64ps/anat/sub-fsm64ps_acq-mprageVnav_echo-1_part-mag_T1w.nii.gz", defacing = "defaced with MiDeFace: the face's surface replaced by a smooth shell bearing the tool's watermark; no eyes, lips or nose detail", show = "head"},
+  {path = "openneuro/ds004958/sub-fsm64ps/anat/sub-fsm64ps_acq-mprageVnav_T1wRMS.nii.gz", defacing = "defaced with MiDeFace, as the echo-1 image", show = "head"},
+  {path = "openneuro/ds004958/sub-fsm64ps/anat/sub-fsm64ps_acq-mp2rage_UNIT1.nii.gz", defacing = "defaced with MiDeFace: sagittal slices across the face's width show noise where the face was, no nose or lip profile", show = "head"},
+  {path = "openneuro/ds004958/sub-fsm64ps/anat/sub-fsm64ps_acq-t2spaceVnav_T2w.nii.gz", defacing = "defaced with MiDeFace, as the T1w", show = "head"},
+]
+
+[[dataset]]
+id = "ds002422"
+collection = "openneuro-ds002422"
+subject = "sub-02"
+age = "75"
+sex = "M"
+scanner = "Siemens Avanto, 1.5 T"
+role = "1.5 T: an older adult's MPRAGE (float32, PSR), a rest run and two task runs covering a 79 mm slab, two phase-difference maps linked by IntendedFor."
+covers = ["1.5T", "siemens", "single-band", "interleaved", "phasediff", "mprage", "older", "fmriprep"]
+fmriprep_run = "ds002422-sub-02-noreconall"
+anat = [
+  {path = "openneuro/ds002422/sub-02/anat/sub-02_T1w.nii", defacing = "defaced (checked here: the dataset states nothing): the face cut away below the brow; no nose, mouth or eyes", show = "head"},
+]
+
+[[dataset]]
+id = "ds000256"
+collection = "openneuro-ds000256"
+subject = "sub-CTS203"
+age = "7.5"
+scanner = "Siemens TrioTim, 3 T"
+role = "A 7.5-year-old: three rest runs of graded head motion (MRIQC mean FD 0.15, 1.60, 4.97 mm), a low-quality 0.8 mm T1w, a T2w, a phase difference whose EchoTime1 is the longer."
+covers = ["3T", "siemens", "single-band", "interleaved", "phasediff", "fmap-unlinked", "mprage", "t2w", "child", "motion-bold", "low-quality", "fmriprep"]
+fmriprep_run = "ds000256-sub-CTS203-noreconall"
+anat = [
+  {path = "openneuro/ds000256/sub-CTS203/anat/sub-CTS203_T1w.nii.gz", defacing = "defaced with pydeface: the face cut away below the brow; no nose, mouth or eyes", show = "head"},
+  {path = "openneuro/ds000256/sub-CTS203/anat/sub-CTS203_T2w.nii.gz", defacing = "defaced with pydeface: the cut runs through the eyes; no nose or mouth", show = "head"},
+]
+
+[[dataset]]
+id = "ds000228"
+collection = "openneuro-ds000228"
+subject = "sub-pixar008"
+age = "3.5"
+sex = "F"
+scanner = "Siemens TrioTim, 3 T"
+role = "A 3.5-year-old: a small head with immature contrast, an oblique field of view, BOLD in descending slice order."
+covers = ["3T", "siemens", "single-band", "descending", "no-fmap", "mprage", "child", "fmriprep"]
+fmriprep_run = "ds000228-sub-pixar008-noreconall"
+anat = [
+  {path = "openneuro/ds000228/sub-pixar008/anat/sub-pixar008_T1w.nii.gz", defacing = "defaced: the face cut away below the brow; no nose, mouth or eyes", show = "head"},
+]
+
+[[dataset]]
+id = "ds003592"
+collection = "openneuro-ds003592"
+subject = "sub-280"
+session = "ses-1"
+age = "82"
+sex = "F"
+scanner = "Siemens TimTrio, 3 T (York University; the data descriptor, Spreng et al. 2022; the sidecars record no vendor)"
+role = "An 82-year-old: three-echo BOLD with no field map and no phase-encoding metadata, a 0.42 x 0.42 x 3 mm FLAIR."
+covers = ["3T", "siemens", "multi-echo", "interleaved", "no-fmap", "mprage", "flair", "anisotropic", "older", "fmriprep"]
+fmriprep_run = "ds003592-sub-280-noreconall"
+anat = [
+  {path = "openneuro/ds003592/sub-280/ses-1/anat/sub-280_ses-1_T1w.nii.gz", defacing = "defaced with BioImage Suite's defaceImage (its header extension says so): the face cut away below the brow", show = "head"},
+  {path = "openneuro/ds003592/sub-280/ses-1/anat/sub-280_ses-1_FLAIR.nii.gz", defacing = "44 axial slices of 3 mm that end at the brow: no face in the field of view", show = "head"},
+]
+
+[[dataset]]
+id = "ds005003"
+collection = "openneuro-ds005003"
+subject = "sub-RS001"
+session = "ses-1"
+age = "31"
+sex = "M"
+scanner = "Siemens TrioTim, 3 T"
+role = "A 70 mL right frontal oligodendroglioma: brain extraction, segmentation and registration with a mass lesion; a T2w of 5 mm slices 6 mm apart."
+covers = ["3T", "siemens", "single-band", "interleaved", "no-fmap", "mprage", "t2w", "anisotropic", "tumour", "fmriprep"]
+fmriprep_run = "ds005003-sub-RS001-noreconall"
+anat = [
+  {path = "openneuro/ds005003/sub-RS001/ses-1/anat/sub-RS001_ses-1_T1w.nii.gz", defacing = "defaced: the face cut away just below the brows (brow ridge and upper orbits remain); no eyes, nose or mouth", show = "head"},
+  {path = "openneuro/ds005003/sub-RS001/ses-1/anat/sub-RS001_ses-1_T2w.nii.gz", defacing = "defaced: the cut runs at the eyes; no nose or mouth", show = "head"},
+]
+
+[[dataset]]
+id = "ds004173"
+collection = "openneuro-ds004173"
+subject = "sub-603309"
+age = "64.6"
+sex = "F"
+scanner = "Siemens Prisma, 3 T"
+role = "The same MPRAGE three times in one session: still, slight and strong instructed head motion (rated 1, 2, 3); fMRIPrep merges the three into its T1w template."
+covers = ["3T", "siemens", "mprage", "older", "motion-t1w", "low-quality", "fmriprep"]
+fmriprep_run = "ds004173-sub-603309-noreconall"
+fmriprep_options = "--anat-only"
+anat = [
+  {path = "openneuro/ds004173/sub-603309/anat/sub-603309_acq-standard_T1w.nii.gz", defacing = "defaced: the face cut away at the eyes; no nose or mouth", show = "head"},
+  {path = "openneuro/ds004173/sub-603309/anat/sub-603309_acq-headmotion1_T1w.nii.gz", defacing = "defaced, as the standard scan", show = "head"},
+  {path = "openneuro/ds004173/sub-603309/anat/sub-603309_acq-headmotion2_T1w.nii.gz", defacing = "defaced, as the standard scan", show = "head"},
+]
+
+[[dataset]]
+id = "ds002603"
+collection = "openneuro-ds002603"
+subject = "sub-01"
+scanner = "Philips, 3 T (the sidecars name no model)"
+role = "Philips multiband: the same task single-band (TR 2 s) and multiband-4 (TR 0.55 s, 588 volumes), each with its own reversed-phase-encoding EPI, and a phase difference that names both runs (and two runs outside the panel)."
+covers = ["3T", "philips", "single-band", "multiband", "long-run", "ascending", "pepolar", "phasediff", "mprage", "t2w", "fmriprep"]
+fmriprep_run = "ds002603-sub-01-noreconall"
+anat = [
+  {path = "openneuro/ds002603/sub-01/anat/sub-01_acq-SaggitalNsig1Mm1_T1w.nii.gz", defacing = "defaced (checked here: the dataset states nothing): the face's voxels set to 0 below the brow", show = "head"},
+  {path = "openneuro/ds002603/sub-01/anat/sub-01_acq-Nsig1Mm1_T2w.nii.gz", defacing = "defaced (checked here): the face's voxels set to 0 below the brow", show = "head"},
+]
+
+[[dataset]]
+id = "ds004884"
+collection = "openneuro-ds004884"
+subject = "sub-M2079"
+session = "ses-217"
+age = "58 at the stroke"
+sex = "M"
+scanner = "Siemens TrioTim, 3 T"
+role = "A chronic left-hemisphere stroke (176 mL) with the authors' manual lesion mask; a sparse picture-naming run (TR 10 s) and a rest run."
+covers = ["3T", "siemens", "single-band", "sparse", "short-run", "ascending", "descending", "no-fmap", "mprage", "t2w", "stroke", "lesion-mask", "fmriprep"]
+fmriprep_run = "ds004884-sub-M2079-noreconall"
+note = "The mask is drawn on the T2w and stored on its grid; the oracle run reads it resampled onto the T1w's grid (larmorx validation/investigations/panel-oracle-runs)."
+anat = [
+  {path = "openneuro/ds004884/sub-M2079/ses-217/anat/sub-M2079_ses-217_acq-tfl3p2_run-3_T1w.nii.gz", defacing = "defaced: the face cut away below the brow; no nose, mouth or eyes", show = "head"},
+  {path = "openneuro/ds004884/sub-M2079/ses-217/anat/sub-M2079_ses-217_acq-spc3_run-4_T2w.nii.gz", defacing = "defaced: the face cut away below the brow; no nose, mouth or eyes", show = "head"},
+]

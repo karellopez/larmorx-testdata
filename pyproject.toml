@@ -29,7 +29,8 @@ testpaths = ["tests"]
 line-length = 100
 target-version = "py312"
 src = ["src", "generators", "tests"]
-extend-exclude = ["*.md"]
+# The data panel's research survey is kept as it ran (tools/panel-survey/README.md).
+extend-exclude = ["*.md", "tools/panel-survey/research"]
 
 [tool.ruff.lint]
 select = ["E", "F", "W", "I", "UP", "B", "SIM", "RUF"]

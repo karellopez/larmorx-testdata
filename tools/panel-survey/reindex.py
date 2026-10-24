@@ -11,9 +11,9 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "src"))
-from larmorx_testdata.catalog import REPO_ROOT, default_catalog  # noqa: E402
-from larmorx_testdata.fetch import get  # noqa: E402
-from larmorx_testdata.index import describe, write_index  # noqa: E402
+from larmorx_testdata.catalog import REPO_ROOT, default_catalog
+from larmorx_testdata.fetch import get
+from larmorx_testdata.index import describe, write_index
 
 path = REPO_ROOT / "catalog" / "index.json"
 old = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
@@ -21,4 +21,6 @@ index = {}
 for entry in default_catalog().select(tier="full"):
     index[entry.path] = old[entry.path] if entry.path in old else describe(entry, get(entry))
 write_index(dict(sorted(index.items())))
-print(f"{len(index)} entries; {len(set(index) - set(old))} new, {len(set(old) - set(index))} dropped")
+print(
+    f"{len(index)} entries; {len(set(index) - set(old))} new, {len(set(old) - set(index))} dropped"
+)

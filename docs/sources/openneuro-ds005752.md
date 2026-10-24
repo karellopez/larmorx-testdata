@@ -59,6 +59,14 @@ ds005752 was the only candidate that met all of these:
 - **T1w header.** The T1w has `xyzt_units` = 2 (millimetres only) and carries an AFNI header extension (ecode 4).
 
 
+## The data panel
+Every file of this collection is in the [data panel](../panel.md) (tag `panel`, 2026-10-24), and this subject has an fMRIPrep 25.2.6 oracle run (`ds005752-sub-ON01016-noreconall`). After the panel's fetch every file was checked again against the snapshot's own content key (git-annex key or git blob id) and every image read to its end (complete); every anatomical image was checked for defacing (`tools/panel-survey/deface_check.py`: mid- and para-sagittal slices, the head's surface from the front and the side at a low threshold).
+
+| File | Defacing | The site may show |
+|---|---|---|
+| `sub-ON01016/ses-01/anat/sub-ON01016_ses-01_acq-FSPGR_rec-SCIC_T1w.nii.gz` | defaced: the face cut away below the brow (the chin remains below the cut); no nose, mouth or eyes | the head |
+
+
 ## Files
 
 | Tier | Files | Size |
@@ -67,7 +75,7 @@ ds005752 was the only candidate that met all of these:
 | standard | 3 | 59.6 MB |
 | **total** | **12** | **60.0 MB** |
 
-Sizes are in decimal units (1 MB = 10^6 bytes). Paths are relative to the collection's root in the catalog (`openneuro/ds005752/`). SHA-256, URLs and tags are in [`catalog/openneuro-ds005752.toml`](../../catalog/openneuro-ds005752.toml).
+Sizes are in decimal units (1 MB = 10^6 bytes). Paths are relative to the collection's root in the catalog (`openneuro/ds005752/`). SHA-256, URLs and tags are in [`catalog/openneuro-ds005752.toml`](../../catalog/openneuro-ds005752.toml). Every file is tagged `panel`.
 
 | File | Tier | Size | Why it is in the set |
 |---|---|---:|---|

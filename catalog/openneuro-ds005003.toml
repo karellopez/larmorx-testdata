@@ -6,6 +6,7 @@ title = "Retrospective Task/Rest fMRI Data from Tumor Patients (OpenNeuro ds0050
 licence = "CC0-1.0"
 source_url = "https://openneuro.org/datasets/ds005003/versions/2.0.0"
 version = "2.0.0 (git 143e1d3b0d288606dab168716efaefcfbba81fc2)"
+doi = "10.18112/openneuro.ds005003.v2.0.0"
 citation = "Leuthardt EC, Shimony JS, Snyder AZ, Dierker D, Park KY. Retrospective Task/Rest fMRI Data from Tumor Patients. OpenNeuro ds005003 v2.0.0, doi:10.18112/openneuro.ds005003.v2.0.0. The authors ask to cite doi:10.1016/j.nic.2017.06.011 and doi:10.1371/journal.pone.0236423 and to acknowledge accession ds005003."
 description = "Brain-tumour patient RS001 (31 y, M; right frontal oligodendroglioma, 70 mL, per patient_demographics.csv), Siemens Trio 3 T: MPRAGE T1w, 2D T2 BLADE (30 slices of 5 mm, 1 mm gap), rest and motor BOLD (ep2d_pace, interleaved odd-first, complete SliceTiming and phase-encoding metadata); defaced."
 

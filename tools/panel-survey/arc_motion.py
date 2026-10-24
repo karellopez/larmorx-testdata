@@ -19,7 +19,8 @@ pts = np.array([[x, y, z] for x in (-70, 70) for y in (-90, 70) for z in (-50, 8
 for mat in sorted(glob.glob(os.path.join(d, "*_0GenericAffine.mat"))):
     txt = mat.replace("_0GenericAffine.mat", ".txt")
     subprocess.run([f"{ANTS}/ConvertTransformFile", "3", mat, txt], check=True)
-    line = next(l for l in open(txt) if l.startswith("Parameters:"))
+    with open(txt) as f:
+        line = next(row for row in f if row.startswith("Parameters:"))
     p = [float(x) for x in line.split(":", 1)[1].split()]
     R = np.array(p[:9]).reshape(3, 3)
     t = np.array(p[9:12])

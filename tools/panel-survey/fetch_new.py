@@ -30,7 +30,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "src"))
-from larmorx_testdata.fetch import cache_dir  # noqa: E402
+from larmorx_testdata.fetch import cache_dir
 
 GQL = "https://openneuro.org/crn/graphql"
 UA = {"User-Agent": "larmorx-testdata (+https://github.com/karellopez/larmorx-testdata)"}
@@ -39,7 +39,9 @@ _listings: dict[tuple[str, str, str], list[dict]] = {}
 
 def gql(query: str) -> dict:
     req = urllib.request.Request(
-        GQL, data=json.dumps({"query": query}).encode(), headers={"content-type": "application/json", **UA}
+        GQL,
+        data=json.dumps({"query": query}).encode(),
+        headers={"content-type": "application/json", **UA},
     )
     for attempt in range(4):
         try:
@@ -90,9 +92,9 @@ def download(entry: dict, dest: Path) -> str:
     errors = []
     for url in entry["urls"]:
         try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=120) as r:
-                with part.open("wb") as out:
-                    shutil.copyfileobj(r, out, 1 << 20)
+            req = urllib.request.Request(url, headers=UA)
+            with urllib.request.urlopen(req, timeout=120) as r, part.open("wb") as out:
+                shutil.copyfileobj(r, out, 1 << 20)
             if part.stat().st_size != entry["size"]:
                 raise OSError(f"{part.stat().st_size} bytes, the catalog says {entry['size']}")
             part.replace(dest)
@@ -141,7 +143,9 @@ def fill(toml: Path, hashes: dict[str, str]) -> int:
         end = text.find("[[files]]", start)
         end = len(text) if end < 0 else end
         block = text[start:end]
-        new = re.sub(r'^sha256 = ""(  # filled in at fetch)?$', f'sha256 = "{sha}"', block, flags=re.M)
+        new = re.sub(
+            r'^sha256 = ""(  # filled in at fetch)?$', f'sha256 = "{sha}"', block, flags=re.M
+        )
         if new != block:
             n += 1
             text = text[:start] + new + text[end:]
@@ -163,8 +167,10 @@ def main() -> None:
         ds = col["id"].removeprefix("openneuro-")
         entries = [f for f in doc.get("files", []) if "panel" in f.get("tags", [])]
         with ThreadPoolExecutor(args.jobs) as pool:
-            rows = list(pool.map(lambda e: check(e, ds, tag), entries))
-        new = {r["path"]: r["sha256"] for r, e in zip(rows, entries, strict=True) if not e["sha256"]}
+            rows = list(pool.map(check, entries, [ds] * len(entries), [tag] * len(entries)))
+        new = {
+            r["path"]: r["sha256"] for r, e in zip(rows, entries, strict=True) if not e["sha256"]
+        }
         n = fill(toml, new)
         for r in rows:
             rec = cache_dir() / "hashes" / f"{r['path']}.sha256"

@@ -51,6 +51,14 @@ Cieslak M, Elliott M, Satterthwaite T. *Example Fieldmaps*. OpenNeuro ds001600, 
 - **T1w scaling.** The T1w uses scaled int16 (scl_slope 0.0121, scl_inter 396.5).
 
 
+## The data panel
+Every file of this collection is in the [data panel](../panel.md) (tag `panel`, 2026-10-24), and this subject has an fMRIPrep 25.2.6 oracle run (`ds001600-sub-1-noreconall`). After the panel's fetch every file was checked again against the snapshot's own content key (git-annex key or git blob id) and every image read to its end (complete); every anatomical image was checked for defacing (`tools/panel-survey/deface_check.py`: mid- and para-sagittal slices, the head's surface from the front and the side at a low threshold). Its licence, CC BY-SA, asks for attribution, and images derived from the dataset that the documentation site shows are adaptations shared under the same licence: the site's evidence prints this dataset's credit line, with the share-alike notice, wherever its data appear (2026-10-24).
+
+| File | Defacing | The site may show |
+|---|---|---|
+| `sub-1/anat/sub-1_T1w.nii.gz` | defaced: the face cut away below the brow; no nose, mouth or eyes | the head |
+
+
 ## Files
 
 | Tier | Files | Size |
@@ -59,7 +67,7 @@ Cieslak M, Elliott M, Satterthwaite T. *Example Fieldmaps*. OpenNeuro ds001600, 
 | standard | 14 | 14.8 MB |
 | **total** | **41** | **16.2 MB** |
 
-Sizes are in decimal units (1 MB = 10^6 bytes). Paths are relative to the collection's root in the catalog (`openneuro/ds001600/`). SHA-256, URLs and tags are in [`catalog/openneuro-ds001600.toml`](../../catalog/openneuro-ds001600.toml).
+Sizes are in decimal units (1 MB = 10^6 bytes). Paths are relative to the collection's root in the catalog (`openneuro/ds001600/`). SHA-256, URLs and tags are in [`catalog/openneuro-ds001600.toml`](../../catalog/openneuro-ds001600.toml). Every file is tagged `panel`.
 
 | File | Tier | Size | Why it is in the set |
 |---|---|---:|---|

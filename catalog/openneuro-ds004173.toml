@@ -6,6 +6,7 @@ title = "Movement-related artefacts (MR-ART) (OpenNeuro ds004173)"
 licence = "CC0-1.0"
 source_url = "https://openneuro.org/datasets/ds004173/versions/1.0.2"
 version = "1.0.2 (git fb45b349f21faa4b65ad23089788bbea30d07d74)"
+doi = "10.18112/openneuro.ds004173.v1.0.2"
 citation = "Nárai Á, Hermann P, Auer T, Kemenczky P, Szalma J, Homolya I, Somogyi E, Vakli P, Weiss B, Vidnyánszky Z (2022). Movement-related artefacts (MR-ART) dataset of matched motion-corrupted and clean structural MRI brain scans. Scientific Data 9:630, doi:10.1038/s41597-022-01694-8. Dataset: OpenNeuro ds004173 v1.0.2, doi:10.18112/openneuro.ds004173.v1.0.2"
 description = "Matched T1w scans of one 64.6-year-old (sub-603309, Siemens Prisma 3 T): still, slight and strong head motion during the same session, rated 1, 2 and 3 by the dataset's experts; defaced."
 

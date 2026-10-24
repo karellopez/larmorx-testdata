@@ -6,6 +6,7 @@ title = "Children and adults watching a short film (OpenNeuro ds000228)"
 licence = "CC0-1.0"
 source_url = "https://openneuro.org/datasets/ds000228/versions/1.1.1"
 version = "1.1.1 (git 11410ae3a012249a68093471c6c95aa6f4d2da41)"
+doi = "10.18112/openneuro.ds000228.v1.1.1"
 citation = "Richardson H, Lisandrelli G, Riobueno-Naylor A, Saxe R (2018). Development of the social brain from age three to twelve years. Nature Communications 9:1027. doi:10.1038/s41467-018-03399-2. Dataset: OpenNeuro ds000228 v1.1.1, doi:10.18112/openneuro.ds000228.v1.1.1"
 description = "Pediatric T1w: a 3.5-year-old's MPRAGE (small head, immature grey/white contrast)."
 

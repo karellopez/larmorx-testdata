@@ -6,8 +6,9 @@ title = "MB-EPI-comparison (OpenNeuro ds002603)"
 licence = "CC0-1.0"
 source_url = "https://openneuro.org/datasets/ds002603/versions/1.0.0"
 version = "1.0.0 (git 4e3c33fc9bc42b7138b97ea29f2ea0aae0913ea0)"
+doi = "10.18112/openneuro.ds002603.v1.0.0"
 citation = "Snoek L, Beemsterboer T, Scholte HS. MB-EPI-comparison. OpenNeuro ds002603 v1.0.0, doi:10.18112/openneuro.ds002603.v1.0.0"
-description = "OPTIONAL panel member. Philips 3 T, subject 01: the same working-memory task acquired single-band (3 mm, TR 2 s) and multiband-4 (3 mm, TR 0.55 s), each with its own reversed-phase-encoding EPI, plus a Philips phase-difference map linked to all runs, the sagittal T1w and the T2w."
+description = "Philips 3 T, subject 01: the same working-memory task acquired single-band (3 mm, TR 2 s) and multiband-4 (3 mm, TR 0.55 s), each with its own reversed-phase-encoding EPI, plus a Philips phase-difference map linked to all runs, the sagittal T1w and the T2w."
 
 # --- metadata ---
 [[files]]
@@ -146,7 +147,7 @@ size = 4121177
 tier = "full"
 urls = ["https://s3.amazonaws.com/openneuro.org/ds002603/sub-01/anat/sub-01_acq-Nsig1Mm1_T2w.nii.gz?versionId=lIWImkqNE2ynKFvC5P_AFW.DNyDeOy0W", "https://openneuro.org/crn/datasets/ds002603/snapshots/1.0.0/files/sub-01:anat:sub-01_acq-Nsig1Mm1_T2w.nii.gz"]
 tags = ["nifti", "anat", "T2w", "real", "panel"]
-description = "Philips T2w, 1 mm."
+description = "Philips T2w, 240 x 240 x 70 at 1 x 1 x 2 mm (float32)."
 
 [[files]]
 path = "openneuro/ds002603/sub-01/anat/sub-01_acq-Nsig1Mm1_T2w.json"

@@ -36,33 +36,51 @@ FILES = {
         "25.3) measured 217 days after it; the session label is that day.",
     ),
     "participants.json": (["json"], "Descriptions of the participants table's columns."),
-    "task-naming40_bold.json": (["json", "func", "bold"], "Top-level sidecar inherited by the naming task's BOLD (TaskName)."),
-    "task-rest_bold.json": (["json", "func", "bold"], "Top-level sidecar inherited by the rest BOLD (TaskName)."),
+    "task-naming40_bold.json": (
+        ["json", "func", "bold"],
+        "Top-level sidecar inherited by the naming task's BOLD (TaskName).",
+    ),
+    "task-rest_bold.json": (
+        ["json", "func", "bold"],
+        "Top-level sidecar inherited by the rest BOLD (TaskName).",
+    ),
     f"{P}/anat/{STEM}_acq-tfl3p2_run-3_T1w.nii.gz": (
         ["nifti", "anat", "T1w", "real", "edge-case"],
         "MPRAGE (Siemens TrioTim 3 T, 1 mm, GRAPPA 2, TI 0.925 s) of a left-hemisphere stroke "
         "217 days old, 176 mL lesion (the mask's volume): brain extraction, segmentation and "
         "template registration with a large lesion.",
     ),
-    f"{P}/anat/{STEM}_acq-tfl3p2_run-3_T1w.json": (["json", "anat", "T1w"], "BIDS sidecar of the T1w."),
+    f"{P}/anat/{STEM}_acq-tfl3p2_run-3_T1w.json": (
+        ["json", "anat", "T1w"],
+        "BIDS sidecar of the T1w.",
+    ),
     f"{P}/anat/{STEM}_acq-spc3_run-4_T2w.nii.gz": (
         ["nifti", "anat", "T2w", "real", "edge-case"],
         "T2-SPACE (1 mm, sagittal) of the same session: the image the lesion mask was drawn on "
         "(the mask sidecar's SpatialReference).",
     ),
-    f"{P}/anat/{STEM}_acq-spc3_run-4_T2w.json": (["json", "anat", "T2w"], "BIDS sidecar of the T2w."),
+    f"{P}/anat/{STEM}_acq-spc3_run-4_T2w.json": (
+        ["json", "anat", "T2w"],
+        "BIDS sidecar of the T2w.",
+    ),
     f"{P}/func/{STEM}_task-naming40_acq-epfid2_dir-AP_run-2_bold.nii.gz": (
         ["nifti", "func", "bold", "real", "edge-case"],
         "Picture-naming BOLD with sparse sampling for overt speech: TR 10 s, of which the first "
         "2 s acquire 33 ascending slices (DelayTime 8 s); single-band, PhaseEncodingDirection j-.",
     ),
-    f"{P}/func/{STEM}_task-naming40_acq-epfid2_dir-AP_run-2_bold.json": (["json", "func", "bold"], "BIDS sidecar of the naming BOLD."),
+    f"{P}/func/{STEM}_task-naming40_acq-epfid2_dir-AP_run-2_bold.json": (
+        ["json", "func", "bold"],
+        "BIDS sidecar of the naming BOLD.",
+    ),
     f"{P}/func/{STEM}_task-rest_acq-epfidp2p2_dir-AP_run-9_bold.nii.gz": (
         ["nifti", "func", "bold", "real"],
         "Resting-state BOLD of the same session: TR 1.85 s, 34 descending slices of 3 mm (gap "
         "0.6 mm), GRAPPA 2, single-band, PhaseEncodingDirection j-.",
     ),
-    f"{P}/func/{STEM}_task-rest_acq-epfidp2p2_dir-AP_run-9_bold.json": (["json", "func", "bold"], "BIDS sidecar of the rest BOLD."),
+    f"{P}/func/{STEM}_task-rest_acq-epfidp2p2_dir-AP_run-9_bold.json": (
+        ["json", "func", "bold"],
+        "BIDS sidecar of the rest BOLD.",
+    ),
     f"derivatives/lesion_masks/{P}/anat/{STEM}_acq-spc3_run-4_T2w_desc-lesion_mask.nii.gz": (
         ["nifti", "anat", "mask", "real", "edge-case"],
         "The manual lesion mask, drawn by the dataset's authors on the session's T2w and stored "
@@ -77,7 +95,9 @@ FILES = {
 
 def gql(query: str) -> list[dict]:
     req = urllib.request.Request(
-        GQL, data=json.dumps({"query": query}).encode(), headers={"content-type": "application/json"}
+        GQL,
+        data=json.dumps({"query": query}).encode(),
+        headers={"content-type": "application/json"},
     )
     with urllib.request.urlopen(req, timeout=120) as r:
         return json.load(r)["data"]["snapshot"]["files"]
@@ -119,8 +139,11 @@ def main() -> None:
     ]
     for path, (tags, desc) in FILES.items():
         f = lookup(path)
-        snap = f"https://openneuro.org/crn/datasets/{DS}/snapshots/{TAG}/files/" + urllib.parse.quote(path.replace("/", ":"))
-        urls = [u for u in (f.get("urls") or []) if u.startswith("https://")][:1] + [snap]
+        snap = (
+            f"https://openneuro.org/crn/datasets/{DS}/snapshots/{TAG}/files/"
+            + urllib.parse.quote(path.replace("/", ":"))
+        )
+        urls = [*[u for u in (f.get("urls") or []) if u.startswith("https://")][:1], snap]
         tier = "full" if path.endswith(".nii.gz") else "smoke"
         out += [
             "\n[[files]]\n",

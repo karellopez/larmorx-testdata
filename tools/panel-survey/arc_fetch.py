@@ -10,7 +10,8 @@ import sys
 import urllib.request
 
 out, dest, want = sys.argv[1], sys.argv[2], sys.argv[3:]
-recs = json.load(open(os.path.join(out, "arc_lesions.json")))
+with open(os.path.join(out, "arc_lesions.json")) as f:
+    recs = json.load(f)
 for r in recs:
     for ses, files in r["sessions"].items():
         if f"{r['subject']}/{ses}" not in want or not files:

@@ -24,6 +24,14 @@ Chosen by a survey of public OpenNeuro datasets (dataset listings via the GraphQ
 A second PEPOLAR case from a different vendor (Philips Achieva, dcm2niix) with gradient-echo (not spin-echo) references and dir-A/dir-P labels.
 
 
+## The data panel
+Every file of this collection is in the [data panel](../panel.md) (tag `panel`, 2026-10-24), and this subject has an fMRIPrep 25.2.6 oracle run (`ds005040-sub-002-noreconall`). After the panel's fetch every file was checked again against the snapshot's own content key (git-annex key or git blob id) and every image read to its end (complete); every anatomical image was checked for defacing (`tools/panel-survey/deface_check.py`: mid- and para-sagittal slices, the head's surface from the front and the side at a low threshold).
+
+| File | Defacing | The site may show |
+|---|---|---|
+| `sub-002/anat/sub-002_T1w.nii.gz` | defaced: the face cut away below the brow; no nose, mouth or eyes | the head |
+
+
 ## Files
 
 | Tier | Files | Size |
@@ -32,7 +40,7 @@ A second PEPOLAR case from a different vendor (Philips Achieva, dcm2niix) with g
 | standard | 4 | 24.0 MB |
 | **total** | **10** | **24.0 MB** |
 
-Sizes are in decimal units (1 MB = 10^6 bytes). Paths are relative to the collection's root in the catalog (`openneuro/ds005040/`). SHA-256, URLs and tags are in [`catalog/openneuro-ds005040.toml`](../../catalog/openneuro-ds005040.toml).
+Sizes are in decimal units (1 MB = 10^6 bytes). Paths are relative to the collection's root in the catalog (`openneuro/ds005040/`). SHA-256, URLs and tags are in [`catalog/openneuro-ds005040.toml`](../../catalog/openneuro-ds005040.toml). Every file is tagged `panel`.
 
 | File | Tier | Size | Why it is in the set |
 |---|---|---:|---|

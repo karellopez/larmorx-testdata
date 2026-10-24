@@ -9,7 +9,6 @@ requests of at most 64 KiB, decompressed for the 348-byte header). Results:
 usage: arc_lesions.py <out-dir> [--headers]
 """
 
-import gzip
 import json
 import os
 import struct
@@ -24,7 +23,9 @@ GQL = "https://openneuro.org/crn/graphql"
 
 def gql(query):
     req = urllib.request.Request(
-        GQL, data=json.dumps({"query": query}).encode(), headers={"content-type": "application/json"}
+        GQL,
+        data=json.dumps({"query": query}).encode(),
+        headers={"content-type": "application/json"},
     )
     for attempt in range(4):
         try:
@@ -90,7 +91,9 @@ def main():
     deriv = next(f for f in top if f["filename"] == "derivatives")
     lm = next(f for f in listing(deriv["id"]) if f["filename"] == "lesion_masks")
     subs = [f for f in listing(lm["id"]) if f["directory"]]
-    raw_subs = {f["filename"]: f for f in top if f["directory"] and f["filename"].startswith("sub-")}
+    raw_subs = {
+        f["filename"]: f for f in top if f["directory"] and f["filename"].startswith("sub-")
+    }
     print(len(subs), "subjects with lesion masks;", len(raw_subs), "subjects", file=sys.stderr)
 
     def one(sub):
@@ -104,12 +107,15 @@ def main():
         if rs:
             for s in listing(rs["id"]):
                 if s["directory"] and s["filename"] in sessions:
-                    sessions[s["filename"]] = walk(listing(s["id"]), f"{sub['filename']}/{s['filename']}", [], 2)
+                    sessions[s["filename"]] = walk(
+                        listing(s["id"]), f"{sub['filename']}/{s['filename']}", [], 2
+                    )
         return {"subject": sub["filename"], "masks": masks, "sessions": sessions}
 
     with ThreadPoolExecutor(6) as pool:
         recs = list(pool.map(one, subs))
-    json.dump(recs, open(os.path.join(out, "arc_lesions.json"), "w"), indent=0)
+    with open(os.path.join(out, "arc_lesions.json"), "w") as f:
+        json.dump(recs, f, indent=0)
 
     if "--headers" not in sys.argv:
         return
@@ -130,7 +136,7 @@ def main():
         def h(f):
             try:
                 return header(f["urls"][0])
-            except Exception as exc:  # noqa: BLE001
+            except Exception as exc:
                 return {"error": str(exc)[:200]}
 
         c["mask_header"] = h(c["mask"])
@@ -140,7 +146,8 @@ def main():
 
     with ThreadPoolExecutor(6) as pool:
         cands = list(pool.map(hdrs, cands))
-    json.dump(cands, open(os.path.join(out, "arc_grids.json"), "w"), indent=1)
+    with open(os.path.join(out, "arc_grids.json"), "w") as f:
+        json.dump(cands, f, indent=1)
 
 
 if __name__ == "__main__":

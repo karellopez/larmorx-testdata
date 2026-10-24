@@ -6,6 +6,7 @@ title = "fMRI: resting state and arithmetic task (OpenNeuro ds002422)"
 licence = "CC0-1.0"
 source_url = "https://openneuro.org/datasets/ds002422/versions/1.1.0"
 version = "1.1.0 (git 4eadb371d5f5118c5764762ac2e3f4b619d11e00)"
+doi = "10.18112/openneuro.ds002422.v1.1.0"
 citation = "Panikratova Y, Tomyshev A, Pechenkova E, Vlasova R. fMRI: resting state and arithmetic task. OpenNeuro ds002422 v1.1.0, doi:10.18112/openneuro.ds002422.v1.1.0 (\"This dataset was provided by Ya. Panikratova, A. Tomyshev, E. Pechenkova, and R. Vlasova\")"
 description = "1.5 T Siemens Avanto, subject 02 (75 y, M): MPRAGE T1w (uncompressed), rest and arithmetic BOLD (single-band, interleaved odd-first; the task runs cover only 79 mm), and two GRE phase-difference field maps linked by IntendedFor."
 
@@ -45,7 +46,7 @@ size = 46137696
 tier = "full"
 urls = ["https://s3.amazonaws.com/openneuro.org/ds002422/sub-02/anat/sub-02_T1w.nii?versionId=90HgL1.QKOChvyt3tFRthrUc9iKHSFgl", "https://openneuro.org/crn/datasets/ds002422/snapshots/1.1.0/files/sub-02:anat:sub-02_T1w.nii"]
 tags = ["nifti", "anat", "T1w", "real", "older-adult", "panel"]
-description = "1.5 T MPRAGE (TR 1.9 s, TI 1.1 s, 1 mm), uncompressed .nii of 46 MB (its size suggests float32 storage; checked at fetch): the panel's low-field anatomy."
+description = "1.5 T MPRAGE (TR 1.9 s, TI 1.1 s, 256 x 256 x 176 at 0.98 x 0.98 x 1 mm), an uncompressed float32 .nii in PSR storage order (checked after the fetch): the panel's low-field anatomy."
 
 # --- func ---
 [[files]]

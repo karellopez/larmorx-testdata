@@ -6,6 +6,7 @@ title = "The FreeSurfer Maintenance Dataset (OpenNeuro ds004958)"
 licence = "CC0-1.0"
 source_url = "https://openneuro.org/datasets/ds004958/versions/1.0.0"
 version = "1.0.0 (git 43b3eaecc10fc6d7a1d394d1eabafb4f6d8a22bb)"
+doi = "10.18112/openneuro.ds004958.v1.0.0"
 citation = "Greve DN, Fischl B. The FreeSurfer Maintenance Dataset. OpenNeuro ds004958 v1.0.0, doi:10.18112/openneuro.ds004958.v1.0.0 (FreeSurfer Maintenance grant R01EB023281; https://surfer.nmr.mgh.harvard.edu/fswiki/FsmData)"
 description = "HCP/ABCD-style Siemens Prisma session of subject fsm64ps (68 y, F): 600-volume multiband-8 resting-state BOLD (TR 0.8 s) with its single-band reference, a spin-echo blip-up/blip-down pair and a GRE phase-difference field map (neither linked to the BOLD), 3 T MP2RAGE (UNIT1), 4-echo MPRAGE with navigators (echo-1 magnitude and the RMS combination) and a T2-SPACE; defaced with MiDeFace. sub-fsm02cd, the first choice, was replaced: its BOLD is truncated as published."
 

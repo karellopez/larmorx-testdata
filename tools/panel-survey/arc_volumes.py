@@ -5,7 +5,6 @@ usage: arc_volumes.py <out-dir>   (reads <out-dir>/arc_grids.json, writes <out-d
 """
 
 import gzip
-import io
 import json
 import os
 import sys
@@ -33,7 +32,9 @@ def volume(c):
         "bold": [(b["path"], b["size"]) for b in c["bold"]],
         "ref": [(f["path"], f["size"]) for f in c["ref"]],
         "axcodes": "".join(nib.aff2axcodes(img.affine)),
-        "centroid_mm": [round(float(v), 1) for v in (img.affine @ np.r_[np.argwhere(d).mean(0), 1])[:3]]
+        "centroid_mm": [
+            round(float(v), 1) for v in (img.affine @ np.r_[np.argwhere(d).mean(0), 1])[:3]
+        ]
         if d.any()
         else None,
     }
@@ -41,10 +42,12 @@ def volume(c):
 
 def main():
     out = sys.argv[1]
-    cands = json.load(open(os.path.join(out, "arc_grids.json")))
+    with open(os.path.join(out, "arc_grids.json")) as f:
+        cands = json.load(f)
     with ThreadPoolExecutor(6) as pool:
         vols = list(pool.map(volume, cands))
-    json.dump(vols, open(os.path.join(out, "arc_volumes.json"), "w"), indent=1)
+    with open(os.path.join(out, "arc_volumes.json"), "w") as f:
+        json.dump(vols, f, indent=1)
 
 
 if __name__ == "__main__":

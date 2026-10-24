@@ -6,6 +6,7 @@ title = "NIMH Healthy Research Volunteer Dataset (OpenNeuro ds005752)"
 licence = "CC0-1.0"
 source_url = "https://openneuro.org/datasets/ds005752/versions/2.1.0"
 version = "2.1.0 (git f6c800b5f9fb5990683c86d278cb3e944c93f8b0)"
+doi = "10.18112/openneuro.ds005752.v2.1.0"
 citation = "Nugent AC, Thomas AG, Mahoney M, Gibbons A, Smith JT, Charles AJ, Shaw JS, Stout JD, Namyst AM, Basavaraj A, Earl E, Riddle T, Snow J, Japee S, Pavletic AJ, Sinclair S, Roopchansingh V, Bandettini PA, Chung J (2022). The NIMH intramural healthy volunteer dataset: A comprehensive MEG, MRI, and behavioral resource. Scientific Data 9:518. doi:10.1038/s41597-022-01623-9. Dataset: OpenNeuro ds005752 v2.1.0, doi:10.18112/openneuro.ds005752.v2.1.0"
 description = "GE DISCOVERY MR750 session with a scanner-reconstructed direct B0 fieldmap (Hz) and magnitude, the resting-state BOLD it was acquired for, a reversed-blip EPI run, and an IR-FSPGR T1w."
 
