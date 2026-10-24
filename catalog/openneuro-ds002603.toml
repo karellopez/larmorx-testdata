@@ -1,0 +1,158 @@
+# Provenance, licence and file rationale: docs/sources/openneuro-ds002603.md
+
+[collection]
+id = "openneuro-ds002603"
+title = "MB-EPI-comparison (OpenNeuro ds002603)"
+licence = "CC0-1.0"
+source_url = "https://openneuro.org/datasets/ds002603/versions/1.0.0"
+version = "1.0.0 (git 4e3c33fc9bc42b7138b97ea29f2ea0aae0913ea0)"
+citation = "Snoek L, Beemsterboer T, Scholte HS. MB-EPI-comparison. OpenNeuro ds002603 v1.0.0, doi:10.18112/openneuro.ds002603.v1.0.0"
+description = "OPTIONAL panel member. Philips 3 T, subject 01: the same working-memory task acquired single-band (3 mm, TR 2 s) and multiband-4 (3 mm, TR 0.55 s), each with its own reversed-phase-encoding EPI, plus a Philips phase-difference map linked to all runs, the sagittal T1w and the T2w."
+
+# --- metadata ---
+[[files]]
+path = "openneuro/ds002603/dataset_description.json"
+sha256 = "ddf0bd766173df0a7b3dba24ea943e7beb29f4ff334bfe1e8062c27f0d90053c"
+size = 429
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds002603/objects/79330afb5316eb1328f27c2cdf49ec50545bae82?filename=dataset_description.json", "https://openneuro.org/crn/datasets/ds002603/snapshots/1.0.0/files/dataset_description.json"]
+tags = ["json", "panel"]
+description = "BIDS dataset description; its License field (CC0) is the licence evidence."
+
+# --- func ---
+[[files]]
+path = "openneuro/ds002603/sub-01/func/sub-01_task-wm_acq-SeqMm3Tr2000_bold.nii.gz"
+sha256 = "a033cf54d371233452acc6ea392fd8a0e01a8da640f8299485478d5a006fa54d"
+size = 51173284
+tier = "full"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds002603/sub-01/func/sub-01_task-wm_acq-SeqMm3Tr2000_bold.nii.gz?versionId=hzpv0d1nv8VtknnqDdclNDLK6A5HPESp", "https://openneuro.org/crn/datasets/ds002603/snapshots/1.0.0/files/sub-01:func:sub-01_task-wm_acq-SeqMm3Tr2000_bold.nii.gz"]
+tags = ["nifti", "func", "bold", "real", "panel"]
+description = "Philips single-band BOLD, 3 mm, TR 2 s."
+
+[[files]]
+path = "openneuro/ds002603/sub-01/func/sub-01_task-wm_acq-SeqMm3Tr2000_bold.json"
+sha256 = "049f508aa40e02f2e5d588139ccc1f568ad6fa0c8501f5a0f091a278c0287813"
+size = 2194
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds002603/objects/ece5545a330f9e79a6aac3d70aa65a48c5e9f25e?filename=sub-01_task-wm_acq-SeqMm3Tr2000_bold.json", "https://openneuro.org/crn/datasets/ds002603/snapshots/1.0.0/files/sub-01:func:sub-01_task-wm_acq-SeqMm3Tr2000_bold.json"]
+tags = ["json", "func", "bold", "panel"]
+description = "BIDS sidecar."
+
+[[files]]
+path = "openneuro/ds002603/sub-01/func/sub-01_task-wm_acq-Mb4Mm3Tr550_bold.nii.gz"
+sha256 = "5cac6d004f5cbd4798b41751cd80eddc826f6e3d4fe13fa8b60772a3470d5455"
+size = 176450822
+tier = "full"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds002603/sub-01/func/sub-01_task-wm_acq-Mb4Mm3Tr550_bold.nii.gz?versionId=p21qmTTrl2K3DkU7_LYkggVpXcifKnUF", "https://openneuro.org/crn/datasets/ds002603/snapshots/1.0.0/files/sub-01:func:sub-01_task-wm_acq-Mb4Mm3Tr550_bold.nii.gz"]
+tags = ["nifti", "func", "bold", "multiband", "real", "panel"]
+description = "Philips multiband-4 BOLD, 3 mm, TR 0.55 s (the panel's shortest TR), ascending within band."
+
+[[files]]
+path = "openneuro/ds002603/sub-01/func/sub-01_task-wm_acq-Mb4Mm3Tr550_bold.json"
+sha256 = "a1b5167d460f68aa68fe57738f456898a4c376a74b0a1e4dccf4dfbeca9fca2d"
+size = 2273
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds002603/objects/b8f17923ea672df0d2f521b39b8cd3b64260e122?filename=sub-01_task-wm_acq-Mb4Mm3Tr550_bold.json", "https://openneuro.org/crn/datasets/ds002603/snapshots/1.0.0/files/sub-01:func:sub-01_task-wm_acq-Mb4Mm3Tr550_bold.json"]
+tags = ["json", "func", "bold", "panel"]
+description = "BIDS sidecar."
+
+# --- fmap ---
+[[files]]
+path = "openneuro/ds002603/sub-01/fmap/sub-01_acq-SeqMm3Tr2000_dir-wm_epi.nii.gz"
+sha256 = "d2bd290b3ed000d4f8572ea5d17c2e7924aec73e8534a095205d5e159be2088a"
+size = 967732
+tier = "full"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds002603/sub-01/fmap/sub-01_acq-SeqMm3Tr2000_dir-wm_epi.nii.gz?versionId=mjoQDR1XPRtQwOGAJASvxNMSIIJfv2rb", "https://openneuro.org/crn/datasets/ds002603/snapshots/1.0.0/files/sub-01:fmap:sub-01_acq-SeqMm3Tr2000_dir-wm_epi.nii.gz"]
+tags = ["nifti", "fmap", "epi", "real", "panel"]
+description = "Reversed-PE EPI for the single-band run (IntendedFor)."
+
+[[files]]
+path = "openneuro/ds002603/sub-01/fmap/sub-01_acq-SeqMm3Tr2000_dir-wm_epi.json"
+sha256 = "588bba4764f82c5dc9ca071325fd1877068083404594ae566e8bef9f6e45f09d"
+size = 1271
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds002603/objects/4a89988bae6aa44a406f30ef3d8a06adf5593e3c?filename=sub-01_acq-SeqMm3Tr2000_dir-wm_epi.json", "https://openneuro.org/crn/datasets/ds002603/snapshots/1.0.0/files/sub-01:fmap:sub-01_acq-SeqMm3Tr2000_dir-wm_epi.json"]
+tags = ["json", "fmap", "epi", "panel"]
+description = "BIDS sidecar."
+
+[[files]]
+path = "openneuro/ds002603/sub-01/fmap/sub-01_acq-Mb4Mm3Tr550_dir-wm_epi.nii.gz"
+sha256 = "b6bf66e7395c8e17fe647074de3a49c3e0dcd20a94a71a1172d07d5700b0c7fb"
+size = 928617
+tier = "full"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds002603/sub-01/fmap/sub-01_acq-Mb4Mm3Tr550_dir-wm_epi.nii.gz?versionId=P1ci_bKwQFoAGI4Y4lwuQztz9LtIZZen", "https://openneuro.org/crn/datasets/ds002603/snapshots/1.0.0/files/sub-01:fmap:sub-01_acq-Mb4Mm3Tr550_dir-wm_epi.nii.gz"]
+tags = ["nifti", "fmap", "epi", "real", "panel"]
+description = "Reversed-PE EPI for the multiband run (IntendedFor)."
+
+[[files]]
+path = "openneuro/ds002603/sub-01/fmap/sub-01_acq-Mb4Mm3Tr550_dir-wm_epi.json"
+sha256 = "6b51d1d5d2b7d29efbf1594b44d93e95dc5e1deb70925b99ae36db7e75ed05d4"
+size = 1324
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds002603/objects/dd3f5cf048cde067752179bbfa5e05537e198135?filename=sub-01_acq-Mb4Mm3Tr550_dir-wm_epi.json", "https://openneuro.org/crn/datasets/ds002603/snapshots/1.0.0/files/sub-01:fmap:sub-01_acq-Mb4Mm3Tr550_dir-wm_epi.json"]
+tags = ["json", "fmap", "epi", "panel"]
+description = "BIDS sidecar."
+
+[[files]]
+path = "openneuro/ds002603/sub-01/fmap/sub-01_acq-Mm2_phasediff.nii.gz"
+sha256 = "aff5eb8991a293dde5757645079ad724915467835fb0ce144a26712ca21e4f7b"
+size = 1861833
+tier = "full"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds002603/sub-01/fmap/sub-01_acq-Mm2_phasediff.nii.gz?versionId=z9Z_3F_2s1T9B3YOgSzEjeqO3DYq0Ybv", "https://openneuro.org/crn/datasets/ds002603/snapshots/1.0.0/files/sub-01:fmap:sub-01_acq-Mm2_phasediff.nii.gz"]
+tags = ["nifti", "fmap", "phasediff", "real", "panel"]
+description = "Philips phase difference (EchoTime1 3 ms, EchoTime2 8 ms, magnitude1 only), IntendedFor all four runs: two field maps claim the same runs."
+
+[[files]]
+path = "openneuro/ds002603/sub-01/fmap/sub-01_acq-Mm2_phasediff.json"
+sha256 = "293096011449029bab0d56f4db67c4f0d6ff8a5d1c4651bc8d774ded4a11aba6"
+size = 1343
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds002603/objects/c142f75663803dc51a224fdf7ed8505c7574d0fb?filename=sub-01_acq-Mm2_phasediff.json", "https://openneuro.org/crn/datasets/ds002603/snapshots/1.0.0/files/sub-01:fmap:sub-01_acq-Mm2_phasediff.json"]
+tags = ["json", "fmap", "phasediff", "panel"]
+description = "BIDS sidecar."
+
+[[files]]
+path = "openneuro/ds002603/sub-01/fmap/sub-01_acq-Mm2_magnitude1.nii.gz"
+sha256 = "8e7e92e4708072ef0e33016db692f12cb58d77f96914e77d623e9f50c5440991"
+size = 2264152
+tier = "full"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds002603/sub-01/fmap/sub-01_acq-Mm2_magnitude1.nii.gz?versionId=.G2YknpHDlwiLEkr1PtT9u7byURsC6rj", "https://openneuro.org/crn/datasets/ds002603/snapshots/1.0.0/files/sub-01:fmap:sub-01_acq-Mm2_magnitude1.nii.gz"]
+tags = ["nifti", "fmap", "magnitude1", "real", "panel"]
+description = "Philips field-map magnitude (single echo, no sidecar)."
+
+# --- anat ---
+[[files]]
+path = "openneuro/ds002603/sub-01/anat/sub-01_acq-SaggitalNsig1Mm1_T1w.nii.gz"
+sha256 = "32c40e0184efa2ef3183d389f6968c7aeb4eddf25b2eee4e7cc388365b106190"
+size = 9040585
+tier = "full"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds002603/sub-01/anat/sub-01_acq-SaggitalNsig1Mm1_T1w.nii.gz?versionId=vj8hsGUek8CnbyRrKZ_qS6A748sja1lP", "https://openneuro.org/crn/datasets/ds002603/snapshots/1.0.0/files/sub-01:anat:sub-01_acq-SaggitalNsig1Mm1_T1w.nii.gz"]
+tags = ["nifti", "anat", "T1w", "real", "panel"]
+description = "Philips 3D T1w, sagittal, 1 mm."
+
+[[files]]
+path = "openneuro/ds002603/sub-01/anat/sub-01_acq-SaggitalNsig1Mm1_T1w.json"
+sha256 = "47d47aa5ff33547fcef9cad9957ffcf68b651b5596f67ee21be7d301aaaa3f2b"
+size = 952
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds002603/objects/5db2d565696548ebbad96f68fba97e24543980de?filename=sub-01_acq-SaggitalNsig1Mm1_T1w.json", "https://openneuro.org/crn/datasets/ds002603/snapshots/1.0.0/files/sub-01:anat:sub-01_acq-SaggitalNsig1Mm1_T1w.json"]
+tags = ["json", "anat", "T1w", "panel"]
+description = "BIDS sidecar."
+
+[[files]]
+path = "openneuro/ds002603/sub-01/anat/sub-01_acq-Nsig1Mm1_T2w.nii.gz"
+sha256 = "254c7e436493c8a8d85f9f3e9ce283eb9e65f30edaa8e6e2932bfde4a481750e"
+size = 4121177
+tier = "full"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds002603/sub-01/anat/sub-01_acq-Nsig1Mm1_T2w.nii.gz?versionId=lIWImkqNE2ynKFvC5P_AFW.DNyDeOy0W", "https://openneuro.org/crn/datasets/ds002603/snapshots/1.0.0/files/sub-01:anat:sub-01_acq-Nsig1Mm1_T2w.nii.gz"]
+tags = ["nifti", "anat", "T2w", "real", "panel"]
+description = "Philips T2w, 1 mm."
+
+[[files]]
+path = "openneuro/ds002603/sub-01/anat/sub-01_acq-Nsig1Mm1_T2w.json"
+sha256 = "0ffa460162ee3a54262ae943d0dd14ccfb22c69c40be95609fd9b94f02c65805"
+size = 902
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds002603/objects/980d5989e1b92db48f2b515192969fc527bf73b0?filename=sub-01_acq-Nsig1Mm1_T2w.json", "https://openneuro.org/crn/datasets/ds002603/snapshots/1.0.0/files/sub-01:anat:sub-01_acq-Nsig1Mm1_T2w.json"]
+tags = ["json", "anat", "T2w", "panel"]
+description = "BIDS sidecar."

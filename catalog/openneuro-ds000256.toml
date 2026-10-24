@@ -1,0 +1,222 @@
+# Provenance, licence and file rationale: docs/sources/openneuro-ds000256.md
+
+[collection]
+id = "openneuro-ds000256"
+title = "Behavioral interventions for reducing head motion in children (OpenNeuro ds000256)"
+licence = "PDDL-1.0"
+source_url = "https://openneuro.org/datasets/ds000256/versions/00002"
+version = "00002 (git f93025abee62a851fe5806abaf2bff89845b29e9)"
+citation = "Greene DJ, Koller JM, Hampton JM, Wesevich V, Van AN, Nguyen AL, Hoyt CR, McIntyre L, Earl EA, Klein RL, Shimony JS, Petersen SE, Schlaggar BL, Fair DA, Dosenbach NUF (2018). Behavioral interventions for reducing head motion during MRI scans in children. NeuroImage 171:234-245, https://www.sciencedirect.com/science/article/pii/S1053811918300235. Dataset: OpenNeuro ds000256 v00002"
+description = "A 7.5-year-old (sub-CTS203, Siemens Trio 3 T): three 164-volume rest runs with graded head motion (MRIQC mean FD 0.15, 1.60 and 4.97 mm), 0.8 mm T1w (MRIQC SNR 6.6, CNR 1.6) and T2w, and an unlinked phase-difference field map whose EchoTime1 > EchoTime2; pydefaced."
+
+# --- metadata ---
+[[files]]
+path = "openneuro/ds000256/dataset_description.json"
+sha256 = "2a0dafe2fd051aa39fec5c6c1578f3f40c6e11503d6d6aeeb0df68bf1dfae77d"
+size = 1336
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds000256/objects/6e62e0c172e269f51262a095e0ffec8eb0636a65?filename=dataset_description.json", "https://openneuro.org/crn/datasets/ds000256/snapshots/00002/files/dataset_description.json"]
+tags = ["json", "panel"]
+description = "BIDS dataset description; its License field (PDDL) is the licence evidence."
+
+[[files]]
+path = "openneuro/ds000256/participants.tsv"
+sha256 = "c3794099608169790b69e6c9476e741cdf322d84d90b75933d7c26cfeff86647"
+size = 668
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds000256/objects/c07935c7d8754001bf90af12e5ebea69885853ff?filename=participants.tsv", "https://openneuro.org/crn/datasets/ds000256/snapshots/00002/files/participants.tsv"]
+tags = ["tsv", "panel"]
+description = "Ages and sexes (sub-CTS203: 7.51 y)."
+
+[[files]]
+path = "openneuro/ds000256/task-restbaseline_bold.json"
+sha256 = "c4c5e52973d43d5d457aaf16b13a1ca2d05247b7f02f9a667d986b4ac7d05999"
+size = 1762
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds000256/objects/c0e0d74a63767d3ff641b720c533c79fcecc4bbc?filename=task-restbaseline_bold.json", "https://openneuro.org/crn/datasets/ds000256/snapshots/00002/files/task-restbaseline_bold.json"]
+tags = ["json", "func", "bold", "panel"]
+description = "Top-level sidecar inherited by the restbaseline run."
+
+[[files]]
+path = "openneuro/ds000256/task-restfixationfixed_bold.json"
+sha256 = "9bbebfffa51f91bc8f240644bdf1446fb3fc49b8069da275eda37a10dc5d37c5"
+size = 1688
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds000256/objects/26e848c3dcba9853a3a1d1fd2e97cff593f679b5?filename=task-restfixationfixed_bold.json", "https://openneuro.org/crn/datasets/ds000256/snapshots/00002/files/task-restfixationfixed_bold.json"]
+tags = ["json", "func", "bold", "panel"]
+description = "Top-level sidecar inherited by the restfixationfixed run."
+
+[[files]]
+path = "openneuro/ds000256/task-restfixationnofeedback_bold.json"
+sha256 = "6a69a1f2ab65fd00bd6c4a3b117b3c887e9fe9979f8c60c48d4a1e12f0eae2a1"
+size = 1693
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds000256/objects/8b8e784ce260410ef4da425a1f217afbd81cc717?filename=task-restfixationnofeedback_bold.json", "https://openneuro.org/crn/datasets/ds000256/snapshots/00002/files/task-restfixationnofeedback_bold.json"]
+tags = ["json", "func", "bold", "panel"]
+description = "Top-level sidecar inherited by the restfixationnofeedback run."
+
+# --- func ---
+[[files]]
+path = "openneuro/ds000256/sub-CTS203/func/sub-CTS203_task-restbaseline_bold.nii.gz"
+sha256 = "843870a41187590bea3ce50589ff51b88c1803ad217a398057dc4beb5e023d34"
+size = 19333061
+tier = "full"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds000256/sub-CTS203/func/sub-CTS203_task-restbaseline_bold.nii.gz?versionId=67hW7pRm2HqhPgSQAYJTbjMpDe9o0S7e", "https://openneuro.org/crn/datasets/ds000256/snapshots/00002/files/sub-CTS203:func:sub-CTS203_task-restbaseline_bold.nii.gz"]
+tags = ["nifti", "func", "bold", "pediatric", "real", "panel"]
+description = "Child rest BOLD with little motion (MRIQC mean FD 0.15 mm, tSNR 48.8): the reference of the motion series. TR 2.5 s, 32 slices, interleaved odd-first."
+
+[[files]]
+path = "openneuro/ds000256/sub-CTS203/func/sub-CTS203_task-restbaseline_bold.json"
+sha256 = "bc1426266bdfbfc8e615ee63962dc172470445d4365059e47a54c38e3d9ddeff"
+size = 18513
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds000256/objects/aedca642b9d3ee7b9ffc56845ec618cbc231c11a?filename=sub-CTS203_task-restbaseline_bold.json", "https://openneuro.org/crn/datasets/ds000256/snapshots/00002/files/sub-CTS203:func:sub-CTS203_task-restbaseline_bold.json"]
+tags = ["json", "func", "bold", "panel"]
+description = "BIDS sidecar (dcmstack metadata, SliceTiming)."
+
+[[files]]
+path = "openneuro/ds000256/sub-CTS203/func/sub-CTS203_task-restfixationfixed_bold.nii.gz"
+sha256 = "727e813fb5b93eeeec67e133c8ca31dd39c79af0dad1631effc265e8df429279"
+size = 19210430
+tier = "full"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds000256/sub-CTS203/func/sub-CTS203_task-restfixationfixed_bold.nii.gz?versionId=h0KmDGGb1SAVcJpt6iMiayxZLfViinoA", "https://openneuro.org/crn/datasets/ds000256/snapshots/00002/files/sub-CTS203:func:sub-CTS203_task-restfixationfixed_bold.nii.gz"]
+tags = ["nifti", "func", "bold", "pediatric", "real", "panel"]
+description = "Same child, strong motion (MRIQC mean FD 1.60 mm, tSNR 16.2)."
+
+[[files]]
+path = "openneuro/ds000256/sub-CTS203/func/sub-CTS203_task-restfixationfixed_bold.json"
+sha256 = "ba338d9ca315473b2c32263981ed8cc3e4250ecf9aaacbba2fcd5cb382eaded2"
+size = 18621
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds000256/objects/4a17d5574712519f8c24bdb7342aa306016ecc32?filename=sub-CTS203_task-restfixationfixed_bold.json", "https://openneuro.org/crn/datasets/ds000256/snapshots/00002/files/sub-CTS203:func:sub-CTS203_task-restfixationfixed_bold.json"]
+tags = ["json", "func", "bold", "panel"]
+description = "BIDS sidecar."
+
+[[files]]
+path = "openneuro/ds000256/sub-CTS203/func/sub-CTS203_task-restfixationnofeedback_bold.nii.gz"
+sha256 = "de3e3a8c3e2d4f6b607dc08deafe21f072f3525e88f68aecc195530b364d8bbe"
+size = 19580808
+tier = "full"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds000256/sub-CTS203/func/sub-CTS203_task-restfixationnofeedback_bold.nii.gz?versionId=MPBC8J.VMUVCfGa8sYXUC5e6sEIdRjwm", "https://openneuro.org/crn/datasets/ds000256/snapshots/00002/files/sub-CTS203:func:sub-CTS203_task-restfixationnofeedback_bold.nii.gz"]
+tags = ["nifti", "func", "bold", "pediatric", "real", "edge-case", "panel"]
+description = "Same child, extreme motion (MRIQC mean FD 4.97 mm, tSNR 9.1): where head-motion correction and boldref estimation are most likely to diverge."
+
+[[files]]
+path = "openneuro/ds000256/sub-CTS203/func/sub-CTS203_task-restfixationnofeedback_bold.json"
+sha256 = "007da1c46c6dc4521527a773c281a0270a102fb8eca94e5b742c365cb3537102"
+size = 18534
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds000256/objects/5b1e283846e8551400836e18e1f856ec1b07ee08?filename=sub-CTS203_task-restfixationnofeedback_bold.json", "https://openneuro.org/crn/datasets/ds000256/snapshots/00002/files/sub-CTS203:func:sub-CTS203_task-restfixationnofeedback_bold.json"]
+tags = ["json", "func", "bold", "panel"]
+description = "BIDS sidecar."
+
+# --- anat ---
+[[files]]
+path = "openneuro/ds000256/sub-CTS203/anat/sub-CTS203_T1w.nii.gz"
+sha256 = "185492d24fba8de965b3deb9e8afb83d8570d30946e87b63a840d16957a87be7"
+size = 15701526
+tier = "full"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds000256/sub-CTS203/anat/sub-CTS203_T1w.nii.gz?versionId=6KwZsQ29GwkQ0w_1LR.SxAi2.xU6_5dU", "https://openneuro.org/crn/datasets/ds000256/snapshots/00002/files/sub-CTS203:anat:sub-CTS203_T1w.nii.gz"]
+tags = ["nifti", "anat", "T1w", "pediatric", "real", "panel"]
+description = "0.8 mm MPRAGE of a 7.5-year-old, low quality (MRIQC SNR 6.6, CNR 1.57, CJV 0.80)."
+
+[[files]]
+path = "openneuro/ds000256/sub-CTS203/anat/sub-CTS203_T1w.json"
+sha256 = "6693020e4929f0720fca620e820c84cd949c0067212e85e7346c3400c1483982"
+size = 66225
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds000256/objects/481341f63dd5340dfbd1c897095920f2ed0aae3c?filename=sub-CTS203_T1w.json", "https://openneuro.org/crn/datasets/ds000256/snapshots/00002/files/sub-CTS203:anat:sub-CTS203_T1w.json"]
+tags = ["json", "anat", "T1w", "panel"]
+description = "BIDS sidecar (66 KB, dcmstack metadata)."
+
+[[files]]
+path = "openneuro/ds000256/sub-CTS203/anat/sub-CTS203_T2w.nii.gz"
+sha256 = "ecc1c76bc4c2f1fd9428355810eb7179cd1916bbfb73e45a1f12db86a3d4b3db"
+size = 13256770
+tier = "full"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds000256/sub-CTS203/anat/sub-CTS203_T2w.nii.gz?versionId=8Y9kHJupF5YC8ePzjZfoCyvgKs4lUO8w", "https://openneuro.org/crn/datasets/ds000256/snapshots/00002/files/sub-CTS203:anat:sub-CTS203_T2w.nii.gz"]
+tags = ["nifti", "anat", "T2w", "pediatric", "real", "panel"]
+description = "0.8 mm T2-SPACE of the same child."
+
+[[files]]
+path = "openneuro/ds000256/sub-CTS203/anat/sub-CTS203_T2w.json"
+sha256 = "6ff58e0ccd33a933bc07c31f9e7df9fb0b2631aa28b2d033f2eae3f86fd8e5f4"
+size = 66475
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds000256/objects/0ead430be6208180dfeabbcf5c71d851d11f1142?filename=sub-CTS203_T2w.json", "https://openneuro.org/crn/datasets/ds000256/snapshots/00002/files/sub-CTS203:anat:sub-CTS203_T2w.json"]
+tags = ["json", "anat", "T2w", "panel"]
+description = "BIDS sidecar."
+
+# --- fmap ---
+[[files]]
+path = "openneuro/ds000256/sub-CTS203/fmap/sub-CTS203_phasediff.nii.gz"
+sha256 = "4eed6db959f08700bb1f5562d785acbf0136bda5697915c7fcb20ad0fc3d8330"
+size = 217872
+tier = "full"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds000256/sub-CTS203/fmap/sub-CTS203_phasediff.nii.gz?versionId=254_qJLJVfjPZ1A9TI2Wn9JuenUShRvY", "https://openneuro.org/crn/datasets/ds000256/snapshots/00002/files/sub-CTS203:fmap:sub-CTS203_phasediff.nii.gz"]
+tags = ["nifti", "fmap", "phasediff", "real", "edge-case", "panel"]
+description = "Siemens phase difference, 4 mm, no IntendedFor; its sidecar gives EchoTime1 7.65 ms > EchoTime2 5.19 ms (the opposite of the usual order)."
+
+[[files]]
+path = "openneuro/ds000256/sub-CTS203/fmap/sub-CTS203_phasediff.json"
+sha256 = "98b0f0438e91956ece01896cd8b43496ed29825dd1e8cbfe8dc413eba275379b"
+size = 13874
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds000256/objects/a499f0afa5cc6cc96fc160590b59221138cbb0da?filename=sub-CTS203_phasediff.json", "https://openneuro.org/crn/datasets/ds000256/snapshots/00002/files/sub-CTS203:fmap:sub-CTS203_phasediff.json"]
+tags = ["json", "fmap", "phasediff", "panel"]
+description = "BIDS sidecar with the reversed echo times."
+
+[[files]]
+path = "openneuro/ds000256/sub-CTS203/fmap/sub-CTS203_magnitude1.nii.gz"
+sha256 = "b7a16d4bb55b9b2e2d503c34d9da71e315579bea075eb222c6d51fd9f476a7a2"
+size = 123402
+tier = "full"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds000256/sub-CTS203/fmap/sub-CTS203_magnitude1.nii.gz?versionId=J8ariV1n1XLycgytyujXiVzJQv7h4.Tz", "https://openneuro.org/crn/datasets/ds000256/snapshots/00002/files/sub-CTS203:fmap:sub-CTS203_magnitude1.nii.gz"]
+tags = ["nifti", "fmap", "magnitude1", "real", "panel"]
+description = "Magnitude (its sidecar EchoTime 7.65 ms)."
+
+[[files]]
+path = "openneuro/ds000256/sub-CTS203/fmap/sub-CTS203_magnitude1.json"
+sha256 = "f9aec475765f7a30ff86612a238918632f9d5260136b24d17fac1270031c9747"
+size = 1773
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds000256/objects/a89913889e56aed4b1e82588a734eb881b77de19?filename=sub-CTS203_magnitude1.json", "https://openneuro.org/crn/datasets/ds000256/snapshots/00002/files/sub-CTS203:fmap:sub-CTS203_magnitude1.json"]
+tags = ["json", "fmap", "magnitude1", "panel"]
+description = "BIDS sidecar."
+
+[[files]]
+path = "openneuro/ds000256/sub-CTS203/fmap/sub-CTS203_magnitude2.nii.gz"
+sha256 = "86292af0caf75e3f9f154de3b13d5242d62899481127e93b3de2ccafdb58cf1c"
+size = 128650
+tier = "full"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds000256/sub-CTS203/fmap/sub-CTS203_magnitude2.nii.gz?versionId=rlE8v38wYLY7vB979dg7nWjkfsmR.E_h", "https://openneuro.org/crn/datasets/ds000256/snapshots/00002/files/sub-CTS203:fmap:sub-CTS203_magnitude2.nii.gz"]
+tags = ["nifti", "fmap", "magnitude2", "real", "panel"]
+description = "Magnitude (its sidecar EchoTime 5.19 ms)."
+
+[[files]]
+path = "openneuro/ds000256/sub-CTS203/fmap/sub-CTS203_magnitude2.json"
+sha256 = "2e7e9e724730d2219079615c2f6d0ce223d2693530c33456476b098196f68157"
+size = 1754
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds000256/objects/2dd8088e656e7e687c363731dfd4902c89ebf482?filename=sub-CTS203_magnitude2.json", "https://openneuro.org/crn/datasets/ds000256/snapshots/00002/files/sub-CTS203:fmap:sub-CTS203_magnitude2.json"]
+tags = ["json", "fmap", "magnitude2", "panel"]
+description = "BIDS sidecar."
+
+# --- mriqc ---
+[[files]]
+path = "openneuro/ds000256/derivatives/mriqc/bold.csv"
+sha256 = "c9eeea0b1d04ff0a77ce5753fd1918756d9f457a4ae47b672801776620e57a73"
+size = 134102
+tier = "full"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds000256/derivatives/mriqc/bold.csv?versionId=ozi_O5xlz_2Lro2hs_LgUVNw3xReaXuo", "https://openneuro.org/crn/datasets/ds000256/snapshots/00002/files/derivatives:mriqc:bold.csv"]
+tags = ["text", "panel"]
+description = "The dataset's MRIQC BOLD metrics (mean FD per run): the evidence for the motion grading."
+
+[[files]]
+path = "openneuro/ds000256/derivatives/mriqc/T1w.csv"
+sha256 = "44f2c3ae83e0519d2b61fbf467b9106cd91be3297ef8ce6a8f7061fd21a098e5"
+size = 33035
+tier = "full"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds000256/derivatives/mriqc/T1w.csv?versionId=Z408Pd0.ijG65a2VKz2PcS14hdQZrw7e", "https://openneuro.org/crn/datasets/ds000256/snapshots/00002/files/derivatives:mriqc:T1w.csv"]
+tags = ["text", "panel"]
+description = "The dataset's MRIQC T1w metrics (SNR, CNR, CJV)."

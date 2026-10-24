@@ -16,7 +16,7 @@ sha256 = "7e6a149316f8ec01a5267893c4347206a22e66843b9170572a0aa778dd29846c"
 size = 262
 tier = "smoke"
 urls = ["https://s3.amazonaws.com/openneuro.org/ds005040/dataset_description.json?versionId=U6sroH2267BlbeL.dzNJEUE4UriyI2VH", "https://openneuro.org/crn/datasets/ds005040/snapshots/1.2.0/files/dataset_description.json"]
-tags = ["json"]
+tags = ["json", "panel"]
 description = "BIDS dataset description; its License field (CC0) is the licence evidence."
 
 # --- fmap ---
@@ -26,7 +26,7 @@ sha256 = "5d3bb78e0d36300fb5facc5e144488b339d46003b130b196b70ebd523a675a7a"
 size = 919179
 tier = "standard"
 urls = ["https://s3.amazonaws.com/openneuro.org/ds005040/sub-002/fmap/sub-002_dir-A_epi.nii.gz?versionId=7zXg6QAafrSMXg.M.N.8x3q1bruU4PO8", "https://openneuro.org/crn/datasets/ds005040/objects/SHA256E-s919179--5d3bb78e0d36300fb5facc5e144488b339d46003b130b196b70ebd523a675a7a.nii.gz"]
-tags = ["nifti", "fmap", "epi", "real"]
+tags = ["nifti", "fmap", "epi", "real", "panel"]
 description = "Philips PEPOLAR gradient-echo EPI (5 volumes, scaled int16 with scl_slope ~48), PhaseEncodingDirection j, TotalReadoutTime 0.0138 s as estimated by dcm2niix for Philips; IntendedFor lists the subject's BOLD runs. Uses dir-A/dir-P labels rather than AP/PA."
 
 [[files]]
@@ -35,7 +35,7 @@ sha256 = "a5ac017ca20368739fe9c78148f65ee57949c47fdd0b87c1eb11c8e79de38291"
 size = 2232
 tier = "smoke"
 urls = ["https://s3.amazonaws.com/openneuro.org/ds005040/sub-002/fmap/sub-002_dir-A_epi.json?versionId=iwd7FuRlVAWJFo.M18tqy6gYK3h_UY3k", "https://openneuro.org/crn/datasets/ds005040/snapshots/1.2.0/files/sub-002:fmap:sub-002_dir-A_epi.json"]
-tags = ["json", "fmap", "epi"]
+tags = ["json", "fmap", "epi", "panel"]
 description = "BIDS sidecar of sub-002_dir-A_epi.nii.gz."
 
 [[files]]
@@ -44,7 +44,7 @@ sha256 = "3efab5cf84d3d3c4fcd8002e468e700041f0a7a911334676fc53fb30b18384c1"
 size = 910519
 tier = "standard"
 urls = ["https://s3.amazonaws.com/openneuro.org/ds005040/sub-002/fmap/sub-002_dir-P_epi.nii.gz?versionId=A5GRpvhAYyYsyDGTynz6i2ylKg_Z0d_I", "https://openneuro.org/crn/datasets/ds005040/objects/SHA256E-s910519--3efab5cf84d3d3c4fcd8002e468e700041f0a7a911334676fc53fb30b18384c1.nii.gz"]
-tags = ["nifti", "fmap", "epi", "real"]
+tags = ["nifti", "fmap", "epi", "real", "panel"]
 description = "Reversed-blip partner (PhaseEncodingDirection j-)."
 
 [[files]]
@@ -53,7 +53,7 @@ sha256 = "007c076c58f85bac8ab7d67fbe330ea3cd41e5a449f653377a4be866c885505d"
 size = 2233
 tier = "smoke"
 urls = ["https://s3.amazonaws.com/openneuro.org/ds005040/sub-002/fmap/sub-002_dir-P_epi.json?versionId=ZnY3yN7Oe6oRjkzzkdu8tpuLqy48RmJs", "https://openneuro.org/crn/datasets/ds005040/snapshots/1.2.0/files/sub-002:fmap:sub-002_dir-P_epi.json"]
-tags = ["json", "fmap", "epi"]
+tags = ["json", "fmap", "epi", "panel"]
 description = "BIDS sidecar of sub-002_dir-P_epi.nii.gz."
 
 # --- func ---
@@ -63,7 +63,7 @@ sha256 = "590cda2ebbff3701d48bedae7e47ea287df775e0cc042bbbcfa616470aaa4d38"
 size = 11581665
 tier = "standard"
 urls = ["https://s3.amazonaws.com/openneuro.org/ds005040/sub-002/func/sub-002_task-clip_run-1_bold.nii.gz?versionId=QHgiPQwaF.q2XHf5YSSC4aAjn4tM05g5", "https://openneuro.org/crn/datasets/ds005040/objects/SHA256E-s11581665--590cda2ebbff3701d48bedae7e47ea287df775e0cc042bbbcfa616470aaa4d38.nii.gz"]
-tags = ["nifti", "func", "bold", "real"]
+tags = ["nifti", "func", "bold", "real", "panel"]
 description = "Philips BOLD (64x64x40x63, scaled int16 with scl_slope ~48, PhaseEncodingDirection j) corrected by the dir-A/dir-P pair."
 
 [[files]]
@@ -72,7 +72,7 @@ sha256 = "73eafdb4133887d20773876e65fc96aace64e7d91f9ae72eeff35b165e97c051"
 size = 61
 tier = "smoke"
 urls = ["https://s3.amazonaws.com/openneuro.org/ds005040/task-clip_bold.json?versionId=p9Z9wdcHAO9dBXZKOU4Dci6W4.uzTOKi", "https://openneuro.org/crn/datasets/ds005040/snapshots/1.2.0/files/task-clip_bold.json"]
-tags = ["json", "func", "bold"]
+tags = ["json", "func", "bold", "panel"]
 description = "BIDS top-level sidecar inherited by sub-002_task-clip_run-1_bold.nii.gz."
 
 [[files]]
@@ -81,7 +81,7 @@ sha256 = "0a1adfd4e28844922fe48f1f2932a9ce1c6282340f261b8c650cbf41eb489155"
 size = 2115
 tier = "smoke"
 urls = ["https://s3.amazonaws.com/openneuro.org/ds005040/sub-002/func/sub-002_task-clip_run-1_bold.json?versionId=bOI2.36kvQLyKaUn0gOu6c.RgORdxxGc", "https://openneuro.org/crn/datasets/ds005040/snapshots/1.2.0/files/sub-002:func:sub-002_task-clip_run-1_bold.json"]
-tags = ["json", "func", "bold"]
+tags = ["json", "func", "bold", "panel"]
 description = "BIDS sidecar of sub-002_task-clip_run-1_bold.nii.gz."
 
 # --- anat ---
@@ -91,7 +91,7 @@ sha256 = "d813deaf38eafbd09d0c6139cbca4d0eecea64a82dc36ef272cdf9c811b26736"
 size = 10622422
 tier = "standard"
 urls = ["https://s3.amazonaws.com/openneuro.org/ds005040/sub-002/anat/sub-002_T1w.nii.gz?versionId=0180to.LlPNn0Bl7s47oJYfD7ZRIhuSa", "https://openneuro.org/crn/datasets/ds005040/objects/SHA256E-s10622422--d813deaf38eafbd09d0c6139cbca4d0eecea64a82dc36ef272cdf9c811b26736.nii.gz"]
-tags = ["nifti", "anat", "T1w", "real", "edge-case"]
+tags = ["nifti", "anat", "T1w", "real", "edge-case", "panel"]
 description = "Philips T1-TFE T1w (0.85x0.83x0.83 mm) stored as int16 with large Philips scaling (scl_slope 1.697, scl_inter 55592): scaled values never fit the stored integer range."
 
 [[files]]
@@ -100,5 +100,5 @@ sha256 = "cb4378a983af2c1c4277b62774c84428484c95aec2a963c0c085cf0395c2f7b6"
 size = 1875
 tier = "smoke"
 urls = ["https://s3.amazonaws.com/openneuro.org/ds005040/sub-002/anat/sub-002_T1w.json?versionId=ZHNvcOozn_c7M_Ise9UJ3SFxilGh0Fub", "https://openneuro.org/crn/datasets/ds005040/snapshots/1.2.0/files/sub-002:anat:sub-002_T1w.json"]
-tags = ["json", "anat", "T1w"]
+tags = ["json", "anat", "T1w", "panel"]
 description = "BIDS sidecar of sub-002_T1w.nii.gz."

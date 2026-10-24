@@ -1,0 +1,146 @@
+# Provenance, licence and file rationale: docs/sources/openneuro-ds004884.md
+
+[collection]
+id = "openneuro-ds004884"
+title = "Aphasia Recovery Cohort (OpenNeuro ds004884)"
+licence = "CC0-1.0"
+source_url = "https://openneuro.org/datasets/ds004884/versions/1.0.2"
+version = "1.0.2 (git 0885e5939abc8f909a175dd782369b7afc3fdd08)"
+doi = "10.18112/openneuro.ds004884.v1.0.2"
+citation = "Gibson M, Newman-Norlund R, Bonilha L, Fridriksson J, Hickok G, Hillis AE, den Ouden DB, Rorden C (2024). The Aphasia Recovery Cohort, an open-source chronic stroke repository. Scientific Data 11:981. doi:10.1038/s41597-024-03819-7. Dataset: OpenNeuro ds004884 v1.0.2, doi:10.18112/openneuro.ds004884.v1.0.2"
+description = "A chronic stroke (sub-M2079, 58 at the stroke, global aphasia; Siemens TrioTim 3 T), session 217 days after it: MPRAGE T1w, T2-SPACE, sparse picture-naming and rest BOLD, and the authors' manual lesion mask (176 mL, left hemisphere), drawn on the T2w and stored on its grid."
+
+[[files]]
+path = "openneuro/ds004884/dataset_description.json"
+sha256 = "e937aac051781025bf8af00152373e978eb1031ba84ee605c1ef14006ddbc979"
+size = 1456
+tier = "smoke"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds004884/dataset_description.json?versionId=iGmUSZr0LJbWEYKqFoHF3gb03GB085zp", "https://openneuro.org/crn/datasets/ds004884/snapshots/1.0.2/files/dataset_description.json"]
+tags = ["json", "panel"]
+description = "BIDS dataset description; its License field (CC0) and HowToAcknowledge (Gibson et al., Sci Data 2024) are the licence and citation evidence."
+
+[[files]]
+path = "openneuro/ds004884/participants.tsv"
+sha256 = "37a8e84577bbb5a8af8cb8a95b494473a939fed2fccbb35578262a620b1e184e"
+size = 8454
+tier = "smoke"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds004884/participants.tsv?versionId=etUrDKwouwUeYECIxxfvzHS_ggPLHWK9", "https://openneuro.org/crn/datasets/ds004884/snapshots/1.0.2/files/participants.tsv"]
+tags = ["tsv", "panel"]
+description = "Participants table: sub-M2079 is a man of 58 at his stroke, global aphasia (WAB-AQ 25.3) measured 217 days after it; the session label is that day."
+
+[[files]]
+path = "openneuro/ds004884/participants.json"
+sha256 = "8a07572e57dfe5f454cbfcb8a5cab7bfc674d9cf153397d78d08bc6c6acb529d"
+size = 1051
+tier = "smoke"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds004884/participants.json?versionId=jw38ecHr00ZIVQWfrqhY13g51apUf43t", "https://openneuro.org/crn/datasets/ds004884/snapshots/1.0.2/files/participants.json"]
+tags = ["json", "panel"]
+description = "Descriptions of the participants table's columns."
+
+[[files]]
+path = "openneuro/ds004884/task-naming40_bold.json"
+sha256 = "e4f9eeb700388f561c2df17d32d4b65a0ac8704444484921a5c6fa97f7c1e46f"
+size = 109
+tier = "smoke"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds004884/task-naming40_bold.json?versionId=n2NaKg189sR.FO54IgK_yLKbE9.ufdRG", "https://openneuro.org/crn/datasets/ds004884/snapshots/1.0.2/files/task-naming40_bold.json"]
+tags = ["json", "func", "bold", "panel"]
+description = "Top-level sidecar inherited by the naming task's BOLD (TaskName)."
+
+[[files]]
+path = "openneuro/ds004884/task-rest_bold.json"
+sha256 = "548fba6b3ab1cd93570fc0fe3f59b74c491d20fb95f80624ce9712305ca28436"
+size = 105
+tier = "smoke"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds004884/task-rest_bold.json?versionId=r2oF9nbkVENKv8z9pA2ckBVDXYzyQpJr", "https://openneuro.org/crn/datasets/ds004884/snapshots/1.0.2/files/task-rest_bold.json"]
+tags = ["json", "func", "bold", "panel"]
+description = "Top-level sidecar inherited by the rest BOLD (TaskName)."
+
+[[files]]
+path = "openneuro/ds004884/sub-M2079/ses-217/anat/sub-M2079_ses-217_acq-tfl3p2_run-3_T1w.nii.gz"
+sha256 = "463939c0fdb4ae310dfb27737ace51165ed4acb185adb390fabddc831ceb8514"
+size = 3955067
+tier = "full"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds004884/sub-M2079/ses-217/anat/sub-M2079_ses-217_acq-tfl3p2_run-3_T1w.nii.gz?versionId=9myxwnBqyqWRVtPQFq8M8e3_Lof1_7Hn", "https://openneuro.org/crn/datasets/ds004884/snapshots/1.0.2/files/sub-M2079%3Ases-217%3Aanat%3Asub-M2079_ses-217_acq-tfl3p2_run-3_T1w.nii.gz"]
+tags = ["nifti", "anat", "T1w", "real", "edge-case", "panel"]
+description = "MPRAGE (Siemens TrioTim 3 T, 1 mm, GRAPPA 2, TI 0.925 s) of a left-hemisphere stroke 217 days old, 176 mL lesion (the mask's volume): brain extraction, segmentation and template registration with a large lesion."
+
+[[files]]
+path = "openneuro/ds004884/sub-M2079/ses-217/anat/sub-M2079_ses-217_acq-tfl3p2_run-3_T1w.json"
+sha256 = "f9cbf3acd65ecd24ec7d30b8a3a46a5f9233471898e71e88321d5ccf8a540bb8"
+size = 1926
+tier = "smoke"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds004884/sub-M2079/ses-217/anat/sub-M2079_ses-217_acq-tfl3p2_run-3_T1w.json?versionId=5OYIeqpHBkysKFfvmPZ5UtajvL4dIzbQ", "https://openneuro.org/crn/datasets/ds004884/snapshots/1.0.2/files/sub-M2079%3Ases-217%3Aanat%3Asub-M2079_ses-217_acq-tfl3p2_run-3_T1w.json"]
+tags = ["json", "anat", "T1w", "panel"]
+description = "BIDS sidecar of the T1w."
+
+[[files]]
+path = "openneuro/ds004884/sub-M2079/ses-217/anat/sub-M2079_ses-217_acq-spc3_run-4_T2w.nii.gz"
+sha256 = "6a05569321086bd0c3a70ee355f532968943bb95fb3f7694bbccade3c1e6d7c5"
+size = 3938878
+tier = "full"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds004884/sub-M2079/ses-217/anat/sub-M2079_ses-217_acq-spc3_run-4_T2w.nii.gz?versionId=rLjHlyNVSHnVDKRoq58krlKyzW7B_jn0", "https://openneuro.org/crn/datasets/ds004884/snapshots/1.0.2/files/sub-M2079%3Ases-217%3Aanat%3Asub-M2079_ses-217_acq-spc3_run-4_T2w.nii.gz"]
+tags = ["nifti", "anat", "T2w", "real", "edge-case", "panel"]
+description = "T2-SPACE (1 mm, sagittal) of the same session: the image the lesion mask was drawn on (the mask sidecar's SpatialReference)."
+
+[[files]]
+path = "openneuro/ds004884/sub-M2079/ses-217/anat/sub-M2079_ses-217_acq-spc3_run-4_T2w.json"
+sha256 = "157e801d1741e9d318350f10345a55c0c391172028b54d71663d3e991cafbae3"
+size = 1942
+tier = "smoke"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds004884/sub-M2079/ses-217/anat/sub-M2079_ses-217_acq-spc3_run-4_T2w.json?versionId=NMSVvFT93exxbL7hSbfIEuP29103Ff53", "https://openneuro.org/crn/datasets/ds004884/snapshots/1.0.2/files/sub-M2079%3Ases-217%3Aanat%3Asub-M2079_ses-217_acq-spc3_run-4_T2w.json"]
+tags = ["json", "anat", "T2w", "panel"]
+description = "BIDS sidecar of the T2w."
+
+[[files]]
+path = "openneuro/ds004884/sub-M2079/ses-217/func/sub-M2079_ses-217_task-naming40_acq-epfid2_dir-AP_run-2_bold.nii.gz"
+sha256 = "73f633956ca83a6d195695c97d533552ac4d198815f0640ac516116dccec7125"
+size = 10679329
+tier = "full"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds004884/sub-M2079/ses-217/func/sub-M2079_ses-217_task-naming40_acq-epfid2_dir-AP_run-2_bold.nii.gz?versionId=c76noAs9IUvCVk0BXpvxA1jgb2yDUQWJ", "https://openneuro.org/crn/datasets/ds004884/snapshots/1.0.2/files/sub-M2079%3Ases-217%3Afunc%3Asub-M2079_ses-217_task-naming40_acq-epfid2_dir-AP_run-2_bold.nii.gz"]
+tags = ["nifti", "func", "bold", "real", "edge-case", "panel"]
+description = "Picture-naming BOLD with sparse sampling for overt speech: TR 10 s, of which the first 2 s acquire 33 ascending slices (DelayTime 8 s); single-band, PhaseEncodingDirection j-."
+
+[[files]]
+path = "openneuro/ds004884/sub-M2079/ses-217/func/sub-M2079_ses-217_task-naming40_acq-epfid2_dir-AP_run-2_bold.json"
+sha256 = "0c3f33fa3251865279ea7273335e6403d110814a2b80d11d005b8ae5d15b23ab"
+size = 2639
+tier = "smoke"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds004884/sub-M2079/ses-217/func/sub-M2079_ses-217_task-naming40_acq-epfid2_dir-AP_run-2_bold.json?versionId=HBn2LDpj1wrATjtc9AwI1pVPdKWqCJon", "https://openneuro.org/crn/datasets/ds004884/snapshots/1.0.2/files/sub-M2079%3Ases-217%3Afunc%3Asub-M2079_ses-217_task-naming40_acq-epfid2_dir-AP_run-2_bold.json"]
+tags = ["json", "func", "bold", "panel"]
+description = "BIDS sidecar of the naming BOLD."
+
+[[files]]
+path = "openneuro/ds004884/sub-M2079/ses-217/func/sub-M2079_ses-217_task-rest_acq-epfidp2p2_dir-AP_run-9_bold.nii.gz"
+sha256 = "a19db6db6a364a0dc8b8b456415337050441daae1e4f2e8fccd7a5e481ab1c9c"
+size = 32063012
+tier = "full"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds004884/sub-M2079/ses-217/func/sub-M2079_ses-217_task-rest_acq-epfidp2p2_dir-AP_run-9_bold.nii.gz?versionId=ugYed47YIgFZDGSsg3heADkEr9.BSISz", "https://openneuro.org/crn/datasets/ds004884/snapshots/1.0.2/files/sub-M2079%3Ases-217%3Afunc%3Asub-M2079_ses-217_task-rest_acq-epfidp2p2_dir-AP_run-9_bold.nii.gz"]
+tags = ["nifti", "func", "bold", "real", "panel"]
+description = "Resting-state BOLD of the same session: TR 1.85 s, 34 descending slices of 3 mm (gap 0.6 mm), GRAPPA 2, single-band, PhaseEncodingDirection j-."
+
+[[files]]
+path = "openneuro/ds004884/sub-M2079/ses-217/func/sub-M2079_ses-217_task-rest_acq-epfidp2p2_dir-AP_run-9_bold.json"
+sha256 = "cf6cdb2fe07a63699eee492d696f053653f0f84bff763d79bb3e2621fce32ca2"
+size = 2697
+tier = "smoke"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds004884/sub-M2079/ses-217/func/sub-M2079_ses-217_task-rest_acq-epfidp2p2_dir-AP_run-9_bold.json?versionId=_._DaeM31yhEmPMTkViC4qvJOMOOtC4D", "https://openneuro.org/crn/datasets/ds004884/snapshots/1.0.2/files/sub-M2079%3Ases-217%3Afunc%3Asub-M2079_ses-217_task-rest_acq-epfidp2p2_dir-AP_run-9_bold.json"]
+tags = ["json", "func", "bold", "panel"]
+description = "BIDS sidecar of the rest BOLD."
+
+[[files]]
+path = "openneuro/ds004884/derivatives/lesion_masks/sub-M2079/ses-217/anat/sub-M2079_ses-217_acq-spc3_run-4_T2w_desc-lesion_mask.nii.gz"
+sha256 = "611dc9fb078fe4c7e2efe4916d8b8c771211e63317377f117549d88636a09925"
+size = 27303
+tier = "full"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds004884/derivatives/lesion_masks/sub-M2079/ses-217/anat/sub-M2079_ses-217_acq-spc3_run-4_T2w_desc-lesion_mask.nii.gz?versionId=_DDHDmoip8HJNSaGf8C5e9yRbL70HBVY", "https://openneuro.org/crn/datasets/ds004884/snapshots/1.0.2/files/derivatives%3Alesion_masks%3Asub-M2079%3Ases-217%3Aanat%3Asub-M2079_ses-217_acq-spc3_run-4_T2w_desc-lesion_mask.nii.gz"]
+tags = ["nifti", "anat", "mask", "real", "edge-case", "panel"]
+description = "The manual lesion mask, drawn by the dataset's authors on the session's T2w and stored on its grid (not the T1w's): the panel's ground-truth lesion."
+
+[[files]]
+path = "openneuro/ds004884/derivatives/lesion_masks/sub-M2079/ses-217/anat/sub-M2079_ses-217_acq-spc3_run-4_T2w_desc-lesion_mask.json"
+sha256 = "59dd407fba3add73f47d8e3b86aab02434269075c11f785011a67071e5e09596"
+size = 127
+tier = "smoke"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds004884/derivatives/lesion_masks/sub-M2079/ses-217/anat/sub-M2079_ses-217_acq-spc3_run-4_T2w_desc-lesion_mask.json?versionId=cJgsrSLeGhcH8IE244NI0urWT1mJkqSc", "https://openneuro.org/crn/datasets/ds004884/snapshots/1.0.2/files/derivatives%3Alesion_masks%3Asub-M2079%3Ases-217%3Aanat%3Asub-M2079_ses-217_acq-spc3_run-4_T2w_desc-lesion_mask.json"]
+tags = ["json", "anat", "mask", "panel"]
+description = "Sidecar of the lesion mask."

@@ -53,6 +53,8 @@ class Collection:
     description: str = ""
     citation: str = ""
     version: str = ""
+    #: the dataset's DOI (``10.18112/openneuro.ds005454.v1.0.0``), where it has one
+    doi: str = ""
 
 
 @dataclass(frozen=True)
@@ -149,6 +151,7 @@ def _parse_collection(path: Path, table: Mapping[str, Any]) -> Collection:
         description=table.get("description", ""),
         citation=table.get("citation", ""),
         version=table.get("version", ""),
+        doi=table.get("doi", ""),
     )
 
 

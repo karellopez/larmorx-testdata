@@ -16,7 +16,7 @@ sha256 = "cc3e7d8325eb30be31c1bb9fd6dd7229a007d070a85e93f43ae26788ff27f7bc"
 size = 1412
 tier = "smoke"
 urls = ["https://openneuro.org/crn/datasets/ds000228/objects/940a08748c32d0bc604d9b6174a56b675b27a8b8?filename=dataset_description.json", "https://openneuro.org/crn/datasets/ds000228/snapshots/1.1.1/files/dataset_description.json"]
-tags = ["json"]
+tags = ["json", "panel"]
 description = "BIDS dataset description; its License field (CC0) is the licence evidence."
 
 [[files]]
@@ -25,7 +25,7 @@ sha256 = "4631ad64f54bea355253482471cafa258fc46a549cf98f92760c8f5df19d6a4d"
 size = 16041
 tier = "smoke"
 urls = ["https://openneuro.org/crn/datasets/ds000228/objects/4c6a181900081abf6f5bf6cb49b34e3a18e5798e?filename=participants.tsv", "https://openneuro.org/crn/datasets/ds000228/snapshots/1.1.1/files/participants.tsv"]
-tags = ["tsv"]
+tags = ["tsv", "panel"]
 description = "Participants table (Age, Gender, AgeGroup): the evidence for the subject's age."
 
 # --- anat ---
@@ -35,7 +35,7 @@ sha256 = "676a3d6f7583199a0a8f32f56be87efb1f4744da50a3d07c9d74a97953cbbe1e"
 size = 5375265
 tier = "standard"
 urls = ["https://s3.amazonaws.com/openneuro.org/ds000228/sub-pixar008/anat/sub-pixar008_T1w.nii.gz?versionId=3DUcTfuaz52mP.368lbAlTIsJRQzBAHF", "https://openneuro.org/crn/datasets/ds000228/objects/MD5E-s5375265--17627cf418342bf4ff97388d57e968b4.nii.gz"]
-tags = ["nifti", "anat", "T1w", "real", "pediatric"]
+tags = ["nifti", "anat", "T1w", "real", "pediatric", "panel"]
 description = "Pediatric T1w of a 3.53-year-old girl (participants.tsv): Siemens Trio MPRAGE, 176x192x192 at 1 mm, scaled int16 (scl_slope 0.0095, scl_inter 310), strongly oblique field of view (~0.56 rad). Small head and low grey/white contrast stress brain extraction and adult-template registration."
 
 [[files]]
@@ -44,5 +44,35 @@ sha256 = "56cff2364de69dc39b13671d8605cffe1e7933eabeb142a1f000f9e2a5514d01"
 size = 150370
 tier = "smoke"
 urls = ["https://openneuro.org/crn/datasets/ds000228/objects/1612eb599f97f08d9a794a1c27437d26e27edd4f?filename=sub-pixar008_T1w.json", "https://openneuro.org/crn/datasets/ds000228/snapshots/1.1.1/files/sub-pixar008:anat:sub-pixar008_T1w.json"]
-tags = ["json", "anat", "T1w", "pediatric"]
+tags = ["json", "anat", "T1w", "pediatric", "panel"]
 description = "BIDS sidecar of sub-pixar008_T1w.nii.gz."
+
+# --- the data panel (2026-10-24) ---
+# --- metadata ---
+[[files]]
+path = "openneuro/ds000228/task-pixar_bold.json"
+sha256 = "39dd0d6b26d4edd2ad2a6ba61e289dcc2f738abe20a59ce9fc04e9288caa3eb7"
+size = 887
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds000228/objects/a7997d30dece9e24eed6e0f4e1172e29cb1b1c3e?filename=task-pixar_bold.json", "https://openneuro.org/crn/datasets/ds000228/snapshots/1.1.1/files/task-pixar_bold.json"]
+tags = ["json", "func", "bold", "panel"]
+description = "Top-level sidecar inherited by the pixar BOLD (RepetitionTime 2, Siemens TrioTim)."
+
+# --- func ---
+[[files]]
+path = "openneuro/ds000228/sub-pixar008/func/sub-pixar008_task-pixar_bold.nii.gz"
+sha256 = "b24f6fa8459fccbd3e828ced9e28c1bb85f085e63ed91e089fe7d59cf0e58372"
+size = 28819420
+tier = "full"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds000228/sub-pixar008/func/sub-pixar008_task-pixar_bold.nii.gz?versionId=_bYD0wGDUMt47YcxCEg2R9ffR7Q8meg_", "https://openneuro.org/crn/datasets/ds000228/snapshots/1.1.1/files/sub-pixar008:func:sub-pixar008_task-pixar_bold.nii.gz"]
+tags = ["nifti", "func", "bold", "pediatric", "real", "panel"]
+description = "BOLD of the 3.5-year-old whose T1w is already in the collection: 168 volumes, TR 2 s, 32 slices in descending order (MRIQC mean FD 0.37 mm, tSNR 66.8)."
+
+[[files]]
+path = "openneuro/ds000228/sub-pixar008/func/sub-pixar008_task-pixar_bold.json"
+sha256 = "9c05657892db6d97867cb45c45c52bd8e396b54c3692763c83ba94cc5a25abd1"
+size = 333033
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds000228/objects/543f5762c0df02615909dc5d51876e9bb266c165?filename=sub-pixar008_task-pixar_bold.json", "https://openneuro.org/crn/datasets/ds000228/snapshots/1.1.1/files/sub-pixar008:func:sub-pixar008_task-pixar_bold.json"]
+tags = ["json", "func", "bold", "panel"]
+description = "BIDS sidecar (330 KB; SliceTiming descending)."

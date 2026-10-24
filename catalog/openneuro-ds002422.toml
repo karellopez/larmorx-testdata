@@ -1,0 +1,176 @@
+# Provenance, licence and file rationale: docs/sources/openneuro-ds002422.md
+
+[collection]
+id = "openneuro-ds002422"
+title = "fMRI: resting state and arithmetic task (OpenNeuro ds002422)"
+licence = "CC0-1.0"
+source_url = "https://openneuro.org/datasets/ds002422/versions/1.1.0"
+version = "1.1.0 (git 4eadb371d5f5118c5764762ac2e3f4b619d11e00)"
+citation = "Panikratova Y, Tomyshev A, Pechenkova E, Vlasova R. fMRI: resting state and arithmetic task. OpenNeuro ds002422 v1.1.0, doi:10.18112/openneuro.ds002422.v1.1.0 (\"This dataset was provided by Ya. Panikratova, A. Tomyshev, E. Pechenkova, and R. Vlasova\")"
+description = "1.5 T Siemens Avanto, subject 02 (75 y, M): MPRAGE T1w (uncompressed), rest and arithmetic BOLD (single-band, interleaved odd-first; the task runs cover only 79 mm), and two GRE phase-difference field maps linked by IntendedFor."
+
+# --- metadata ---
+[[files]]
+path = "openneuro/ds002422/dataset_description.json"
+sha256 = "e77aff4995fa9ceb1836e6359389013cf76a894bb0feaa63ecdfe95d7118c2b4"
+size = 883
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds002422/objects/86109c5a704e07a4f9817d3c8cd1b63d7efbcd9f?filename=dataset_description.json", "https://openneuro.org/crn/datasets/ds002422/snapshots/1.1.0/files/dataset_description.json"]
+tags = ["json", "panel"]
+description = "BIDS dataset description; its License field (CC0) is the licence evidence."
+
+[[files]]
+path = "openneuro/ds002422/participants.tsv"
+sha256 = "ebe8327c4722a28ad6fb5401e0f896793f97d7c50c0a50fda5e96c38576a50ab"
+size = 620
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds002422/objects/c075bae5d24fdfc1e4f49a620db84b074b799778?filename=participants.tsv", "https://openneuro.org/crn/datasets/ds002422/snapshots/1.1.0/files/participants.tsv"]
+tags = ["tsv", "panel"]
+description = "Ages and sexes (sub-02: 75, M)."
+
+[[files]]
+path = "openneuro/ds002422/T1w.json"
+sha256 = "a8f9aa86afb9d98590ac41e286db7f9e5cf324faf7e3fc20bad594552072dfbf"
+size = 839
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds002422/objects/32ec0aa066dbd2e3bbb656ddd7a33ce9da1d2bf8?filename=T1w.json", "https://openneuro.org/crn/datasets/ds002422/snapshots/1.1.0/files/T1w.json"]
+tags = ["json", "anat", "T1w", "panel"]
+description = "Top-level T1w sidecar (MagneticFieldStrength 1.5, Avanto), inherited by sub-02_T1w.nii."
+
+# --- anat ---
+[[files]]
+path = "openneuro/ds002422/sub-02/anat/sub-02_T1w.nii"
+sha256 = "0a408fc318742c973276421c9bf15bd7411cdf55a928ff5c59ce34ba5996173d"
+size = 46137696
+tier = "full"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds002422/sub-02/anat/sub-02_T1w.nii?versionId=90HgL1.QKOChvyt3tFRthrUc9iKHSFgl", "https://openneuro.org/crn/datasets/ds002422/snapshots/1.1.0/files/sub-02:anat:sub-02_T1w.nii"]
+tags = ["nifti", "anat", "T1w", "real", "older-adult", "panel"]
+description = "1.5 T MPRAGE (TR 1.9 s, TI 1.1 s, 1 mm), uncompressed .nii of 46 MB (its size suggests float32 storage; checked at fetch): the panel's low-field anatomy."
+
+# --- func ---
+[[files]]
+path = "openneuro/ds002422/sub-02/func/sub-02_task-rest_bold.nii.gz"
+sha256 = "24cc30e30a480a18d2efd0afd6840580ea48e66a1bacd7c8f41be376b53929e9"
+size = 33865052
+tier = "full"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds002422/sub-02/func/sub-02_task-rest_bold.nii.gz?versionId=6TzeUiDSu0y6ezc_1Lg5s3LVDfir_._K", "https://openneuro.org/crn/datasets/ds002422/snapshots/1.1.0/files/sub-02:func:sub-02_task-rest_bold.nii.gz"]
+tags = ["nifti", "func", "bold", "real", "panel"]
+description = "1.5 T rest BOLD, TR 3.56 s, 36 slices of 3.6 mm (gap 0.18 mm), interleaved odd-first; acquisition (2.99 s) shorter than the TR."
+
+[[files]]
+path = "openneuro/ds002422/sub-02/func/sub-02_task-rest_bold.json"
+sha256 = "dec6351aadfc2194be3c8f6fbca9eff5032e22b866a06b0518d9b8eee7c7d0fb"
+size = 1772
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds002422/objects/326b7a073eaaf3bb974b9e0eff0b9271fab09d4b?filename=sub-02_task-rest_bold.json", "https://openneuro.org/crn/datasets/ds002422/snapshots/1.1.0/files/sub-02:func:sub-02_task-rest_bold.json"]
+tags = ["json", "func", "bold", "panel"]
+description = "BIDS sidecar (SliceTiming, PhaseEncodingDirection j-, TotalReadoutTime)."
+
+[[files]]
+path = "openneuro/ds002422/sub-02/func/sub-02_task-arithm_run-01_bold.nii.gz"
+sha256 = "3e8803c0929ea484ff178088b854714caad2dbeef86e5aaa0210a7ad0874503e"
+size = 25599861
+tier = "full"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds002422/sub-02/func/sub-02_task-arithm_run-01_bold.nii.gz?versionId=5KNM.n0Rl0jUZJiIrRSCr7bFfgDqfwTz", "https://openneuro.org/crn/datasets/ds002422/snapshots/1.1.0/files/sub-02:func:sub-02_task-arithm_run-01_bold.nii.gz"]
+tags = ["nifti", "func", "bold", "real", "edge-case", "panel"]
+description = "1.5 T task BOLD, TR 2.1 s, 24 slices of 3 mm (gap 0.3 mm): partial brain coverage (79 mm slab)."
+
+[[files]]
+path = "openneuro/ds002422/sub-02/func/sub-02_task-arithm_run-01_bold.json"
+sha256 = "1bb18e28d612b8d50e723dde05b2dd06631fbc099253f46d9ce05e7c18f703de"
+size = 2009
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds002422/objects/b1845636b28d3bbde9d289900084149e181d5ec2?filename=sub-02_task-arithm_run-01_bold.json", "https://openneuro.org/crn/datasets/ds002422/snapshots/1.1.0/files/sub-02:func:sub-02_task-arithm_run-01_bold.json"]
+tags = ["json", "func", "bold", "panel"]
+description = "BIDS sidecar."
+
+[[files]]
+path = "openneuro/ds002422/sub-02/func/sub-02_task-arithm_run-02_bold.nii.gz"
+sha256 = "9c9ff62a44d27868b73f79e527706b8ce45ab1fc4459d8dc7735827bf3c845da"
+size = 25640870
+tier = "full"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds002422/sub-02/func/sub-02_task-arithm_run-02_bold.nii.gz?versionId=bf5EYprWr213fAzaCnXPPJ4m3YNsuOSE", "https://openneuro.org/crn/datasets/ds002422/snapshots/1.1.0/files/sub-02:func:sub-02_task-arithm_run-02_bold.nii.gz"]
+tags = ["nifti", "func", "bold", "real", "panel"]
+description = "Second task run; included so that every IntendedFor target of the run-01 field map exists."
+
+[[files]]
+path = "openneuro/ds002422/sub-02/func/sub-02_task-arithm_run-02_bold.json"
+sha256 = "8364983df135eeeab7c002d3771a6e2b298486b1d47383f52174b1a775674ce0"
+size = 2009
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds002422/objects/0147ff8a54e00c8693bd8ac79ec0e863d2f96aaa?filename=sub-02_task-arithm_run-02_bold.json", "https://openneuro.org/crn/datasets/ds002422/snapshots/1.1.0/files/sub-02:func:sub-02_task-arithm_run-02_bold.json"]
+tags = ["json", "func", "bold", "panel"]
+description = "BIDS sidecar."
+
+# --- fmap ---
+[[files]]
+path = "openneuro/ds002422/sub-02/fmap/sub-02_run-01_phasediff.nii"
+sha256 = "e0c3d483c72cc617537b33b3f724c422b32230ad668c36efa64f12efd53d5fd4"
+size = 196960
+tier = "full"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds002422/sub-02/fmap/sub-02_run-01_phasediff.nii?versionId=AIbbru2BvdDGmmcq1pqYOiykag7I.lwd", "https://openneuro.org/crn/datasets/ds002422/snapshots/1.1.0/files/sub-02:fmap:sub-02_run-01_phasediff.nii"]
+tags = ["nifti", "fmap", "phasediff", "real", "panel"]
+description = "1.5 T GRE phase difference (EchoTime1 4.76 ms, EchoTime2 9.52 ms), IntendedFor both task runs; uncompressed."
+
+[[files]]
+path = "openneuro/ds002422/sub-02/fmap/sub-02_run-01_phasediff.json"
+sha256 = "e11bad18538d22e1ca837086132213ddd9526d8dc5cdeb63aacbd9ebb30f0a1b"
+size = 189
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds002422/objects/ae377ae1f58d4d0d6acea3b036576f82d3271eae?filename=sub-02_run-01_phasediff.json", "https://openneuro.org/crn/datasets/ds002422/snapshots/1.1.0/files/sub-02:fmap:sub-02_run-01_phasediff.json"]
+tags = ["json", "fmap", "phasediff", "panel"]
+description = "Minimal sidecar: EchoTime1, EchoTime2, IntendedFor only."
+
+[[files]]
+path = "openneuro/ds002422/sub-02/fmap/sub-02_run-01_magnitude1.nii"
+sha256 = "c2e62cd87471794981873728dd7abd316471115e4674c8868386a637728dfdcf"
+size = 196960
+tier = "full"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds002422/sub-02/fmap/sub-02_run-01_magnitude1.nii?versionId=OB5zk4Qi2ytPebJbulvTslgGUCJ10FWL", "https://openneuro.org/crn/datasets/ds002422/snapshots/1.1.0/files/sub-02:fmap:sub-02_run-01_magnitude1.nii"]
+tags = ["nifti", "fmap", "magnitude1", "real", "panel"]
+description = "Magnitude, first echo (no sidecar)."
+
+[[files]]
+path = "openneuro/ds002422/sub-02/fmap/sub-02_run-01_magnitude2.nii"
+sha256 = "80b3278cc44c392f775ec67301b7a945c5568194a45f69dc2debeead928ae14e"
+size = 196960
+tier = "full"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds002422/sub-02/fmap/sub-02_run-01_magnitude2.nii?versionId=EGxDEWzQU_0ajRcWofAQ.WCUjLImjYlX", "https://openneuro.org/crn/datasets/ds002422/snapshots/1.1.0/files/sub-02:fmap:sub-02_run-01_magnitude2.nii"]
+tags = ["nifti", "fmap", "magnitude2", "real", "panel"]
+description = "Magnitude, second echo (no sidecar)."
+
+[[files]]
+path = "openneuro/ds002422/sub-02/fmap/sub-02_run-02_phasediff.nii"
+sha256 = "e1fe498f5b4c6c1a5d4c4125c23d90f1a5f6c46b60819a195431f050cbe66ae1"
+size = 295264
+tier = "full"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds002422/sub-02/fmap/sub-02_run-02_phasediff.nii?versionId=FCGrQTsTyvpY58k6Wftfxy_jPviYGErw", "https://openneuro.org/crn/datasets/ds002422/snapshots/1.1.0/files/sub-02:fmap:sub-02_run-02_phasediff.nii"]
+tags = ["nifti", "fmap", "phasediff", "real", "panel"]
+description = "Phase difference with the rest run's geometry, IntendedFor the rest BOLD."
+
+[[files]]
+path = "openneuro/ds002422/sub-02/fmap/sub-02_run-02_phasediff.json"
+sha256 = "9a67c76b7515cce954e167f3b4ef04c25ea49260c138d824ebc319878f606da2"
+size = 111
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds002422/objects/ee85e6e394e436a575c446db89e6584c10715514?filename=sub-02_run-02_phasediff.json", "https://openneuro.org/crn/datasets/ds002422/snapshots/1.1.0/files/sub-02:fmap:sub-02_run-02_phasediff.json"]
+tags = ["json", "fmap", "phasediff", "panel"]
+description = "Minimal sidecar."
+
+[[files]]
+path = "openneuro/ds002422/sub-02/fmap/sub-02_run-02_magnitude1.nii"
+sha256 = "6dd23bf3da900e5c303e795aec2b20318c4493652e6b036719b42a88f982ae87"
+size = 295264
+tier = "full"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds002422/sub-02/fmap/sub-02_run-02_magnitude1.nii?versionId=HWsoFAgN4x4uR7mN5nXQk5AyZHkIRWx9", "https://openneuro.org/crn/datasets/ds002422/snapshots/1.1.0/files/sub-02:fmap:sub-02_run-02_magnitude1.nii"]
+tags = ["nifti", "fmap", "magnitude1", "real", "panel"]
+description = "Magnitude, first echo."
+
+[[files]]
+path = "openneuro/ds002422/sub-02/fmap/sub-02_run-02_magnitude2.nii"
+sha256 = "1d6037cdf128ee76f3dc827e7f79620e0e2e1b504339fb17bb2b35b59d967266"
+size = 295264
+tier = "full"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds002422/sub-02/fmap/sub-02_run-02_magnitude2.nii?versionId=cOP3TOdWSQeg.4fTou39fspA1JFU9EZf", "https://openneuro.org/crn/datasets/ds002422/snapshots/1.1.0/files/sub-02:fmap:sub-02_run-02_magnitude2.nii"]
+tags = ["nifti", "fmap", "magnitude2", "real", "panel"]
+description = "Magnitude, second echo."
