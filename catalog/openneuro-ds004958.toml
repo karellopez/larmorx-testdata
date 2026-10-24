@@ -7,7 +7,7 @@ licence = "CC0-1.0"
 source_url = "https://openneuro.org/datasets/ds004958/versions/1.0.0"
 version = "1.0.0 (git 43b3eaecc10fc6d7a1d394d1eabafb4f6d8a22bb)"
 citation = "Greve DN, Fischl B. The FreeSurfer Maintenance Dataset. OpenNeuro ds004958 v1.0.0, doi:10.18112/openneuro.ds004958.v1.0.0 (FreeSurfer Maintenance grant R01EB023281; https://surfer.nmr.mgh.harvard.edu/fswiki/FsmData)"
-description = "HCP/ABCD-style Siemens Prisma session of subject fsm02cd (25 y): 563-volume multiband-8 resting-state BOLD (TR 0.8 s) with its single-band reference, a spin-echo blip-up/blip-down pair and a GRE phase-difference field map (neither linked to the BOLD), 3 T MP2RAGE (UNIT1), 4-echo MPRAGE with navigators (echo-1 magnitude and the RMS combination) and a T2-SPACE; defaced with MiDeFace."
+description = "HCP/ABCD-style Siemens Prisma session of subject fsm64ps (68 y, F): 600-volume multiband-8 resting-state BOLD (TR 0.8 s) with its single-band reference, a spin-echo blip-up/blip-down pair and a GRE phase-difference field map (neither linked to the BOLD), 3 T MP2RAGE (UNIT1), 4-echo MPRAGE with navigators (echo-1 magnitude and the RMS combination) and a T2-SPACE; defaced with MiDeFace. sub-fsm02cd, the first choice, was replaced: its BOLD is truncated as published."
 
 # --- metadata ---
 [[files]]
@@ -26,205 +26,205 @@ size = 879
 tier = "smoke"
 urls = ["https://s3.amazonaws.com/openneuro.org/ds004958/participants.tsv?versionId=CIjgND5RMvRJnGmg4z6c409R.DBgSnRx", "https://openneuro.org/crn/datasets/ds004958/snapshots/1.0.0/files/participants.tsv"]
 tags = ["tsv", "panel"]
-description = "Ages and sexes (sub-fsm02cd: 25, F)."
+description = "Ages and sexes (sub-fsm64ps: 68, F)."
 
 # --- func ---
 [[files]]
-path = "openneuro/ds004958/sub-fsm02cd/func/sub-fsm02cd_task-rest_bold.nii.gz"
-sha256 = "2be5a43cd3542788d5c671ced3db02c766fed0fff6a78a50ef5abb49605e4e6e"
-size = 114294784
+path = "openneuro/ds004958/sub-fsm64ps/func/sub-fsm64ps_task-rest_bold.nii.gz"
+sha256 = "704017aedd011d9df74e4570758a46190948b1651abc352f70bd5ff1bd930526"
+size = 660592207
 tier = "full"
-urls = ["https://s3.amazonaws.com/openneuro.org/ds004958/sub-fsm02cd/func/sub-fsm02cd_task-rest_bold.nii.gz?versionId=IsP5nfE3KK76sX9ojh.T143CRQZFN8PH", "https://openneuro.org/crn/datasets/ds004958/snapshots/1.0.0/files/sub-fsm02cd:func:sub-fsm02cd_task-rest_bold.nii.gz"]
+urls = ["https://s3.amazonaws.com/openneuro.org/ds004958/sub-fsm64ps/func/sub-fsm64ps_task-rest_bold.nii.gz?versionId=NJ0oeaFzA4Q_Kf4936IFct71VJEgYMUW", "https://openneuro.org/crn/datasets/ds004958/snapshots/1.0.0/files/sub-fsm64ps%3Afunc%3Asub-fsm64ps_task-rest_bold.nii.gz"]
 tags = ["nifti", "func", "bold", "multiband", "real", "panel"]
-description = "Multiband-8 rest BOLD, 104x104x72x563 at 2 mm (dcmstack shape in the sidecar), TR 0.8 s, PhaseEncodingDirection j-, TotalReadoutTime 0.0597 s, interleaved within band (9 distinct slice times). The panel's high-acceleration and long run."
+description = "Multiband-8 rest BOLD, 104x104x72x600 at 2 mm (uint16; dcmstack shape in the sidecar), TR 0.8 s, PhaseEncodingDirection j-, TotalReadoutTime 0.0597 s, interleaved within band (9 distinct slice times). The panel's highest acceleration."
 
 [[files]]
-path = "openneuro/ds004958/sub-fsm02cd/func/sub-fsm02cd_task-rest_bold.json"
-sha256 = "21230fca75571a9cb868fd63832013dc7208cdc336df290326ff271351582b93"
-size = 95353
+path = "openneuro/ds004958/sub-fsm64ps/func/sub-fsm64ps_task-rest_bold.json"
+sha256 = "0d956cdcd004179b2961a40d621ac0270d31a1040bc805fecb4cd555a735dcab"
+size = 100160
 tier = "smoke"
-urls = ["https://s3.amazonaws.com/openneuro.org/ds004958/sub-fsm02cd/func/sub-fsm02cd_task-rest_bold.json?versionId=29sx0BgQKdSgIGy4dGAkJdviomriuyMT", "https://openneuro.org/crn/datasets/ds004958/snapshots/1.0.0/files/sub-fsm02cd:func:sub-fsm02cd_task-rest_bold.json"]
+urls = ["https://s3.amazonaws.com/openneuro.org/ds004958/sub-fsm64ps/func/sub-fsm64ps_task-rest_bold.json?versionId=H1z9v31HUUATAlFSbFjNi46ckVmT5cPC", "https://openneuro.org/crn/datasets/ds004958/snapshots/1.0.0/files/sub-fsm64ps%3Afunc%3Asub-fsm64ps_task-rest_bold.json"]
 tags = ["json", "func", "bold", "panel"]
 description = "BIDS sidecar of the rest BOLD (95 KB, dcmstack metadata included)."
 
 [[files]]
-path = "openneuro/ds004958/sub-fsm02cd/func/sub-fsm02cd_task-rest_sbref.nii.gz"
-sha256 = "52cad1e669d91f97817f3cfe90b213a58331be5e635d20253f269d6803e6dfb4"
-size = 1220989
+path = "openneuro/ds004958/sub-fsm64ps/func/sub-fsm64ps_task-rest_sbref.nii.gz"
+sha256 = "1258741f225e0f584cc2ba48141314774a1ac31070e6ec04eecbd12e140a0bda"
+size = 1201880
 tier = "full"
-urls = ["https://s3.amazonaws.com/openneuro.org/ds004958/sub-fsm02cd/func/sub-fsm02cd_task-rest_sbref.nii.gz?versionId=2fzgXy_IpxTZ5BfJAVqcdSmb7p.1OVoY", "https://openneuro.org/crn/datasets/ds004958/snapshots/1.0.0/files/sub-fsm02cd:func:sub-fsm02cd_task-rest_sbref.nii.gz"]
+urls = ["https://s3.amazonaws.com/openneuro.org/ds004958/sub-fsm64ps/func/sub-fsm64ps_task-rest_sbref.nii.gz?versionId=ZST4euP4dLs6RqnJptugcmgNVvnRJN8o", "https://openneuro.org/crn/datasets/ds004958/snapshots/1.0.0/files/sub-fsm64ps%3Afunc%3Asub-fsm64ps_task-rest_sbref.nii.gz"]
 tags = ["nifti", "func", "sbref", "real", "panel"]
 description = "Single-band reference of the rest BOLD (fMRIPrep's boldref source)."
 
 [[files]]
-path = "openneuro/ds004958/sub-fsm02cd/func/sub-fsm02cd_task-rest_sbref.json"
-sha256 = "65dd7c86d72022ab8a3654cf677f89ae00228527e6005c482e542924706ffda1"
-size = 4073
+path = "openneuro/ds004958/sub-fsm64ps/func/sub-fsm64ps_task-rest_sbref.json"
+sha256 = "3eb3afe2f3dd7714887b71ebc6d9b759d67b05ab258237470f35a78d0f075655"
+size = 4087
 tier = "smoke"
-urls = ["https://s3.amazonaws.com/openneuro.org/ds004958/sub-fsm02cd/func/sub-fsm02cd_task-rest_sbref.json?versionId=yEswS4ocGNki8.letzDf5i97EMejUha0", "https://openneuro.org/crn/datasets/ds004958/snapshots/1.0.0/files/sub-fsm02cd:func:sub-fsm02cd_task-rest_sbref.json"]
+urls = ["https://s3.amazonaws.com/openneuro.org/ds004958/sub-fsm64ps/func/sub-fsm64ps_task-rest_sbref.json?versionId=fCHQPvdJK9xaCvmG0HkCOdUVAgDsCJMf", "https://openneuro.org/crn/datasets/ds004958/snapshots/1.0.0/files/sub-fsm64ps%3Afunc%3Asub-fsm64ps_task-rest_sbref.json"]
 tags = ["json", "func", "sbref", "panel"]
 description = "BIDS sidecar of the sbref."
 
 # --- fmap ---
 [[files]]
-path = "openneuro/ds004958/sub-fsm02cd/fmap/sub-fsm02cd_acq-se_dir-AP_epi.nii.gz"
-sha256 = "9e168eebab0f40d00f8004a31be09bd763a817f73ddeaac4df8d7833efdb28c8"
-size = 3687314
+path = "openneuro/ds004958/sub-fsm64ps/fmap/sub-fsm64ps_acq-se_dir-AP_epi.nii.gz"
+sha256 = "1fb2341b56cd16f756d417960eaa5e4f54f2c8909e49bc5f66630cc13a21086f"
+size = 3671895
 tier = "full"
-urls = ["https://s3.amazonaws.com/openneuro.org/ds004958/sub-fsm02cd/fmap/sub-fsm02cd_acq-se_dir-AP_epi.nii.gz?versionId=M9_uro3uyiFx6Yrjko05fmkq90n60LZI", "https://openneuro.org/crn/datasets/ds004958/snapshots/1.0.0/files/sub-fsm02cd:fmap:sub-fsm02cd_acq-se_dir-AP_epi.nii.gz"]
+urls = ["https://s3.amazonaws.com/openneuro.org/ds004958/sub-fsm64ps/fmap/sub-fsm64ps_acq-se_dir-AP_epi.nii.gz?versionId=WNFpbRdSAhAhQtlAa5Xgidcj1vU.AudT", "https://openneuro.org/crn/datasets/ds004958/snapshots/1.0.0/files/sub-fsm64ps%3Afmap%3Asub-fsm64ps_acq-se_dir-AP_epi.nii.gz"]
 tags = ["nifti", "fmap", "epi", "real", "panel"]
 description = "HCP SpinEchoFieldMap_AP (j-, TotalReadoutTime 0.0597 s, the BOLD's readout); no IntendedFor/B0FieldIdentifier, so fMRIPrep does not use it."
 
 [[files]]
-path = "openneuro/ds004958/sub-fsm02cd/fmap/sub-fsm02cd_acq-se_dir-AP_epi.json"
-sha256 = "48656d864cceee770b76e3f2ba212dcedf6b47a90e428c0beb1d281e3e5f5c5e"
-size = 4741
+path = "openneuro/ds004958/sub-fsm64ps/fmap/sub-fsm64ps_acq-se_dir-AP_epi.json"
+sha256 = "8f2e0f71e4a28022732d3781da1b74c6ac2143b37713be5825a054eebe624405"
+size = 4842
 tier = "smoke"
-urls = ["https://s3.amazonaws.com/openneuro.org/ds004958/sub-fsm02cd/fmap/sub-fsm02cd_acq-se_dir-AP_epi.json?versionId=jxDnAW1uee_8C3npedzpDbYiZ02wS_sY", "https://openneuro.org/crn/datasets/ds004958/snapshots/1.0.0/files/sub-fsm02cd:fmap:sub-fsm02cd_acq-se_dir-AP_epi.json"]
+urls = ["https://s3.amazonaws.com/openneuro.org/ds004958/sub-fsm64ps/fmap/sub-fsm64ps_acq-se_dir-AP_epi.json?versionId=UBVJfzfjSAo8o8K0wUxYgQlUJp4rqH.p", "https://openneuro.org/crn/datasets/ds004958/snapshots/1.0.0/files/sub-fsm64ps%3Afmap%3Asub-fsm64ps_acq-se_dir-AP_epi.json"]
 tags = ["json", "fmap", "epi", "panel"]
 description = "BIDS sidecar of the AP spin-echo field map."
 
 [[files]]
-path = "openneuro/ds004958/sub-fsm02cd/fmap/sub-fsm02cd_acq-se_dir-PA_epi.nii.gz"
-sha256 = "8ca5e319d7d4ae378bf4bf6c9701f7dece219d96fa2926849a1c7fedeba1141d"
-size = 3628710
+path = "openneuro/ds004958/sub-fsm64ps/fmap/sub-fsm64ps_acq-se_dir-PA_epi.nii.gz"
+sha256 = "3fd8e5c99029eb03f0601ce41b73c003b1467328c97d5b6de88c5bc3aca08b1d"
+size = 3637517
 tier = "full"
-urls = ["https://s3.amazonaws.com/openneuro.org/ds004958/sub-fsm02cd/fmap/sub-fsm02cd_acq-se_dir-PA_epi.nii.gz?versionId=hC2LW2IVi_gJyC5uoQP4wrONpYW1O4dx", "https://openneuro.org/crn/datasets/ds004958/snapshots/1.0.0/files/sub-fsm02cd:fmap:sub-fsm02cd_acq-se_dir-PA_epi.nii.gz"]
+urls = ["https://s3.amazonaws.com/openneuro.org/ds004958/sub-fsm64ps/fmap/sub-fsm64ps_acq-se_dir-PA_epi.nii.gz?versionId=rxHdxmyW_seCI_eXPimgOtE6hczN0hNN", "https://openneuro.org/crn/datasets/ds004958/snapshots/1.0.0/files/sub-fsm64ps%3Afmap%3Asub-fsm64ps_acq-se_dir-PA_epi.nii.gz"]
 tags = ["nifti", "fmap", "epi", "real", "panel"]
 description = "Reversed-blip partner (PhaseEncodingDirection j)."
 
 [[files]]
-path = "openneuro/ds004958/sub-fsm02cd/fmap/sub-fsm02cd_acq-se_dir-PA_epi.json"
-sha256 = "ddedbefdc707359c4b3cb99fb466a28a2cdc10b3907f33b66a8c9b26e304b1c7"
-size = 4826
+path = "openneuro/ds004958/sub-fsm64ps/fmap/sub-fsm64ps_acq-se_dir-PA_epi.json"
+sha256 = "ad6fbf2230a58b40003559e17332c29d478a62580efe3a8562580f6a6957594a"
+size = 4754
 tier = "smoke"
-urls = ["https://s3.amazonaws.com/openneuro.org/ds004958/sub-fsm02cd/fmap/sub-fsm02cd_acq-se_dir-PA_epi.json?versionId=xW1MYT1cGDS9pf6kJsPPfZzHs1e9qCAf", "https://openneuro.org/crn/datasets/ds004958/snapshots/1.0.0/files/sub-fsm02cd:fmap:sub-fsm02cd_acq-se_dir-PA_epi.json"]
+urls = ["https://s3.amazonaws.com/openneuro.org/ds004958/sub-fsm64ps/fmap/sub-fsm64ps_acq-se_dir-PA_epi.json?versionId=EyArXtag.UsHB2ecB1gzrkD9clfV9hvv", "https://openneuro.org/crn/datasets/ds004958/snapshots/1.0.0/files/sub-fsm64ps%3Afmap%3Asub-fsm64ps_acq-se_dir-PA_epi.json"]
 tags = ["json", "fmap", "epi", "panel"]
 description = "BIDS sidecar of the PA spin-echo field map."
 
 [[files]]
-path = "openneuro/ds004958/sub-fsm02cd/fmap/sub-fsm02cd_acq-gre_magnitude1.nii.gz"
-sha256 = "e3ed3f0dcd481ab7be83f911e04f85334b43dabaa5f75bf0d09ad771efa48edf"
-size = 346900
+path = "openneuro/ds004958/sub-fsm64ps/fmap/sub-fsm64ps_acq-gre_magnitude1.nii.gz"
+sha256 = "6d83b9b83a4f52b2d19f8ba9bdac523ce671c9df863325a78aedb6457b38be5f"
+size = 364090
 tier = "full"
-urls = ["https://s3.amazonaws.com/openneuro.org/ds004958/sub-fsm02cd/fmap/sub-fsm02cd_acq-gre_magnitude1.nii.gz?versionId=8e0P4AOzq4eR5C267ENBG2BMAKGJZdAR", "https://openneuro.org/crn/datasets/ds004958/snapshots/1.0.0/files/sub-fsm02cd:fmap:sub-fsm02cd_acq-gre_magnitude1.nii.gz"]
+urls = ["https://s3.amazonaws.com/openneuro.org/ds004958/sub-fsm64ps/fmap/sub-fsm64ps_acq-gre_magnitude1.nii.gz?versionId=482Gwngr5eoa8DGpN7p71XAegeTPpnVX", "https://openneuro.org/crn/datasets/ds004958/snapshots/1.0.0/files/sub-fsm64ps%3Afmap%3Asub-fsm64ps_acq-gre_magnitude1.nii.gz"]
 tags = ["nifti", "fmap", "magnitude1", "real", "panel"]
 description = "GRE field-map magnitude, first echo."
 
 [[files]]
-path = "openneuro/ds004958/sub-fsm02cd/fmap/sub-fsm02cd_acq-gre_magnitude1.json"
-sha256 = "4c0d82960127eb02eca0638c6f44334e8f126192fc895049eb3bc18c5dff4e91"
-size = 3017
+path = "openneuro/ds004958/sub-fsm64ps/fmap/sub-fsm64ps_acq-gre_magnitude1.json"
+sha256 = "8e44d74512ee9574d773f03bd6bdb8fd5d50eda4098adb3970e6235e26291b5c"
+size = 3045
 tier = "smoke"
-urls = ["https://s3.amazonaws.com/openneuro.org/ds004958/sub-fsm02cd/fmap/sub-fsm02cd_acq-gre_magnitude1.json?versionId=2JAIs.p.U8Lkl4wv7N9YsXFGTrLgtUb1", "https://openneuro.org/crn/datasets/ds004958/snapshots/1.0.0/files/sub-fsm02cd:fmap:sub-fsm02cd_acq-gre_magnitude1.json"]
+urls = ["https://s3.amazonaws.com/openneuro.org/ds004958/sub-fsm64ps/fmap/sub-fsm64ps_acq-gre_magnitude1.json?versionId=srVKIo8q6c0f2b1sBJctMgttgG9D8IZQ", "https://openneuro.org/crn/datasets/ds004958/snapshots/1.0.0/files/sub-fsm64ps%3Afmap%3Asub-fsm64ps_acq-gre_magnitude1.json"]
 tags = ["json", "fmap", "magnitude1", "panel"]
 description = "BIDS sidecar of magnitude1."
 
 [[files]]
-path = "openneuro/ds004958/sub-fsm02cd/fmap/sub-fsm02cd_acq-gre_magnitude2.nii.gz"
-sha256 = "2ed0dc3a493a0a05feee2a9ff8bfc95ff6d1b15c71115d319657c971378abb0b"
-size = 342544
+path = "openneuro/ds004958/sub-fsm64ps/fmap/sub-fsm64ps_acq-gre_magnitude2.nii.gz"
+sha256 = "aeb37df994f86e71c4c501800373aadc0b4dea1f473640911f8e56ac556b1668"
+size = 359572
 tier = "full"
-urls = ["https://s3.amazonaws.com/openneuro.org/ds004958/sub-fsm02cd/fmap/sub-fsm02cd_acq-gre_magnitude2.nii.gz?versionId=guXnrUQ8.tBb44VUilrIm6JRFQcr3uDi", "https://openneuro.org/crn/datasets/ds004958/snapshots/1.0.0/files/sub-fsm02cd:fmap:sub-fsm02cd_acq-gre_magnitude2.nii.gz"]
+urls = ["https://s3.amazonaws.com/openneuro.org/ds004958/sub-fsm64ps/fmap/sub-fsm64ps_acq-gre_magnitude2.nii.gz?versionId=S22f7TjlDUAizU02AEvx6XL3rcJ8R0ZN", "https://openneuro.org/crn/datasets/ds004958/snapshots/1.0.0/files/sub-fsm64ps%3Afmap%3Asub-fsm64ps_acq-gre_magnitude2.nii.gz"]
 tags = ["nifti", "fmap", "magnitude2", "real", "panel"]
 description = "GRE field-map magnitude, second echo."
 
 [[files]]
-path = "openneuro/ds004958/sub-fsm02cd/fmap/sub-fsm02cd_acq-gre_magnitude2.json"
-sha256 = "bf9014bf6ab6f7cd45f8de49a7b45a665f674ad5adaf1860d13aacebcd5f2aca"
-size = 3018
+path = "openneuro/ds004958/sub-fsm64ps/fmap/sub-fsm64ps_acq-gre_magnitude2.json"
+sha256 = "30bc4fb8949dd4ca8c743e7f9a1a66578dccc0e4203b77c573ace6d27149d340"
+size = 3048
 tier = "smoke"
-urls = ["https://s3.amazonaws.com/openneuro.org/ds004958/sub-fsm02cd/fmap/sub-fsm02cd_acq-gre_magnitude2.json?versionId=E8N30.U1mA5q2tyINpYquvZKgrbVDCR1", "https://openneuro.org/crn/datasets/ds004958/snapshots/1.0.0/files/sub-fsm02cd:fmap:sub-fsm02cd_acq-gre_magnitude2.json"]
+urls = ["https://s3.amazonaws.com/openneuro.org/ds004958/sub-fsm64ps/fmap/sub-fsm64ps_acq-gre_magnitude2.json?versionId=U7Z9r9xuYPv9JpwCGlEw.i3iTZyKsQv2", "https://openneuro.org/crn/datasets/ds004958/snapshots/1.0.0/files/sub-fsm64ps%3Afmap%3Asub-fsm64ps_acq-gre_magnitude2.json"]
 tags = ["json", "fmap", "magnitude2", "panel"]
 description = "BIDS sidecar of magnitude2."
 
 [[files]]
-path = "openneuro/ds004958/sub-fsm02cd/fmap/sub-fsm02cd_acq-gre_phasediff.nii.gz"
-sha256 = "b27e93ed76df6ed402e77044f7ee24a7c9172f5c9c96b814446bf22932184754"
-size = 458277
+path = "openneuro/ds004958/sub-fsm64ps/fmap/sub-fsm64ps_acq-gre_phasediff.nii.gz"
+sha256 = "88c4120823a0db077c08523e808ba97b8cd256a0ffca56d0261d07116daa0c89"
+size = 472239
 tier = "full"
-urls = ["https://s3.amazonaws.com/openneuro.org/ds004958/sub-fsm02cd/fmap/sub-fsm02cd_acq-gre_phasediff.nii.gz?versionId=VYHwKGyXjVdLiIlfZP3UBDb32OEl7kpR", "https://openneuro.org/crn/datasets/ds004958/snapshots/1.0.0/files/sub-fsm02cd:fmap:sub-fsm02cd_acq-gre_phasediff.nii.gz"]
+urls = ["https://s3.amazonaws.com/openneuro.org/ds004958/sub-fsm64ps/fmap/sub-fsm64ps_acq-gre_phasediff.nii.gz?versionId=eSaKVeRgzhBqJNjcwUAAzfR0TmU_3H_t", "https://openneuro.org/crn/datasets/ds004958/snapshots/1.0.0/files/sub-fsm64ps%3Afmap%3Asub-fsm64ps_acq-gre_phasediff.nii.gz"]
 tags = ["nifti", "fmap", "phasediff", "real", "panel"]
 description = "GRE phase difference (EchoTime1 4.92 ms, EchoTime2 7.38 ms, PhaseEncodingDirection i): the same session has both field-map kinds, so the two SDC methods can be compared on one subject."
 
 [[files]]
-path = "openneuro/ds004958/sub-fsm02cd/fmap/sub-fsm02cd_acq-gre_phasediff.json"
-sha256 = "384b4c3a544722dfe9869d569a844bd7c06f35600080ac234a70577dce33ada2"
-size = 3843
+path = "openneuro/ds004958/sub-fsm64ps/fmap/sub-fsm64ps_acq-gre_phasediff.json"
+sha256 = "c65dbb56e18c66e08f5c2d75507afedd97e024a63191158a6f133315fd1263f6"
+size = 3875
 tier = "smoke"
-urls = ["https://s3.amazonaws.com/openneuro.org/ds004958/sub-fsm02cd/fmap/sub-fsm02cd_acq-gre_phasediff.json?versionId=yiQDf5zg_pMpuXar1ITnj25f_sPYKWuN", "https://openneuro.org/crn/datasets/ds004958/snapshots/1.0.0/files/sub-fsm02cd:fmap:sub-fsm02cd_acq-gre_phasediff.json"]
+urls = ["https://s3.amazonaws.com/openneuro.org/ds004958/sub-fsm64ps/fmap/sub-fsm64ps_acq-gre_phasediff.json?versionId=UidHlQa5VKttXfd9avUuyH4BUcLwKyMi", "https://openneuro.org/crn/datasets/ds004958/snapshots/1.0.0/files/sub-fsm64ps%3Afmap%3Asub-fsm64ps_acq-gre_phasediff.json"]
 tags = ["json", "fmap", "phasediff", "panel"]
 description = "BIDS sidecar of the phase difference."
 
 # --- anat ---
 [[files]]
-path = "openneuro/ds004958/sub-fsm02cd/anat/sub-fsm02cd_acq-mprageVnav_echo-1_part-mag_T1w.nii.gz"
-sha256 = "794edb163828d283151405741ca2f1df6b33f61151ddec9642ac825db9b0046e"
-size = 13051561
+path = "openneuro/ds004958/sub-fsm64ps/anat/sub-fsm64ps_acq-mprageVnav_echo-1_part-mag_T1w.nii.gz"
+sha256 = "e4f24ec164a951f460a0d1070c62197906b3d5487f7e24a2f6ba2f88d0a9193c"
+size = 14459399
 tier = "full"
-urls = ["https://s3.amazonaws.com/openneuro.org/ds004958/sub-fsm02cd/anat/sub-fsm02cd_acq-mprageVnav_echo-1_part-mag_T1w.nii.gz?versionId=Xn8R7z0LWHE34s5yLJtewce.nR4f.6nC", "https://openneuro.org/crn/datasets/ds004958/snapshots/1.0.0/files/sub-fsm02cd:anat:sub-fsm02cd_acq-mprageVnav_echo-1_part-mag_T1w.nii.gz"]
+urls = ["https://s3.amazonaws.com/openneuro.org/ds004958/sub-fsm64ps/anat/sub-fsm64ps_acq-mprageVnav_echo-1_part-mag_T1w.nii.gz?versionId=of08r7GU6n4oa7X5fuatzqT1oW00mXNq", "https://openneuro.org/crn/datasets/ds004958/snapshots/1.0.0/files/sub-fsm64ps%3Aanat%3Asub-fsm64ps_acq-mprageVnav_echo-1_part-mag_T1w.nii.gz"]
 tags = ["nifti", "anat", "T1w", "real", "panel"]
 description = "4-echo MPRAGE with volumetric navigators, echo-1 magnitude: the only T1w file of the session in the panel, so fMRIPrep (which collects every part-mag T1w) sees one T1w."
 
 [[files]]
-path = "openneuro/ds004958/sub-fsm02cd/anat/sub-fsm02cd_acq-mprageVnav_echo-1_part-mag_T1w.json"
-sha256 = "6e910c36b88819ab3d276a417d949ee3f091beda766dbbb1f47ee83dd8541862"
-size = 2242
+path = "openneuro/ds004958/sub-fsm64ps/anat/sub-fsm64ps_acq-mprageVnav_echo-1_part-mag_T1w.json"
+sha256 = "4edf77ff2fbb265b8436c205976798004a062bf8cbef8a29d59e709d284e3b26"
+size = 2253
 tier = "smoke"
-urls = ["https://s3.amazonaws.com/openneuro.org/ds004958/sub-fsm02cd/anat/sub-fsm02cd_acq-mprageVnav_echo-1_part-mag_T1w.json?versionId=xi4O61IVefCpq65fdsIX0y7olSi_sQRU", "https://openneuro.org/crn/datasets/ds004958/snapshots/1.0.0/files/sub-fsm02cd:anat:sub-fsm02cd_acq-mprageVnav_echo-1_part-mag_T1w.json"]
+urls = ["https://s3.amazonaws.com/openneuro.org/ds004958/sub-fsm64ps/anat/sub-fsm64ps_acq-mprageVnav_echo-1_part-mag_T1w.json?versionId=xxSnEspkildFQ4xRuT0fd6MJZ3L8VmSO", "https://openneuro.org/crn/datasets/ds004958/snapshots/1.0.0/files/sub-fsm64ps%3Aanat%3Asub-fsm64ps_acq-mprageVnav_echo-1_part-mag_T1w.json"]
 tags = ["json", "anat", "T1w", "panel"]
 description = "BIDS sidecar of the echo-1 MPRAGE."
 
 [[files]]
-path = "openneuro/ds004958/sub-fsm02cd/anat/sub-fsm02cd_acq-mprageVnav_T1wRMS.nii.gz"
-sha256 = "32e88ce332adc79d2e7b3c4c1a362664f8b65f37fe62a82bfc6fd55576c22103"
-size = 12190962
+path = "openneuro/ds004958/sub-fsm64ps/anat/sub-fsm64ps_acq-mprageVnav_T1wRMS.nii.gz"
+sha256 = "fd7395fa431b649d923855daca045de4b665aae41f8218449ef414efa07933c7"
+size = 13693324
 tier = "full"
-urls = ["https://s3.amazonaws.com/openneuro.org/ds004958/sub-fsm02cd/anat/sub-fsm02cd_acq-mprageVnav_T1wRMS.nii.gz?versionId=dL2Fh2VEi_f9SAw.wXKTdNfTOl5InAtc", "https://openneuro.org/crn/datasets/ds004958/snapshots/1.0.0/files/sub-fsm02cd:anat:sub-fsm02cd_acq-mprageVnav_T1wRMS.nii.gz"]
+urls = ["https://s3.amazonaws.com/openneuro.org/ds004958/sub-fsm64ps/anat/sub-fsm64ps_acq-mprageVnav_T1wRMS.nii.gz?versionId=l_q_atB1mbw0M7PiafNL8LyyAH4ImVPH", "https://openneuro.org/crn/datasets/ds004958/snapshots/1.0.0/files/sub-fsm64ps%3Aanat%3Asub-fsm64ps_acq-mprageVnav_T1wRMS.nii.gz"]
 tags = ["nifti", "anat", "real", "panel"]
 description = "Root-mean-square combination of the 4 MPRAGE echoes (FreeSurfer's usual input; non-BIDS suffix, ignored by fMRIPrep)."
 
 [[files]]
-path = "openneuro/ds004958/sub-fsm02cd/anat/sub-fsm02cd_acq-mprageVnav_T1wRMS.json"
-sha256 = "55a51ff26001b7bcff402f9955862ffe99c99ab421eae06bb315ff79d79ecd1f"
-size = 3040
+path = "openneuro/ds004958/sub-fsm64ps/anat/sub-fsm64ps_acq-mprageVnav_T1wRMS.json"
+sha256 = "0c290a6b566027d832212f20a9b8c6533f155710fd1dc3de3c43ccfc6e936197"
+size = 3054
 tier = "smoke"
-urls = ["https://s3.amazonaws.com/openneuro.org/ds004958/sub-fsm02cd/anat/sub-fsm02cd_acq-mprageVnav_T1wRMS.json?versionId=m5FIw4h_YjKRLePllJjDUFaNsrK3B9IP", "https://openneuro.org/crn/datasets/ds004958/snapshots/1.0.0/files/sub-fsm02cd:anat:sub-fsm02cd_acq-mprageVnav_T1wRMS.json"]
+urls = ["https://s3.amazonaws.com/openneuro.org/ds004958/sub-fsm64ps/anat/sub-fsm64ps_acq-mprageVnav_T1wRMS.json?versionId=ZntL1KmgaC2u5gqEWyvsxUpYbsh1Z7ci", "https://openneuro.org/crn/datasets/ds004958/snapshots/1.0.0/files/sub-fsm64ps%3Aanat%3Asub-fsm64ps_acq-mprageVnav_T1wRMS.json"]
 tags = ["json", "anat", "panel"]
 description = "BIDS sidecar of the RMS image."
 
 [[files]]
-path = "openneuro/ds004958/sub-fsm02cd/anat/sub-fsm02cd_acq-mp2rage_UNIT1.nii.gz"
-sha256 = "1751c26d313932c5cc361ceface16d8c45026adc0a07b16e3fd6621c0ecdeeed"
-size = 17383290
+path = "openneuro/ds004958/sub-fsm64ps/anat/sub-fsm64ps_acq-mp2rage_UNIT1.nii.gz"
+sha256 = "84311fe0425f1bf6087d1b1eb515e6aa75c9e0df55fde4d255303b1abe3cad82"
+size = 17368531
 tier = "full"
-urls = ["https://s3.amazonaws.com/openneuro.org/ds004958/sub-fsm02cd/anat/sub-fsm02cd_acq-mp2rage_UNIT1.nii.gz?versionId=zZjJCfGEV45UsKHt_jKqPzNVEF1LkTxY", "https://openneuro.org/crn/datasets/ds004958/snapshots/1.0.0/files/sub-fsm02cd:anat:sub-fsm02cd_acq-mp2rage_UNIT1.nii.gz"]
+urls = ["https://s3.amazonaws.com/openneuro.org/ds004958/sub-fsm64ps/anat/sub-fsm64ps_acq-mp2rage_UNIT1.nii.gz?versionId=Nv4b0e8Vcsrqy1Hc3WDfuY83xXr3jtbV", "https://openneuro.org/crn/datasets/ds004958/snapshots/1.0.0/files/sub-fsm64ps%3Aanat%3Asub-fsm64ps_acq-mp2rage_UNIT1.nii.gz"]
 tags = ["nifti", "anat", "real", "panel"]
 description = "3 T MP2RAGE uniform image (UNIT1, TI 0.7/2.5 s): MP2RAGE contrast and its noisy background at 3 T (the 7 T one is ds005454)."
 
 [[files]]
-path = "openneuro/ds004958/sub-fsm02cd/anat/sub-fsm02cd_acq-mp2rage_UNIT1.json"
-sha256 = "af99c378938057b9cd66ac66af2451d546409c30da30c743974639a0ac91751c"
-size = 2966
+path = "openneuro/ds004958/sub-fsm64ps/anat/sub-fsm64ps_acq-mp2rage_UNIT1.json"
+sha256 = "5b30c2b5efb2fda7bb15376fefd209df7221fab28e384dc440fef759cd8f09d7"
+size = 2968
 tier = "smoke"
-urls = ["https://s3.amazonaws.com/openneuro.org/ds004958/sub-fsm02cd/anat/sub-fsm02cd_acq-mp2rage_UNIT1.json?versionId=C9.mFpcYmHkYaV2bfm9osoFnuqiiXrYE", "https://openneuro.org/crn/datasets/ds004958/snapshots/1.0.0/files/sub-fsm02cd:anat:sub-fsm02cd_acq-mp2rage_UNIT1.json"]
+urls = ["https://s3.amazonaws.com/openneuro.org/ds004958/sub-fsm64ps/anat/sub-fsm64ps_acq-mp2rage_UNIT1.json?versionId=ztE1sDMxFfgs4dO4a42SFMWcYzjsJEHS", "https://openneuro.org/crn/datasets/ds004958/snapshots/1.0.0/files/sub-fsm64ps%3Aanat%3Asub-fsm64ps_acq-mp2rage_UNIT1.json"]
 tags = ["json", "anat", "panel"]
 description = "BIDS sidecar of the UNIT1 image."
 
 [[files]]
-path = "openneuro/ds004958/sub-fsm02cd/anat/sub-fsm02cd_acq-t2spaceVnav_T2w.nii.gz"
-sha256 = "4b1b402a82f79dbb832e9feefe2cbb76dc9521623aa92895c61febd5d7a96345"
-size = 10021808
+path = "openneuro/ds004958/sub-fsm64ps/anat/sub-fsm64ps_acq-t2spaceVnav_T2w.nii.gz"
+sha256 = "d251d26aefacff1474d71e56702532cb223fe160453c148cc37f7fe10eff9add"
+size = 11476907
 tier = "full"
-urls = ["https://s3.amazonaws.com/openneuro.org/ds004958/sub-fsm02cd/anat/sub-fsm02cd_acq-t2spaceVnav_T2w.nii.gz?versionId=g7Uy3WmGFU3d0uM_hlc_JAaZWYA1d2ki", "https://openneuro.org/crn/datasets/ds004958/snapshots/1.0.0/files/sub-fsm02cd:anat:sub-fsm02cd_acq-t2spaceVnav_T2w.nii.gz"]
+urls = ["https://s3.amazonaws.com/openneuro.org/ds004958/sub-fsm64ps/anat/sub-fsm64ps_acq-t2spaceVnav_T2w.nii.gz?versionId=Er_qupUJzadUdJdAlB5tolRhinnqDhmp", "https://openneuro.org/crn/datasets/ds004958/snapshots/1.0.0/files/sub-fsm64ps%3Aanat%3Asub-fsm64ps_acq-t2spaceVnav_T2w.nii.gz"]
 tags = ["nifti", "anat", "T2w", "real", "panel"]
 description = "T2-SPACE with navigators (fMRIPrep/FreeSurfer T2w input)."
 
 [[files]]
-path = "openneuro/ds004958/sub-fsm02cd/anat/sub-fsm02cd_acq-t2spaceVnav_T2w.json"
-sha256 = "a74715dfeee673bd47446193dc1d5789523acf16ce8a87e76535669384a71710"
-size = 3030
+path = "openneuro/ds004958/sub-fsm64ps/anat/sub-fsm64ps_acq-t2spaceVnav_T2w.json"
+sha256 = "bfe690c0e3347756cd6ebd290e104fd5ed025d254d932ba7da068c89dcf5cce3"
+size = 3044
 tier = "smoke"
-urls = ["https://s3.amazonaws.com/openneuro.org/ds004958/sub-fsm02cd/anat/sub-fsm02cd_acq-t2spaceVnav_T2w.json?versionId=..RCIrUBWuYD42fmtp.DRu7csLUIh92X", "https://openneuro.org/crn/datasets/ds004958/snapshots/1.0.0/files/sub-fsm02cd:anat:sub-fsm02cd_acq-t2spaceVnav_T2w.json"]
+urls = ["https://s3.amazonaws.com/openneuro.org/ds004958/sub-fsm64ps/anat/sub-fsm64ps_acq-t2spaceVnav_T2w.json?versionId=wgGsCYs4_yrgdbVJJwmc4nVYeU.xyTvT", "https://openneuro.org/crn/datasets/ds004958/snapshots/1.0.0/files/sub-fsm64ps%3Aanat%3Asub-fsm64ps_acq-t2spaceVnav_T2w.json"]
 tags = ["json", "anat", "T2w", "panel"]
 description = "BIDS sidecar of the T2w."

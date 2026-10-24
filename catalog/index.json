@@ -6407,10 +6407,10 @@
  "openneuro/ds004958/participants.tsv": {
   "format": "tsv"
  },
- "openneuro/ds004958/sub-fsm02cd/anat/sub-fsm02cd_acq-mp2rage_UNIT1.json": {
+ "openneuro/ds004958/sub-fsm64ps/anat/sub-fsm64ps_acq-mp2rage_UNIT1.json": {
   "format": "json"
  },
- "openneuro/ds004958/sub-fsm02cd/anat/sub-fsm02cd_acq-mp2rage_UNIT1.nii.gz": {
+ "openneuro/ds004958/sub-fsm64ps/anat/sub-fsm64ps_acq-mp2rage_UNIT1.nii.gz": {
   "axcodes": "RAS",
   "byte_order": "little",
   "compressed": true,
@@ -6446,10 +6446,10 @@
    1.0
   ]
  },
- "openneuro/ds004958/sub-fsm02cd/anat/sub-fsm02cd_acq-mprageVnav_T1wRMS.json": {
+ "openneuro/ds004958/sub-fsm64ps/anat/sub-fsm64ps_acq-mprageVnav_T1wRMS.json": {
   "format": "json"
  },
- "openneuro/ds004958/sub-fsm02cd/anat/sub-fsm02cd_acq-mprageVnav_T1wRMS.nii.gz": {
+ "openneuro/ds004958/sub-fsm64ps/anat/sub-fsm64ps_acq-mprageVnav_T1wRMS.nii.gz": {
   "axcodes": "RAS",
   "byte_order": "little",
   "compressed": true,
@@ -6485,10 +6485,10 @@
    1.0
   ]
  },
- "openneuro/ds004958/sub-fsm02cd/anat/sub-fsm02cd_acq-mprageVnav_echo-1_part-mag_T1w.json": {
+ "openneuro/ds004958/sub-fsm64ps/anat/sub-fsm64ps_acq-mprageVnav_echo-1_part-mag_T1w.json": {
   "format": "json"
  },
- "openneuro/ds004958/sub-fsm02cd/anat/sub-fsm02cd_acq-mprageVnav_echo-1_part-mag_T1w.nii.gz": {
+ "openneuro/ds004958/sub-fsm64ps/anat/sub-fsm64ps_acq-mprageVnav_echo-1_part-mag_T1w.nii.gz": {
   "axcodes": "RAS",
   "byte_order": "little",
   "compressed": true,
@@ -6524,10 +6524,10 @@
    1.0
   ]
  },
- "openneuro/ds004958/sub-fsm02cd/anat/sub-fsm02cd_acq-t2spaceVnav_T2w.json": {
+ "openneuro/ds004958/sub-fsm64ps/anat/sub-fsm64ps_acq-t2spaceVnav_T2w.json": {
   "format": "json"
  },
- "openneuro/ds004958/sub-fsm02cd/anat/sub-fsm02cd_acq-t2spaceVnav_T2w.nii.gz": {
+ "openneuro/ds004958/sub-fsm64ps/anat/sub-fsm64ps_acq-t2spaceVnav_T2w.nii.gz": {
   "axcodes": "RAS",
   "byte_order": "little",
   "compressed": true,
@@ -6563,10 +6563,10 @@
    1.0
   ]
  },
- "openneuro/ds004958/sub-fsm02cd/fmap/sub-fsm02cd_acq-gre_magnitude1.json": {
+ "openneuro/ds004958/sub-fsm64ps/fmap/sub-fsm64ps_acq-gre_magnitude1.json": {
   "format": "json"
  },
- "openneuro/ds004958/sub-fsm02cd/fmap/sub-fsm02cd_acq-gre_magnitude1.nii.gz": {
+ "openneuro/ds004958/sub-fsm64ps/fmap/sub-fsm64ps_acq-gre_magnitude1.nii.gz": {
   "axcodes": "LAS",
   "byte_order": "little",
   "compressed": true,
@@ -6602,10 +6602,10 @@
    2.0
   ]
  },
- "openneuro/ds004958/sub-fsm02cd/fmap/sub-fsm02cd_acq-gre_magnitude2.json": {
+ "openneuro/ds004958/sub-fsm64ps/fmap/sub-fsm64ps_acq-gre_magnitude2.json": {
   "format": "json"
  },
- "openneuro/ds004958/sub-fsm02cd/fmap/sub-fsm02cd_acq-gre_magnitude2.nii.gz": {
+ "openneuro/ds004958/sub-fsm64ps/fmap/sub-fsm64ps_acq-gre_magnitude2.nii.gz": {
   "axcodes": "LAS",
   "byte_order": "little",
   "compressed": true,
@@ -6641,10 +6641,10 @@
    2.0
   ]
  },
- "openneuro/ds004958/sub-fsm02cd/fmap/sub-fsm02cd_acq-gre_phasediff.json": {
+ "openneuro/ds004958/sub-fsm64ps/fmap/sub-fsm64ps_acq-gre_phasediff.json": {
   "format": "json"
  },
- "openneuro/ds004958/sub-fsm02cd/fmap/sub-fsm02cd_acq-gre_phasediff.nii.gz": {
+ "openneuro/ds004958/sub-fsm64ps/fmap/sub-fsm64ps_acq-gre_phasediff.nii.gz": {
   "axcodes": "LAS",
   "byte_order": "little",
   "compressed": true,
@@ -6680,10 +6680,10 @@
    2.0
   ]
  },
- "openneuro/ds004958/sub-fsm02cd/fmap/sub-fsm02cd_acq-se_dir-AP_epi.json": {
+ "openneuro/ds004958/sub-fsm64ps/fmap/sub-fsm64ps_acq-se_dir-AP_epi.json": {
   "format": "json"
  },
- "openneuro/ds004958/sub-fsm02cd/fmap/sub-fsm02cd_acq-se_dir-AP_epi.nii.gz": {
+ "openneuro/ds004958/sub-fsm64ps/fmap/sub-fsm64ps_acq-se_dir-AP_epi.nii.gz": {
   "axcodes": "LAS",
   "byte_order": "little",
   "compressed": true,
@@ -6721,10 +6721,10 @@
    8.0
   ]
  },
- "openneuro/ds004958/sub-fsm02cd/fmap/sub-fsm02cd_acq-se_dir-PA_epi.json": {
+ "openneuro/ds004958/sub-fsm64ps/fmap/sub-fsm64ps_acq-se_dir-PA_epi.json": {
   "format": "json"
  },
- "openneuro/ds004958/sub-fsm02cd/fmap/sub-fsm02cd_acq-se_dir-PA_epi.nii.gz": {
+ "openneuro/ds004958/sub-fsm64ps/fmap/sub-fsm64ps_acq-se_dir-PA_epi.nii.gz": {
   "axcodes": "LAS",
   "byte_order": "little",
   "compressed": true,
@@ -6762,10 +6762,10 @@
    8.0
   ]
  },
- "openneuro/ds004958/sub-fsm02cd/func/sub-fsm02cd_task-rest_bold.json": {
+ "openneuro/ds004958/sub-fsm64ps/func/sub-fsm64ps_task-rest_bold.json": {
   "format": "json"
  },
- "openneuro/ds004958/sub-fsm02cd/func/sub-fsm02cd_task-rest_bold.nii.gz": {
+ "openneuro/ds004958/sub-fsm64ps/func/sub-fsm64ps_task-rest_bold.nii.gz": {
   "axcodes": "LAS",
   "byte_order": "little",
   "compressed": true,
@@ -6791,7 +6791,7 @@
    104,
    104,
    72,
-   563
+   600
   ],
   "sizeof_hdr": 348,
   "vox_offset": 352.0,
@@ -6803,10 +6803,10 @@
    0.800000011920929
   ]
  },
- "openneuro/ds004958/sub-fsm02cd/func/sub-fsm02cd_task-rest_sbref.json": {
+ "openneuro/ds004958/sub-fsm64ps/func/sub-fsm64ps_task-rest_sbref.json": {
   "format": "json"
  },
- "openneuro/ds004958/sub-fsm02cd/func/sub-fsm02cd_task-rest_sbref.nii.gz": {
+ "openneuro/ds004958/sub-fsm64ps/func/sub-fsm64ps_task-rest_sbref.nii.gz": {
   "axcodes": "LAS",
   "byte_order": "little",
   "compressed": true,
