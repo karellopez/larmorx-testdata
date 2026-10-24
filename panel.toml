@@ -249,7 +249,7 @@ scanner = "Siemens TrioTim, 3 T"
 role = "A chronic left-hemisphere stroke (176 mL) with the authors' manual lesion mask; a sparse picture-naming run (TR 10 s) and a rest run."
 covers = ["3T", "siemens", "single-band", "sparse", "short-run", "ascending", "descending", "no-fmap", "mprage", "t2w", "stroke", "lesion-mask", "fmriprep"]
 fmriprep_run = "ds004884-sub-M2079-noreconall"
-note = "The mask is drawn on the T2w and stored on its grid; the oracle run reads it resampled onto the T1w's grid (larmorx validation/investigations/panel-oracle-runs)."
+note = "The mask is drawn on the T2w and stored on its grid; the catalog keeps it unchanged, and the oracle run reads a derived copy resampled onto the T1w's grid by nearest neighbour through the scanner coordinates (larmorx validation/investigations/panel-oracle-runs/bids_view.py; accepted 2026-10-24)."
 anat = [
   {path = "openneuro/ds004884/sub-M2079/ses-217/anat/sub-M2079_ses-217_acq-tfl3p2_run-3_T1w.nii.gz", defacing = "defaced: the face cut away below the brow; no nose, mouth or eyes", show = "head"},
   {path = "openneuro/ds004884/sub-M2079/ses-217/anat/sub-M2079_ses-217_acq-spc3_run-4_T2w.nii.gz", defacing = "defaced: the face cut away below the brow; no nose, mouth or eyes", show = "head"},

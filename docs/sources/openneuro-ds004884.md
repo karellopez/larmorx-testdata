@@ -35,7 +35,17 @@ fMRIPrep 25.2.6 reads a lesion mask only in the T1w's space (`anat/sub-<label>[_
 
 sub-M2079 (a man of 58 at his stroke, global aphasia, WAB-AQ 25.3 at day 217) is the choice: his T2w and T1w align by their headers to about one voxel. The collection takes the session's T1w, T2w, both BOLD runs, the mask and their sidecars; the diffusion runs are left out.
 
-**For fMRIPrep** the mask must be on the T1w's grid. The catalog keeps the upstream mask untouched; the oracle run's BIDS view (larmorx, `validation/investigations/panel-oracle-runs/bids_view.py`) adds a copy resampled onto the T1w's grid by nearest neighbour through both files' scanner coordinates, without a registration (176,205 voxels, 176.2 mL, the original's volume; it lies on the infarct in the T1w).
+**For fMRIPrep** the mask must be on the T1w's grid. The catalog keeps the upstream mask
+unchanged. The oracle run `ds004884-sub-M2079-noreconall` reads a **derived input**, accepted by the
+larmorx orchestrator on 2026-10-24: the mask resampled onto the T1w's grid
+(`sub-M2079_ses-217_acq-tfl3p2_run-3_T1w`) by nearest neighbour through both files' scanner
+coordinates, without a registration, written by a committed script (larmorx
+`validation/investigations/panel-oracle-runs/bids_view.py`, `mask_on_grid`) into the run's BIDS
+view as `sub-M2079/ses-217/anat/sub-M2079_ses-217_label-lesion_roi.nii.gz` (176,205 voxels,
+176.2 mL, the original's volume; it lies on the infarct in the T1w; SHA-256
+`02440da7ebdb5625ce344e4997bd52545a656dc81b544c78c14514574cf962d0`; the script's commit is in the run's `RUN_INFO.txt`). The headers
+align the two scans to about one voxel (the table above), which is what makes this resampling
+sound without a registration.
 
 ## Checked after the fetch
 - **Scanner:** every sidecar gives Siemens TrioTim, 3 T (`syngo MR B17`), converted with dcm2niix v1.0.20231010.
