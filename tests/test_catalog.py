@@ -77,3 +77,35 @@ def test_malformed_catalogs_are_rejected(tmp_path: Path):
     )
     with pytest.raises(CatalogError, match="sha256"):
         load_catalog(tmp_path)
+
+
+def test_panel():
+    panel = td.panel()
+    assert len(panel) == 14
+    tagged = {e.path for e in CATALOG.select(tier="full", tags={"panel"})}
+    listed = {e.path for ds in panel for e in ds.files()}
+    assert listed == tagged, "every panel file belongs to a panel dataset's collection"
+    for ds in panel:
+        anat = {
+            e.path
+            for e in ds.files()
+            if "/anat/" in e.path
+            and e.path.endswith((".nii", ".nii.gz"))
+            and "derivatives" not in e.path
+        }
+        assert anat == {a.path for a in ds.anat}, (
+            f"{ds.id}: every anatomical image has its defacing check"
+        )
+        assert ds.covers and ds.role
+
+
+def test_panel_doc_is_current():
+    import subprocess
+    import sys
+
+    r = subprocess.run(
+        [sys.executable, str(REPO_ROOT / "tools" / "panel-survey" / "panel_doc.py"), "--check"],
+        capture_output=True,
+        text=True,
+    )
+    assert r.returncode == 0, r.stderr or r.stdout

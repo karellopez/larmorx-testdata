@@ -16,7 +16,7 @@ sha256 = "4f4d40c342b398d473b7b15f2d5580d7d77724ff7aabd1f07a9b68fb40b38018"
 size = 796
 tier = "smoke"
 urls = ["https://openneuro.org/crn/datasets/ds000005/objects/8b893e9ea275c1699020114c56074cff4d278875?filename=dataset_description.json", "https://openneuro.org/crn/datasets/ds000005/snapshots/00001/files/dataset_description.json"]
-tags = ["json"]
+tags = ["json", "panel"]
 description = "BIDS dataset description; its License field (PDDL-1.0) is the licence evidence for this collection."
 
 [[files]]
@@ -25,7 +25,7 @@ sha256 = "c21dcc9f56762b58cc42cecf44511ba2b6ef2828d1ab35cd7bfe5adbb6228927"
 size = 67
 tier = "smoke"
 urls = ["https://openneuro.org/crn/datasets/ds000005/objects/e1e8666581bf034a084332e9e11b20126177f58c?filename=task-mixedgamblestask_bold.json", "https://openneuro.org/crn/datasets/ds000005/snapshots/00001/files/task-mixedgamblestask_bold.json"]
-tags = ["json", "func", "bold"]
+tags = ["json", "func", "bold", "panel"]
 description = "Top-level task sidecar (RepetitionTime, TaskName) inherited by every BOLD run: exercises the BIDS inheritance principle; the only BOLD metadata in this dataset (no SliceTiming, no PhaseEncodingDirection)."
 
 # --- anat ---
@@ -35,7 +35,7 @@ sha256 = "75c615d7cce397be7a967ba31c932872488ff514586adf302cf8f73c7b4ff6b7"
 size = 5515017
 tier = "smoke"
 urls = ["https://s3.amazonaws.com/openneuro.org/ds000005/sub-01/anat/sub-01_T1w.nii.gz?versionId=N.vvdRaCvbawrtFePSoW51oshmP3ASq1", "https://openneuro.org/crn/datasets/ds000005/objects/MD5E-s5515017--e344797fcb5d66da9c8607b7879dc71c.nii.gz"]
-tags = ["nifti", "anat", "T1w", "real"]
+tags = ["nifti", "anat", "T1w", "real", "panel"]
 description = "The reference real T1w for smoke tests and fMRIPrep's main CI subject: 160x192x192 int16, 1x1.33x1.33 mm (anisotropic), RAS, qform=sform=1, OpenfMRI-era conversion. No sidecar JSON exists in the dataset."
 
 [[files]]
@@ -44,7 +44,7 @@ sha256 = "74188a8ef8253b74c8da3f999555ea5c4d254c45bbb125b064a308b77648a421"
 size = 691134
 tier = "standard"
 urls = ["https://s3.amazonaws.com/openneuro.org/ds000005/sub-01/anat/sub-01_inplaneT2.nii.gz?versionId=YpjZ6uhp6aSA3e_fBv93Eg1yVdnTnrxQ", "https://openneuro.org/crn/datasets/ds000005/objects/MD5E-s691134--ab8df64e348cbf5eb9e33ecbbb69c33b.nii.gz"]
-tags = ["nifti", "anat", "inplaneT2", "real"]
+tags = ["nifti", "anat", "inplaneT2", "real", "panel"]
 description = "In-plane T2 matching the BOLD slice prescription (128x128x34, 1.56x1.56x4 mm, LAS); raw scl_slope = 0 (meaning 'no scaling' per the NIfTI spec), an edge case for readers that apply scl_slope blindly."
 
 # --- func ---
@@ -54,7 +54,7 @@ sha256 = "609ae0a21822318fe4afcdbc6d13ee600f661fbd952af3402135879d34395dab"
 size = 16511813
 tier = "standard"
 urls = ["https://s3.amazonaws.com/openneuro.org/ds000005/sub-01/func/sub-01_task-mixedgamblestask_run-01_bold.nii.gz?versionId=WAifHVk1.09Zbf3bXqYcj05KIMVWQolL", "https://openneuro.org/crn/datasets/ds000005/objects/MD5E-s16511813--b3f35bc62063179e0274bfd331d92eaa.nii.gz"]
-tags = ["nifti", "func", "bold", "real"]
+tags = ["nifti", "func", "bold", "real", "panel"]
 description = "BOLD run 1 of fMRIPrep's main CI subject: 64x64x34x240, 3.125x3.125x4 mm, TR 2 s, int16, LAS (qfac -1), single-band. Upstream quirk: 71% of its voxels are exactly zero in every volume (background already masked out), versus 2% in runs 2-3, so it compresses to 16.5 MB instead of ~39 MB; a real case of a pre-masked BOLD for brain-mask and boldref estimation."
 
 [[files]]
@@ -63,7 +63,7 @@ sha256 = "06cef5cdf00885c47ca92b372dbaf838a547d703743db28b3ce61fe0ea22a05f"
 size = 38781466
 tier = "standard"
 urls = ["https://s3.amazonaws.com/openneuro.org/ds000005/sub-01/func/sub-01_task-mixedgamblestask_run-02_bold.nii.gz?versionId=cbhBWsi.1uvEwQZYVRWx8ays0PiwLEXL", "https://openneuro.org/crn/datasets/ds000005/objects/MD5E-s38781466--8eff5e1cf744d907dfa67498a56a6f39.nii.gz"]
-tags = ["nifti", "func", "bold", "real"]
+tags = ["nifti", "func", "bold", "real", "panel"]
 description = "BOLD run 2 of sub-01 (64x64x34x240, TR 2 s, LAS); with run 1 gives a multi-run session for run-level workflows (per-run boldref, registration to the T1w)."
 
 [[files]]
@@ -72,5 +72,5 @@ sha256 = "f9d241667c482543a524cf05dbb611e9709aa1ab5f500207a2c02f3bf1474f34"
 size = 38858820
 tier = "full"
 urls = ["https://s3.amazonaws.com/openneuro.org/ds000005/sub-01/func/sub-01_task-mixedgamblestask_run-03_bold.nii.gz?versionId=VDFxFNSM3nU4_l58Gnivz5CZb8N6PnEP", "https://openneuro.org/crn/datasets/ds000005/objects/MD5E-s38858820--5209ff492a9cd780c1ec3764242fa33a.nii.gz"]
-tags = ["nifti", "func", "bold", "real", "benchmark"]
+tags = ["nifti", "func", "bold", "real", "benchmark", "panel"]
 description = "BOLD run 3 of sub-01; the 'typical single-band BOLD' benchmark input: 64x64x34x240 int16 (67 MB uncompressed), the classic 3T OpenfMRI acquisition used for head-motion correction, slice-timing and resampling benchmarks."

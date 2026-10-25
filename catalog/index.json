@@ -3039,6 +3039,50 @@
    1.0
   ]
  },
+ "openneuro/ds000228/sub-pixar008/func/sub-pixar008_task-pixar_bold.json": {
+  "format": "json"
+ },
+ "openneuro/ds000228/sub-pixar008/func/sub-pixar008_task-pixar_bold.nii.gz": {
+  "axcodes": "LAS",
+  "byte_order": "little",
+  "compressed": true,
+  "datatype": "int16",
+  "datatype_code": 4,
+  "det_sign": -1,
+  "dim_info": 57,
+  "extensions": [],
+  "format": "nifti",
+  "intent_code": 0,
+  "magic": "n+1",
+  "nibabel_class": "Nifti1Image",
+  "oblique": true,
+  "pair": false,
+  "qfac": -1.0,
+  "qform_code": 1,
+  "readable": true,
+  "scaled": false,
+  "scl_inter": 0.0,
+  "scl_slope": 1.0,
+  "sform_code": 1,
+  "shape": [
+   64,
+   64,
+   32,
+   168
+  ],
+  "sizeof_hdr": 348,
+  "vox_offset": 352.0,
+  "xyzt_units": 10,
+  "zooms": [
+   3.0,
+   3.0,
+   3.2999989986419678,
+   2.0
+  ]
+ },
+ "openneuro/ds000228/task-pixar_bold.json": {
+  "format": "json"
+ },
  "openneuro/ds000240/dataset_description.json": {
   "format": "json"
  },
@@ -3163,6 +3207,345 @@
    1.0,
    1.0
   ]
+ },
+ "openneuro/ds000256/dataset_description.json": {
+  "format": "json"
+ },
+ "openneuro/ds000256/derivatives/mriqc/T1w.csv": {
+  "format": "other"
+ },
+ "openneuro/ds000256/derivatives/mriqc/bold.csv": {
+  "format": "other"
+ },
+ "openneuro/ds000256/participants.tsv": {
+  "format": "tsv"
+ },
+ "openneuro/ds000256/sub-CTS203/anat/sub-CTS203_T1w.json": {
+  "format": "json"
+ },
+ "openneuro/ds000256/sub-CTS203/anat/sub-CTS203_T1w.nii.gz": {
+  "axcodes": "RAS",
+  "byte_order": "little",
+  "compressed": true,
+  "datatype": "int16",
+  "datatype_code": 4,
+  "det_sign": 1,
+  "dim_info": 54,
+  "extensions": [],
+  "format": "nifti",
+  "intent_code": 0,
+  "magic": "n+1",
+  "nibabel_class": "Nifti1Image",
+  "oblique": false,
+  "pair": false,
+  "qfac": 1.0,
+  "qform_code": 1,
+  "readable": true,
+  "scaled": true,
+  "scl_inter": 370.5056457519531,
+  "scl_slope": 0.011306934989988804,
+  "sform_code": 1,
+  "shape": [
+   224,
+   256,
+   256
+  ],
+  "sizeof_hdr": 348,
+  "vox_offset": 352.0,
+  "xyzt_units": 10,
+  "zooms": [
+   0.7999954223632812,
+   0.80078125,
+   0.80078125
+  ]
+ },
+ "openneuro/ds000256/sub-CTS203/anat/sub-CTS203_T2w.json": {
+  "format": "json"
+ },
+ "openneuro/ds000256/sub-CTS203/anat/sub-CTS203_T2w.nii.gz": {
+  "axcodes": "RAS",
+  "byte_order": "little",
+  "compressed": true,
+  "datatype": "int16",
+  "datatype_code": 4,
+  "det_sign": 1,
+  "dim_info": 54,
+  "extensions": [],
+  "format": "nifti",
+  "intent_code": 0,
+  "magic": "n+1",
+  "nibabel_class": "Nifti1Image",
+  "oblique": true,
+  "pair": false,
+  "qfac": 1.0,
+  "qform_code": 1,
+  "readable": true,
+  "scaled": true,
+  "scl_inter": 202.5030975341797,
+  "scl_slope": 0.0061799040995538235,
+  "sform_code": 1,
+  "shape": [
+   224,
+   256,
+   256
+  ],
+  "sizeof_hdr": 348,
+  "vox_offset": 352.0,
+  "xyzt_units": 10,
+  "zooms": [
+   0.7999979853630066,
+   0.80078125,
+   0.80078125
+  ]
+ },
+ "openneuro/ds000256/sub-CTS203/fmap/sub-CTS203_magnitude1.json": {
+  "format": "json"
+ },
+ "openneuro/ds000256/sub-CTS203/fmap/sub-CTS203_magnitude1.nii.gz": {
+  "axcodes": "LAS",
+  "byte_order": "little",
+  "compressed": true,
+  "datatype": "int16",
+  "datatype_code": 4,
+  "det_sign": -1,
+  "dim_info": 57,
+  "extensions": [],
+  "format": "nifti",
+  "intent_code": 0,
+  "magic": "n+1",
+  "nibabel_class": "Nifti1Image",
+  "oblique": true,
+  "pair": false,
+  "qfac": -1.0,
+  "qform_code": 1,
+  "readable": true,
+  "scaled": false,
+  "scl_inter": 0.0,
+  "scl_slope": 1.0,
+  "sform_code": 1,
+  "shape": [
+   64,
+   64,
+   32
+  ],
+  "sizeof_hdr": 348,
+  "vox_offset": 352.0,
+  "xyzt_units": 10,
+  "zooms": [
+   4.0,
+   4.0,
+   3.9999988079071045
+  ]
+ },
+ "openneuro/ds000256/sub-CTS203/fmap/sub-CTS203_magnitude2.json": {
+  "format": "json"
+ },
+ "openneuro/ds000256/sub-CTS203/fmap/sub-CTS203_magnitude2.nii.gz": {
+  "axcodes": "LAS",
+  "byte_order": "little",
+  "compressed": true,
+  "datatype": "int16",
+  "datatype_code": 4,
+  "det_sign": -1,
+  "dim_info": 57,
+  "extensions": [],
+  "format": "nifti",
+  "intent_code": 0,
+  "magic": "n+1",
+  "nibabel_class": "Nifti1Image",
+  "oblique": true,
+  "pair": false,
+  "qfac": -1.0,
+  "qform_code": 1,
+  "readable": true,
+  "scaled": false,
+  "scl_inter": 0.0,
+  "scl_slope": 1.0,
+  "sform_code": 1,
+  "shape": [
+   64,
+   64,
+   32
+  ],
+  "sizeof_hdr": 348,
+  "vox_offset": 352.0,
+  "xyzt_units": 10,
+  "zooms": [
+   4.0,
+   4.0,
+   3.9999988079071045
+  ]
+ },
+ "openneuro/ds000256/sub-CTS203/fmap/sub-CTS203_phasediff.json": {
+  "format": "json"
+ },
+ "openneuro/ds000256/sub-CTS203/fmap/sub-CTS203_phasediff.nii.gz": {
+  "axcodes": "LAS",
+  "byte_order": "little",
+  "compressed": true,
+  "datatype": "int16",
+  "datatype_code": 4,
+  "det_sign": -1,
+  "dim_info": 57,
+  "extensions": [],
+  "format": "nifti",
+  "intent_code": 0,
+  "magic": "n+1",
+  "nibabel_class": "Nifti1Image",
+  "oblique": true,
+  "pair": false,
+  "qfac": -1.0,
+  "qform_code": 1,
+  "readable": true,
+  "scaled": true,
+  "scl_inter": -4096.0,
+  "scl_slope": 2.0,
+  "sform_code": 1,
+  "shape": [
+   64,
+   64,
+   32
+  ],
+  "sizeof_hdr": 348,
+  "vox_offset": 352.0,
+  "xyzt_units": 10,
+  "zooms": [
+   4.0,
+   4.0,
+   3.9999988079071045
+  ]
+ },
+ "openneuro/ds000256/sub-CTS203/func/sub-CTS203_task-restbaseline_bold.json": {
+  "format": "json"
+ },
+ "openneuro/ds000256/sub-CTS203/func/sub-CTS203_task-restbaseline_bold.nii.gz": {
+  "axcodes": "LAS",
+  "byte_order": "little",
+  "compressed": true,
+  "datatype": "int16",
+  "datatype_code": 4,
+  "det_sign": -1,
+  "dim_info": 57,
+  "extensions": [],
+  "format": "nifti",
+  "intent_code": 0,
+  "magic": "n+1",
+  "nibabel_class": "Nifti1Image",
+  "oblique": true,
+  "pair": false,
+  "qfac": -1.0,
+  "qform_code": 1,
+  "readable": true,
+  "scaled": false,
+  "scl_inter": 0.0,
+  "scl_slope": 1.0,
+  "sform_code": 1,
+  "shape": [
+   64,
+   64,
+   32,
+   164
+  ],
+  "sizeof_hdr": 348,
+  "vox_offset": 352.0,
+  "xyzt_units": 10,
+  "zooms": [
+   4.0,
+   4.0,
+   3.9999990463256836,
+   2.5
+  ]
+ },
+ "openneuro/ds000256/sub-CTS203/func/sub-CTS203_task-restfixationfixed_bold.json": {
+  "format": "json"
+ },
+ "openneuro/ds000256/sub-CTS203/func/sub-CTS203_task-restfixationfixed_bold.nii.gz": {
+  "axcodes": "LAS",
+  "byte_order": "little",
+  "compressed": true,
+  "datatype": "int16",
+  "datatype_code": 4,
+  "det_sign": -1,
+  "dim_info": 57,
+  "extensions": [],
+  "format": "nifti",
+  "intent_code": 0,
+  "magic": "n+1",
+  "nibabel_class": "Nifti1Image",
+  "oblique": true,
+  "pair": false,
+  "qfac": -1.0,
+  "qform_code": 1,
+  "readable": true,
+  "scaled": false,
+  "scl_inter": 0.0,
+  "scl_slope": 1.0,
+  "sform_code": 1,
+  "shape": [
+   64,
+   64,
+   32,
+   164
+  ],
+  "sizeof_hdr": 348,
+  "vox_offset": 352.0,
+  "xyzt_units": 10,
+  "zooms": [
+   4.0,
+   4.0,
+   3.9999990463256836,
+   2.5
+  ]
+ },
+ "openneuro/ds000256/sub-CTS203/func/sub-CTS203_task-restfixationnofeedback_bold.json": {
+  "format": "json"
+ },
+ "openneuro/ds000256/sub-CTS203/func/sub-CTS203_task-restfixationnofeedback_bold.nii.gz": {
+  "axcodes": "LAS",
+  "byte_order": "little",
+  "compressed": true,
+  "datatype": "int16",
+  "datatype_code": 4,
+  "det_sign": -1,
+  "dim_info": 57,
+  "extensions": [],
+  "format": "nifti",
+  "intent_code": 0,
+  "magic": "n+1",
+  "nibabel_class": "Nifti1Image",
+  "oblique": true,
+  "pair": false,
+  "qfac": -1.0,
+  "qform_code": 1,
+  "readable": true,
+  "scaled": false,
+  "scl_inter": 0.0,
+  "scl_slope": 1.0,
+  "sform_code": 1,
+  "shape": [
+   64,
+   64,
+   32,
+   164
+  ],
+  "sizeof_hdr": 348,
+  "vox_offset": 352.0,
+  "xyzt_units": 10,
+  "zooms": [
+   4.0,
+   4.0,
+   3.9999990463256836,
+   2.5
+  ]
+ },
+ "openneuro/ds000256/task-restbaseline_bold.json": {
+  "format": "json"
+ },
+ "openneuro/ds000256/task-restfixationfixed_bold.json": {
+  "format": "json"
+ },
+ "openneuro/ds000256/task-restfixationnofeedback_bold.json": {
+  "format": "json"
  },
  "openneuro/ds000258/dataset_description.json": {
   "format": "json"
@@ -4183,6 +4566,396 @@
    1.0
   ]
  },
+ "openneuro/ds002422/T1w.json": {
+  "format": "json"
+ },
+ "openneuro/ds002422/dataset_description.json": {
+  "format": "json"
+ },
+ "openneuro/ds002422/participants.tsv": {
+  "format": "tsv"
+ },
+ "openneuro/ds002422/sub-02/anat/sub-02_T1w.nii": {
+  "axcodes": "PSR",
+  "byte_order": "little",
+  "compressed": false,
+  "datatype": "float32",
+  "datatype_code": 16,
+  "det_sign": -1,
+  "dim_info": 0,
+  "extensions": [],
+  "format": "nifti",
+  "intent_code": 0,
+  "magic": "n+1",
+  "nibabel_class": "Nifti1Image",
+  "oblique": true,
+  "pair": false,
+  "qfac": -1.0,
+  "qform_code": 1,
+  "readable": true,
+  "scaled": false,
+  "scl_inter": 0.0,
+  "scl_slope": 0.0,
+  "sform_code": 1,
+  "shape": [
+   256,
+   256,
+   176
+  ],
+  "sizeof_hdr": 348,
+  "vox_offset": 352.0,
+  "xyzt_units": 10,
+  "zooms": [
+   0.9765625,
+   0.9765625,
+   1.0
+  ]
+ },
+ "openneuro/ds002422/sub-02/fmap/sub-02_run-01_magnitude1.nii": {
+  "axcodes": "LAS",
+  "byte_order": "little",
+  "compressed": false,
+  "datatype": "uint16",
+  "datatype_code": 512,
+  "det_sign": -1,
+  "dim_info": 0,
+  "extensions": [],
+  "format": "nifti",
+  "intent_code": 0,
+  "magic": "n+1",
+  "nibabel_class": "Nifti1Image",
+  "oblique": true,
+  "pair": false,
+  "qfac": -1.0,
+  "qform_code": 2,
+  "readable": true,
+  "scaled": false,
+  "scl_inter": 0.0,
+  "scl_slope": 1.0,
+  "sform_code": 2,
+  "shape": [
+   64,
+   64,
+   24
+  ],
+  "sizeof_hdr": 348,
+  "vox_offset": 352.0,
+  "xyzt_units": 10,
+  "zooms": [
+   3.0,
+   3.0,
+   3.3000001907348633
+  ]
+ },
+ "openneuro/ds002422/sub-02/fmap/sub-02_run-01_magnitude2.nii": {
+  "axcodes": "LAS",
+  "byte_order": "little",
+  "compressed": false,
+  "datatype": "uint16",
+  "datatype_code": 512,
+  "det_sign": -1,
+  "dim_info": 0,
+  "extensions": [],
+  "format": "nifti",
+  "intent_code": 0,
+  "magic": "n+1",
+  "nibabel_class": "Nifti1Image",
+  "oblique": true,
+  "pair": false,
+  "qfac": -1.0,
+  "qform_code": 2,
+  "readable": true,
+  "scaled": false,
+  "scl_inter": 0.0,
+  "scl_slope": 1.0,
+  "sform_code": 2,
+  "shape": [
+   64,
+   64,
+   24
+  ],
+  "sizeof_hdr": 348,
+  "vox_offset": 352.0,
+  "xyzt_units": 10,
+  "zooms": [
+   3.0,
+   3.0,
+   3.3000001907348633
+  ]
+ },
+ "openneuro/ds002422/sub-02/fmap/sub-02_run-01_phasediff.json": {
+  "format": "json"
+ },
+ "openneuro/ds002422/sub-02/fmap/sub-02_run-01_phasediff.nii": {
+  "axcodes": "LAS",
+  "byte_order": "little",
+  "compressed": false,
+  "datatype": "uint16",
+  "datatype_code": 512,
+  "det_sign": -1,
+  "dim_info": 0,
+  "extensions": [],
+  "format": "nifti",
+  "intent_code": 0,
+  "magic": "n+1",
+  "nibabel_class": "Nifti1Image",
+  "oblique": true,
+  "pair": false,
+  "qfac": -1.0,
+  "qform_code": 2,
+  "readable": true,
+  "scaled": true,
+  "scl_inter": -4096.0,
+  "scl_slope": 2.0,
+  "sform_code": 2,
+  "shape": [
+   64,
+   64,
+   24
+  ],
+  "sizeof_hdr": 348,
+  "vox_offset": 352.0,
+  "xyzt_units": 10,
+  "zooms": [
+   3.0,
+   3.0,
+   3.3000001907348633
+  ]
+ },
+ "openneuro/ds002422/sub-02/fmap/sub-02_run-02_magnitude1.nii": {
+  "axcodes": "LAS",
+  "byte_order": "little",
+  "compressed": false,
+  "datatype": "uint16",
+  "datatype_code": 512,
+  "det_sign": -1,
+  "dim_info": 0,
+  "extensions": [],
+  "format": "nifti",
+  "intent_code": 0,
+  "magic": "n+1",
+  "nibabel_class": "Nifti1Image",
+  "oblique": true,
+  "pair": false,
+  "qfac": -1.0,
+  "qform_code": 2,
+  "readable": true,
+  "scaled": false,
+  "scl_inter": 0.0,
+  "scl_slope": 1.0,
+  "sform_code": 2,
+  "shape": [
+   64,
+   64,
+   36
+  ],
+  "sizeof_hdr": 348,
+  "vox_offset": 352.0,
+  "xyzt_units": 10,
+  "zooms": [
+   3.593750238418579,
+   3.59375,
+   3.7799999713897705
+  ]
+ },
+ "openneuro/ds002422/sub-02/fmap/sub-02_run-02_magnitude2.nii": {
+  "axcodes": "LAS",
+  "byte_order": "little",
+  "compressed": false,
+  "datatype": "uint16",
+  "datatype_code": 512,
+  "det_sign": -1,
+  "dim_info": 0,
+  "extensions": [],
+  "format": "nifti",
+  "intent_code": 0,
+  "magic": "n+1",
+  "nibabel_class": "Nifti1Image",
+  "oblique": true,
+  "pair": false,
+  "qfac": -1.0,
+  "qform_code": 2,
+  "readable": true,
+  "scaled": false,
+  "scl_inter": 0.0,
+  "scl_slope": 1.0,
+  "sform_code": 2,
+  "shape": [
+   64,
+   64,
+   36
+  ],
+  "sizeof_hdr": 348,
+  "vox_offset": 352.0,
+  "xyzt_units": 10,
+  "zooms": [
+   3.593750238418579,
+   3.59375,
+   3.7799999713897705
+  ]
+ },
+ "openneuro/ds002422/sub-02/fmap/sub-02_run-02_phasediff.json": {
+  "format": "json"
+ },
+ "openneuro/ds002422/sub-02/fmap/sub-02_run-02_phasediff.nii": {
+  "axcodes": "LAS",
+  "byte_order": "little",
+  "compressed": false,
+  "datatype": "uint16",
+  "datatype_code": 512,
+  "det_sign": -1,
+  "dim_info": 0,
+  "extensions": [],
+  "format": "nifti",
+  "intent_code": 0,
+  "magic": "n+1",
+  "nibabel_class": "Nifti1Image",
+  "oblique": true,
+  "pair": false,
+  "qfac": -1.0,
+  "qform_code": 2,
+  "readable": true,
+  "scaled": true,
+  "scl_inter": -4096.0,
+  "scl_slope": 2.0,
+  "sform_code": 2,
+  "shape": [
+   64,
+   64,
+   36
+  ],
+  "sizeof_hdr": 348,
+  "vox_offset": 352.0,
+  "xyzt_units": 10,
+  "zooms": [
+   3.593750238418579,
+   3.59375,
+   3.7799999713897705
+  ]
+ },
+ "openneuro/ds002422/sub-02/func/sub-02_task-arithm_run-01_bold.json": {
+  "format": "json"
+ },
+ "openneuro/ds002422/sub-02/func/sub-02_task-arithm_run-01_bold.nii.gz": {
+  "axcodes": "LAS",
+  "byte_order": "little",
+  "compressed": true,
+  "datatype": "int16",
+  "datatype_code": 4,
+  "det_sign": -1,
+  "dim_info": 0,
+  "extensions": [],
+  "format": "nifti",
+  "intent_code": 0,
+  "magic": "n+1",
+  "nibabel_class": "Nifti1Image",
+  "oblique": true,
+  "pair": false,
+  "qfac": -1.0,
+  "qform_code": 2,
+  "readable": true,
+  "scaled": false,
+  "scl_inter": 0.0,
+  "scl_slope": 1.0,
+  "sform_code": 2,
+  "shape": [
+   64,
+   64,
+   24,
+   210
+  ],
+  "sizeof_hdr": 348,
+  "vox_offset": 352.0,
+  "xyzt_units": 10,
+  "zooms": [
+   3.0,
+   3.0,
+   3.3000001907348633,
+   2.0999999046325684
+  ]
+ },
+ "openneuro/ds002422/sub-02/func/sub-02_task-arithm_run-02_bold.json": {
+  "format": "json"
+ },
+ "openneuro/ds002422/sub-02/func/sub-02_task-arithm_run-02_bold.nii.gz": {
+  "axcodes": "LAS",
+  "byte_order": "little",
+  "compressed": true,
+  "datatype": "int16",
+  "datatype_code": 4,
+  "det_sign": -1,
+  "dim_info": 0,
+  "extensions": [],
+  "format": "nifti",
+  "intent_code": 0,
+  "magic": "n+1",
+  "nibabel_class": "Nifti1Image",
+  "oblique": true,
+  "pair": false,
+  "qfac": -1.0,
+  "qform_code": 2,
+  "readable": true,
+  "scaled": false,
+  "scl_inter": 0.0,
+  "scl_slope": 1.0,
+  "sform_code": 2,
+  "shape": [
+   64,
+   64,
+   24,
+   210
+  ],
+  "sizeof_hdr": 348,
+  "vox_offset": 352.0,
+  "xyzt_units": 10,
+  "zooms": [
+   3.0,
+   3.0,
+   3.3000001907348633,
+   2.0999999046325684
+  ]
+ },
+ "openneuro/ds002422/sub-02/func/sub-02_task-rest_bold.json": {
+  "format": "json"
+ },
+ "openneuro/ds002422/sub-02/func/sub-02_task-rest_bold.nii.gz": {
+  "axcodes": "LAS",
+  "byte_order": "little",
+  "compressed": true,
+  "datatype": "int16",
+  "datatype_code": 4,
+  "det_sign": -1,
+  "dim_info": 0,
+  "extensions": [],
+  "format": "nifti",
+  "intent_code": 0,
+  "magic": "n+1",
+  "nibabel_class": "Nifti1Image",
+  "oblique": true,
+  "pair": false,
+  "qfac": -1.0,
+  "qform_code": 2,
+  "readable": true,
+  "scaled": false,
+  "scl_inter": 0.0,
+  "scl_slope": 1.0,
+  "sform_code": 2,
+  "shape": [
+   64,
+   64,
+   36,
+   200
+  ],
+  "sizeof_hdr": 348,
+  "vox_offset": 352.0,
+  "xyzt_units": 10,
+  "zooms": [
+   3.593750238418579,
+   3.59375,
+   3.7799999713897705,
+   3.559999942779541
+  ]
+ },
  "openneuro/ds002543/dataset_description.json": {
   "format": "json"
  },
@@ -4220,6 +4993,326 @@
    1.0,
    1.0,
    1.0
+  ]
+ },
+ "openneuro/ds002603/dataset_description.json": {
+  "format": "json"
+ },
+ "openneuro/ds002603/sub-01/anat/sub-01_acq-Nsig1Mm1_T2w.json": {
+  "format": "json"
+ },
+ "openneuro/ds002603/sub-01/anat/sub-01_acq-Nsig1Mm1_T2w.nii.gz": {
+  "axcodes": "LAS",
+  "byte_order": "little",
+  "compressed": true,
+  "datatype": "float32",
+  "datatype_code": 16,
+  "det_sign": -1,
+  "dim_info": 0,
+  "extensions": [],
+  "format": "nifti",
+  "intent_code": 0,
+  "magic": "n+1",
+  "nibabel_class": "Nifti1Image",
+  "oblique": true,
+  "pair": false,
+  "qfac": -1.0,
+  "qform_code": 1,
+  "readable": true,
+  "scaled": false,
+  "scl_inter": 0.0,
+  "scl_slope": 1.0,
+  "sform_code": 1,
+  "shape": [
+   240,
+   240,
+   70
+  ],
+  "sizeof_hdr": 348,
+  "vox_offset": 352.0,
+  "xyzt_units": 10,
+  "zooms": [
+   1.0,
+   1.0,
+   2.0
+  ]
+ },
+ "openneuro/ds002603/sub-01/anat/sub-01_acq-SaggitalNsig1Mm1_T1w.json": {
+  "format": "json"
+ },
+ "openneuro/ds002603/sub-01/anat/sub-01_acq-SaggitalNsig1Mm1_T1w.nii.gz": {
+  "axcodes": "LAS",
+  "byte_order": "little",
+  "compressed": true,
+  "datatype": "float32",
+  "datatype_code": 16,
+  "det_sign": -1,
+  "dim_info": 0,
+  "extensions": [],
+  "format": "nifti",
+  "intent_code": 0,
+  "magic": "n+1",
+  "nibabel_class": "Nifti1Image",
+  "oblique": true,
+  "pair": false,
+  "qfac": -1.0,
+  "qform_code": 1,
+  "readable": true,
+  "scaled": false,
+  "scl_inter": 0.0,
+  "scl_slope": 1.0,
+  "sform_code": 1,
+  "shape": [
+   256,
+   256,
+   250
+  ],
+  "sizeof_hdr": 348,
+  "vox_offset": 352.0,
+  "xyzt_units": 10,
+  "zooms": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ "openneuro/ds002603/sub-01/fmap/sub-01_acq-Mb4Mm3Tr550_dir-wm_epi.json": {
+  "format": "json"
+ },
+ "openneuro/ds002603/sub-01/fmap/sub-01_acq-Mb4Mm3Tr550_dir-wm_epi.nii.gz": {
+  "axcodes": "LAS",
+  "byte_order": "little",
+  "compressed": true,
+  "datatype": "float32",
+  "datatype_code": 16,
+  "det_sign": -1,
+  "dim_info": 0,
+  "extensions": [],
+  "format": "nifti",
+  "intent_code": 0,
+  "magic": "n+1",
+  "nibabel_class": "Nifti1Image",
+  "oblique": true,
+  "pair": false,
+  "qfac": -1.0,
+  "qform_code": 1,
+  "readable": true,
+  "scaled": false,
+  "scl_inter": 0.0,
+  "scl_slope": 1.0,
+  "sform_code": 1,
+  "shape": [
+   80,
+   80,
+   36,
+   3
+  ],
+  "sizeof_hdr": 348,
+  "vox_offset": 352.0,
+  "xyzt_units": 10,
+  "zooms": [
+   3.0,
+   3.0,
+   3.2998669147491455,
+   0.550000011920929
+  ]
+ },
+ "openneuro/ds002603/sub-01/fmap/sub-01_acq-Mm2_magnitude1.nii.gz": {
+  "axcodes": "LAS",
+  "byte_order": "little",
+  "compressed": true,
+  "datatype": "float32",
+  "datatype_code": 16,
+  "det_sign": -1,
+  "dim_info": 0,
+  "extensions": [],
+  "format": "nifti",
+  "intent_code": 0,
+  "magic": "n+1",
+  "nibabel_class": "Nifti1Image",
+  "oblique": true,
+  "pair": false,
+  "qfac": -1.0,
+  "qform_code": 1,
+  "readable": true,
+  "scaled": false,
+  "scl_inter": 0.0,
+  "scl_slope": 1.0,
+  "sform_code": 1,
+  "shape": [
+   128,
+   128,
+   128
+  ],
+  "sizeof_hdr": 348,
+  "vox_offset": 352.0,
+  "xyzt_units": 10,
+  "zooms": [
+   2.0,
+   2.0,
+   2.0
+  ]
+ },
+ "openneuro/ds002603/sub-01/fmap/sub-01_acq-Mm2_phasediff.json": {
+  "format": "json"
+ },
+ "openneuro/ds002603/sub-01/fmap/sub-01_acq-Mm2_phasediff.nii.gz": {
+  "axcodes": "LAS",
+  "byte_order": "little",
+  "compressed": true,
+  "datatype": "float32",
+  "datatype_code": 16,
+  "det_sign": -1,
+  "dim_info": 0,
+  "extensions": [],
+  "format": "nifti",
+  "intent_code": 0,
+  "magic": "n+1",
+  "nibabel_class": "Nifti1Image",
+  "oblique": true,
+  "pair": false,
+  "qfac": -1.0,
+  "qform_code": 1,
+  "readable": true,
+  "scaled": false,
+  "scl_inter": 0.0,
+  "scl_slope": 1.0,
+  "sform_code": 1,
+  "shape": [
+   128,
+   128,
+   128
+  ],
+  "sizeof_hdr": 348,
+  "vox_offset": 352.0,
+  "xyzt_units": 10,
+  "zooms": [
+   2.0,
+   2.0,
+   2.0
+  ]
+ },
+ "openneuro/ds002603/sub-01/fmap/sub-01_acq-SeqMm3Tr2000_dir-wm_epi.json": {
+  "format": "json"
+ },
+ "openneuro/ds002603/sub-01/fmap/sub-01_acq-SeqMm3Tr2000_dir-wm_epi.nii.gz": {
+  "axcodes": "LAS",
+  "byte_order": "little",
+  "compressed": true,
+  "datatype": "float32",
+  "datatype_code": 16,
+  "det_sign": -1,
+  "dim_info": 0,
+  "extensions": [],
+  "format": "nifti",
+  "intent_code": 0,
+  "magic": "n+1",
+  "nibabel_class": "Nifti1Image",
+  "oblique": true,
+  "pair": false,
+  "qfac": -1.0,
+  "qform_code": 1,
+  "readable": true,
+  "scaled": false,
+  "scl_inter": 0.0,
+  "scl_slope": 1.0,
+  "sform_code": 1,
+  "shape": [
+   80,
+   80,
+   36,
+   3
+  ],
+  "sizeof_hdr": 348,
+  "vox_offset": 352.0,
+  "xyzt_units": 10,
+  "zooms": [
+   3.0,
+   3.0,
+   3.2998669147491455,
+   2.0
+  ]
+ },
+ "openneuro/ds002603/sub-01/func/sub-01_task-wm_acq-Mb4Mm3Tr550_bold.json": {
+  "format": "json"
+ },
+ "openneuro/ds002603/sub-01/func/sub-01_task-wm_acq-Mb4Mm3Tr550_bold.nii.gz": {
+  "axcodes": "LAS",
+  "byte_order": "little",
+  "compressed": true,
+  "datatype": "float32",
+  "datatype_code": 16,
+  "det_sign": -1,
+  "dim_info": 0,
+  "extensions": [],
+  "format": "nifti",
+  "intent_code": 0,
+  "magic": "n+1",
+  "nibabel_class": "Nifti1Image",
+  "oblique": true,
+  "pair": false,
+  "qfac": -1.0,
+  "qform_code": 1,
+  "readable": true,
+  "scaled": false,
+  "scl_inter": 0.0,
+  "scl_slope": 1.0,
+  "sform_code": 1,
+  "shape": [
+   80,
+   80,
+   36,
+   588
+  ],
+  "sizeof_hdr": 348,
+  "vox_offset": 352.0,
+  "xyzt_units": 10,
+  "zooms": [
+   3.0,
+   3.0,
+   3.2998669147491455,
+   0.550000011920929
+  ]
+ },
+ "openneuro/ds002603/sub-01/func/sub-01_task-wm_acq-SeqMm3Tr2000_bold.json": {
+  "format": "json"
+ },
+ "openneuro/ds002603/sub-01/func/sub-01_task-wm_acq-SeqMm3Tr2000_bold.nii.gz": {
+  "axcodes": "LAS",
+  "byte_order": "little",
+  "compressed": true,
+  "datatype": "float32",
+  "datatype_code": 16,
+  "det_sign": -1,
+  "dim_info": 0,
+  "extensions": [],
+  "format": "nifti",
+  "intent_code": 0,
+  "magic": "n+1",
+  "nibabel_class": "Nifti1Image",
+  "oblique": true,
+  "pair": false,
+  "qfac": -1.0,
+  "qform_code": 1,
+  "readable": true,
+  "scaled": false,
+  "scl_inter": 0.0,
+  "scl_slope": 1.0,
+  "sform_code": 1,
+  "shape": [
+   80,
+   80,
+   36,
+   160
+  ],
+  "sizeof_hdr": 348,
+  "vox_offset": 352.0,
+  "xyzt_units": 10,
+  "zooms": [
+   3.0,
+   3.0,
+   3.2998669147491455,
+   2.0
   ]
  },
  "openneuro/ds002711/dataset_description.json": {
@@ -4598,6 +5691,45 @@
  "openneuro/ds003592/participants.tsv": {
   "format": "tsv"
  },
+ "openneuro/ds003592/sub-280/ses-1/anat/sub-280_ses-1_FLAIR.json": {
+  "format": "json"
+ },
+ "openneuro/ds003592/sub-280/ses-1/anat/sub-280_ses-1_FLAIR.nii.gz": {
+  "axcodes": "LAS",
+  "byte_order": "little",
+  "compressed": true,
+  "datatype": "int16",
+  "datatype_code": 4,
+  "det_sign": -1,
+  "dim_info": 54,
+  "extensions": [],
+  "format": "nifti",
+  "intent_code": 0,
+  "magic": "n+1",
+  "nibabel_class": "Nifti1Image",
+  "oblique": true,
+  "pair": false,
+  "qfac": -1.0,
+  "qform_code": 1,
+  "readable": true,
+  "scaled": false,
+  "scl_inter": 0.0,
+  "scl_slope": 1.0,
+  "sform_code": 1,
+  "shape": [
+   384,
+   512,
+   44
+  ],
+  "sizeof_hdr": 348,
+  "vox_offset": 352.0,
+  "xyzt_units": 10,
+  "zooms": [
+   0.421875,
+   0.421875,
+   3.0
+  ]
+ },
  "openneuro/ds003592/sub-280/ses-1/anat/sub-280_ses-1_T1w.json": {
   "format": "json"
  },
@@ -4637,6 +5769,129 @@
    1.0,
    1.0,
    1.0
+  ]
+ },
+ "openneuro/ds003592/sub-280/ses-1/func/sub-280_ses-1_task-rest_echo-1_bold.json": {
+  "format": "json"
+ },
+ "openneuro/ds003592/sub-280/ses-1/func/sub-280_ses-1_task-rest_echo-1_bold.nii.gz": {
+  "axcodes": "LAS",
+  "byte_order": "little",
+  "compressed": true,
+  "datatype": "int16",
+  "datatype_code": 4,
+  "det_sign": -1,
+  "dim_info": 57,
+  "extensions": [],
+  "format": "nifti",
+  "intent_code": 0,
+  "magic": "n+1",
+  "nibabel_class": "Nifti1Image",
+  "oblique": true,
+  "pair": false,
+  "qfac": -1.0,
+  "qform_code": 1,
+  "readable": true,
+  "scaled": false,
+  "scl_inter": 0.0,
+  "scl_slope": 1.0,
+  "sform_code": 1,
+  "shape": [
+   64,
+   64,
+   43,
+   200
+  ],
+  "sizeof_hdr": 348,
+  "vox_offset": 352.0,
+  "xyzt_units": 10,
+  "zooms": [
+   3.375,
+   3.375,
+   2.999997854232788,
+   3.0
+  ]
+ },
+ "openneuro/ds003592/sub-280/ses-1/func/sub-280_ses-1_task-rest_echo-2_bold.json": {
+  "format": "json"
+ },
+ "openneuro/ds003592/sub-280/ses-1/func/sub-280_ses-1_task-rest_echo-2_bold.nii.gz": {
+  "axcodes": "LAS",
+  "byte_order": "little",
+  "compressed": true,
+  "datatype": "int16",
+  "datatype_code": 4,
+  "det_sign": -1,
+  "dim_info": 57,
+  "extensions": [],
+  "format": "nifti",
+  "intent_code": 0,
+  "magic": "n+1",
+  "nibabel_class": "Nifti1Image",
+  "oblique": true,
+  "pair": false,
+  "qfac": -1.0,
+  "qform_code": 1,
+  "readable": true,
+  "scaled": false,
+  "scl_inter": 0.0,
+  "scl_slope": 1.0,
+  "sform_code": 1,
+  "shape": [
+   64,
+   64,
+   43,
+   200
+  ],
+  "sizeof_hdr": 348,
+  "vox_offset": 352.0,
+  "xyzt_units": 10,
+  "zooms": [
+   3.375,
+   3.375,
+   2.999997854232788,
+   3.0
+  ]
+ },
+ "openneuro/ds003592/sub-280/ses-1/func/sub-280_ses-1_task-rest_echo-3_bold.json": {
+  "format": "json"
+ },
+ "openneuro/ds003592/sub-280/ses-1/func/sub-280_ses-1_task-rest_echo-3_bold.nii.gz": {
+  "axcodes": "LAS",
+  "byte_order": "little",
+  "compressed": true,
+  "datatype": "int16",
+  "datatype_code": 4,
+  "det_sign": -1,
+  "dim_info": 57,
+  "extensions": [],
+  "format": "nifti",
+  "intent_code": 0,
+  "magic": "n+1",
+  "nibabel_class": "Nifti1Image",
+  "oblique": true,
+  "pair": false,
+  "qfac": -1.0,
+  "qform_code": 1,
+  "readable": true,
+  "scaled": false,
+  "scl_inter": 0.0,
+  "scl_slope": 1.0,
+  "sform_code": 1,
+  "shape": [
+   64,
+   64,
+   43,
+   200
+  ],
+  "sizeof_hdr": 348,
+  "vox_offset": 352.0,
+  "xyzt_units": 10,
+  "zooms": [
+   3.375,
+   3.375,
+   2.999997854232788,
+   3.0
   ]
  },
  "openneuro/ds003763/dataset_description.json": {
@@ -4725,6 +5980,132 @@
    1.5
   ]
  },
+ "openneuro/ds004173/dataset_description.json": {
+  "format": "json"
+ },
+ "openneuro/ds004173/derivatives/scores.tsv": {
+  "format": "tsv"
+ },
+ "openneuro/ds004173/participants.tsv": {
+  "format": "tsv"
+ },
+ "openneuro/ds004173/sub-603309/anat/sub-603309_acq-headmotion1_T1w.json": {
+  "format": "json"
+ },
+ "openneuro/ds004173/sub-603309/anat/sub-603309_acq-headmotion1_T1w.nii.gz": {
+  "axcodes": "RAS",
+  "byte_order": "little",
+  "compressed": true,
+  "datatype": "int16",
+  "datatype_code": 4,
+  "det_sign": 1,
+  "dim_info": 54,
+  "extensions": [],
+  "format": "nifti",
+  "intent_code": 0,
+  "magic": "n+1",
+  "nibabel_class": "Nifti1Image",
+  "oblique": true,
+  "pair": false,
+  "qfac": 1.0,
+  "qform_code": 1,
+  "readable": true,
+  "scaled": true,
+  "scl_inter": 587.5089721679688,
+  "scl_slope": 0.017929350957274437,
+  "sform_code": 1,
+  "shape": [
+   192,
+   256,
+   256
+  ],
+  "sizeof_hdr": 348,
+  "vox_offset": 352.0,
+  "xyzt_units": 10,
+  "zooms": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ "openneuro/ds004173/sub-603309/anat/sub-603309_acq-headmotion2_T1w.json": {
+  "format": "json"
+ },
+ "openneuro/ds004173/sub-603309/anat/sub-603309_acq-headmotion2_T1w.nii.gz": {
+  "axcodes": "RAS",
+  "byte_order": "little",
+  "compressed": true,
+  "datatype": "int16",
+  "datatype_code": 4,
+  "det_sign": 1,
+  "dim_info": 54,
+  "extensions": [],
+  "format": "nifti",
+  "intent_code": 0,
+  "magic": "n+1",
+  "nibabel_class": "Nifti1Image",
+  "oblique": true,
+  "pair": false,
+  "qfac": 1.0,
+  "qform_code": 1,
+  "readable": true,
+  "scaled": true,
+  "scl_inter": 648.5098876953125,
+  "scl_slope": 0.019790951162576675,
+  "sform_code": 1,
+  "shape": [
+   192,
+   256,
+   256
+  ],
+  "sizeof_hdr": 348,
+  "vox_offset": 352.0,
+  "xyzt_units": 10,
+  "zooms": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ "openneuro/ds004173/sub-603309/anat/sub-603309_acq-standard_T1w.json": {
+  "format": "json"
+ },
+ "openneuro/ds004173/sub-603309/anat/sub-603309_acq-standard_T1w.nii.gz": {
+  "axcodes": "RAS",
+  "byte_order": "little",
+  "compressed": true,
+  "datatype": "int16",
+  "datatype_code": 4,
+  "det_sign": 1,
+  "dim_info": 54,
+  "extensions": [],
+  "format": "nifti",
+  "intent_code": 0,
+  "magic": "n+1",
+  "nibabel_class": "Nifti1Image",
+  "oblique": true,
+  "pair": false,
+  "qfac": 1.0,
+  "qform_code": 1,
+  "readable": true,
+  "scaled": true,
+  "scl_inter": 617.5093994140625,
+  "scl_slope": 0.01884489133954048,
+  "sform_code": 1,
+  "shape": [
+   192,
+   256,
+   256
+  ],
+  "sizeof_hdr": 348,
+  "vox_offset": 352.0,
+  "xyzt_units": 10,
+  "zooms": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
  "openneuro/ds004199/dataset_description.json": {
   "format": "json"
  },
@@ -4804,6 +6185,827 @@
    1.0,
    1.0,
    1.0
+  ]
+ },
+ "openneuro/ds004884/dataset_description.json": {
+  "format": "json"
+ },
+ "openneuro/ds004884/derivatives/lesion_masks/sub-M2079/ses-217/anat/sub-M2079_ses-217_acq-spc3_run-4_T2w_desc-lesion_mask.json": {
+  "format": "json"
+ },
+ "openneuro/ds004884/derivatives/lesion_masks/sub-M2079/ses-217/anat/sub-M2079_ses-217_acq-spc3_run-4_T2w_desc-lesion_mask.nii.gz": {
+  "axcodes": "RAS",
+  "byte_order": "little",
+  "compressed": true,
+  "datatype": "uint8",
+  "datatype_code": 2,
+  "det_sign": 1,
+  "dim_info": 0,
+  "extensions": [],
+  "format": "nifti",
+  "intent_code": 0,
+  "magic": "n+1",
+  "nibabel_class": "Nifti1Image",
+  "oblique": true,
+  "pair": false,
+  "qfac": 1.0,
+  "qform_code": 2,
+  "readable": true,
+  "scaled": false,
+  "scl_inter": 0.0,
+  "scl_slope": 1.0,
+  "sform_code": 2,
+  "shape": [
+   160,
+   256,
+   256
+  ],
+  "sizeof_hdr": 348,
+  "vox_offset": 352.0,
+  "xyzt_units": 10,
+  "zooms": [
+   0.9999979734420776,
+   1.0,
+   1.0
+  ]
+ },
+ "openneuro/ds004884/participants.json": {
+  "format": "json"
+ },
+ "openneuro/ds004884/participants.tsv": {
+  "format": "tsv"
+ },
+ "openneuro/ds004884/sub-M2079/ses-217/anat/sub-M2079_ses-217_acq-spc3_run-4_T2w.json": {
+  "format": "json"
+ },
+ "openneuro/ds004884/sub-M2079/ses-217/anat/sub-M2079_ses-217_acq-spc3_run-4_T2w.nii.gz": {
+  "axcodes": "RAS",
+  "byte_order": "little",
+  "compressed": true,
+  "datatype": "int16",
+  "datatype_code": 4,
+  "det_sign": 1,
+  "dim_info": 0,
+  "extensions": [],
+  "format": "nifti",
+  "intent_code": 0,
+  "magic": "n+1",
+  "nibabel_class": "Nifti1Image",
+  "oblique": true,
+  "pair": false,
+  "qfac": 1.0,
+  "qform_code": 1,
+  "readable": true,
+  "scaled": false,
+  "scl_inter": 0.0,
+  "scl_slope": 1.0,
+  "sform_code": 1,
+  "shape": [
+   160,
+   256,
+   256
+  ],
+  "sizeof_hdr": 348,
+  "vox_offset": 352.0,
+  "xyzt_units": 10,
+  "zooms": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ "openneuro/ds004884/sub-M2079/ses-217/anat/sub-M2079_ses-217_acq-tfl3p2_run-3_T1w.json": {
+  "format": "json"
+ },
+ "openneuro/ds004884/sub-M2079/ses-217/anat/sub-M2079_ses-217_acq-tfl3p2_run-3_T1w.nii.gz": {
+  "axcodes": "RAS",
+  "byte_order": "little",
+  "compressed": true,
+  "datatype": "int16",
+  "datatype_code": 4,
+  "det_sign": 1,
+  "dim_info": 0,
+  "extensions": [],
+  "format": "nifti",
+  "intent_code": 0,
+  "magic": "n+1",
+  "nibabel_class": "Nifti1Image",
+  "oblique": true,
+  "pair": false,
+  "qfac": 1.0,
+  "qform_code": 1,
+  "readable": true,
+  "scaled": false,
+  "scl_inter": 0.0,
+  "scl_slope": 1.0,
+  "sform_code": 1,
+  "shape": [
+   192,
+   256,
+   256
+  ],
+  "sizeof_hdr": 348,
+  "vox_offset": 352.0,
+  "xyzt_units": 10,
+  "zooms": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ "openneuro/ds004884/sub-M2079/ses-217/func/sub-M2079_ses-217_task-naming40_acq-epfid2_dir-AP_run-2_bold.json": {
+  "format": "json"
+ },
+ "openneuro/ds004884/sub-M2079/ses-217/func/sub-M2079_ses-217_task-naming40_acq-epfid2_dir-AP_run-2_bold.nii.gz": {
+  "axcodes": "LAS",
+  "byte_order": "little",
+  "compressed": true,
+  "datatype": "int16",
+  "datatype_code": 4,
+  "det_sign": -1,
+  "dim_info": 57,
+  "extensions": [],
+  "format": "nifti",
+  "intent_code": 0,
+  "magic": "n+1",
+  "nibabel_class": "Nifti1Image",
+  "oblique": true,
+  "pair": false,
+  "qfac": -1.0,
+  "qform_code": 1,
+  "readable": true,
+  "scaled": false,
+  "scl_inter": 0.0,
+  "scl_slope": 1.0,
+  "sform_code": 1,
+  "shape": [
+   64,
+   64,
+   33,
+   60
+  ],
+  "sizeof_hdr": 348,
+  "vox_offset": 352.0,
+  "xyzt_units": 10,
+  "zooms": [
+   3.25,
+   3.25,
+   3.200000047683716,
+   10.0
+  ]
+ },
+ "openneuro/ds004884/sub-M2079/ses-217/func/sub-M2079_ses-217_task-rest_acq-epfidp2p2_dir-AP_run-9_bold.json": {
+  "format": "json"
+ },
+ "openneuro/ds004884/sub-M2079/ses-217/func/sub-M2079_ses-217_task-rest_acq-epfidp2p2_dir-AP_run-9_bold.nii.gz": {
+  "axcodes": "LAS",
+  "byte_order": "little",
+  "compressed": true,
+  "datatype": "int16",
+  "datatype_code": 4,
+  "det_sign": -1,
+  "dim_info": 57,
+  "extensions": [],
+  "format": "nifti",
+  "intent_code": 0,
+  "magic": "n+1",
+  "nibabel_class": "Nifti1Image",
+  "oblique": true,
+  "pair": false,
+  "qfac": -1.0,
+  "qform_code": 1,
+  "readable": true,
+  "scaled": false,
+  "scl_inter": 0.0,
+  "scl_slope": 1.0,
+  "sform_code": 1,
+  "shape": [
+   64,
+   64,
+   34,
+   196
+  ],
+  "sizeof_hdr": 348,
+  "vox_offset": 352.0,
+  "xyzt_units": 10,
+  "zooms": [
+   3.25,
+   3.25,
+   3.6000001430511475,
+   1.850000023841858
+  ]
+ },
+ "openneuro/ds004884/task-naming40_bold.json": {
+  "format": "json"
+ },
+ "openneuro/ds004884/task-rest_bold.json": {
+  "format": "json"
+ },
+ "openneuro/ds004958/dataset_description.json": {
+  "format": "json"
+ },
+ "openneuro/ds004958/participants.tsv": {
+  "format": "tsv"
+ },
+ "openneuro/ds004958/sub-fsm64ps/anat/sub-fsm64ps_acq-mp2rage_UNIT1.json": {
+  "format": "json"
+ },
+ "openneuro/ds004958/sub-fsm64ps/anat/sub-fsm64ps_acq-mp2rage_UNIT1.nii.gz": {
+  "axcodes": "RAS",
+  "byte_order": "little",
+  "compressed": true,
+  "datatype": "int16",
+  "datatype_code": 4,
+  "det_sign": 1,
+  "dim_info": 0,
+  "extensions": [],
+  "format": "nifti",
+  "intent_code": 0,
+  "magic": "n+1",
+  "nibabel_class": "Nifti1Image",
+  "oblique": true,
+  "pair": false,
+  "qfac": 1.0,
+  "qform_code": 1,
+  "readable": true,
+  "scaled": false,
+  "scl_inter": 0.0,
+  "scl_slope": 0.0,
+  "sform_code": 1,
+  "shape": [
+   176,
+   240,
+   256
+  ],
+  "sizeof_hdr": 348,
+  "vox_offset": 352.0,
+  "xyzt_units": 10,
+  "zooms": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ "openneuro/ds004958/sub-fsm64ps/anat/sub-fsm64ps_acq-mprageVnav_T1wRMS.json": {
+  "format": "json"
+ },
+ "openneuro/ds004958/sub-fsm64ps/anat/sub-fsm64ps_acq-mprageVnav_T1wRMS.nii.gz": {
+  "axcodes": "RAS",
+  "byte_order": "little",
+  "compressed": true,
+  "datatype": "int16",
+  "datatype_code": 4,
+  "det_sign": 1,
+  "dim_info": 0,
+  "extensions": [],
+  "format": "nifti",
+  "intent_code": 0,
+  "magic": "n+1",
+  "nibabel_class": "Nifti1Image",
+  "oblique": true,
+  "pair": false,
+  "qfac": 1.0,
+  "qform_code": 1,
+  "readable": true,
+  "scaled": false,
+  "scl_inter": 0.0,
+  "scl_slope": 0.0,
+  "sform_code": 1,
+  "shape": [
+   176,
+   256,
+   256
+  ],
+  "sizeof_hdr": 348,
+  "vox_offset": 352.0,
+  "xyzt_units": 10,
+  "zooms": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ "openneuro/ds004958/sub-fsm64ps/anat/sub-fsm64ps_acq-mprageVnav_echo-1_part-mag_T1w.json": {
+  "format": "json"
+ },
+ "openneuro/ds004958/sub-fsm64ps/anat/sub-fsm64ps_acq-mprageVnav_echo-1_part-mag_T1w.nii.gz": {
+  "axcodes": "RAS",
+  "byte_order": "little",
+  "compressed": true,
+  "datatype": "int16",
+  "datatype_code": 4,
+  "det_sign": 1,
+  "dim_info": 0,
+  "extensions": [],
+  "format": "nifti",
+  "intent_code": 0,
+  "magic": "n+1",
+  "nibabel_class": "Nifti1Image",
+  "oblique": true,
+  "pair": false,
+  "qfac": 1.0,
+  "qform_code": 1,
+  "readable": true,
+  "scaled": false,
+  "scl_inter": 0.0,
+  "scl_slope": 0.0,
+  "sform_code": 1,
+  "shape": [
+   176,
+   256,
+   256
+  ],
+  "sizeof_hdr": 348,
+  "vox_offset": 352.0,
+  "xyzt_units": 10,
+  "zooms": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ "openneuro/ds004958/sub-fsm64ps/anat/sub-fsm64ps_acq-t2spaceVnav_T2w.json": {
+  "format": "json"
+ },
+ "openneuro/ds004958/sub-fsm64ps/anat/sub-fsm64ps_acq-t2spaceVnav_T2w.nii.gz": {
+  "axcodes": "RAS",
+  "byte_order": "little",
+  "compressed": true,
+  "datatype": "int16",
+  "datatype_code": 4,
+  "det_sign": 1,
+  "dim_info": 0,
+  "extensions": [],
+  "format": "nifti",
+  "intent_code": 0,
+  "magic": "n+1",
+  "nibabel_class": "Nifti1Image",
+  "oblique": true,
+  "pair": false,
+  "qfac": 1.0,
+  "qform_code": 1,
+  "readable": true,
+  "scaled": false,
+  "scl_inter": 0.0,
+  "scl_slope": 0.0,
+  "sform_code": 1,
+  "shape": [
+   176,
+   256,
+   256
+  ],
+  "sizeof_hdr": 348,
+  "vox_offset": 352.0,
+  "xyzt_units": 10,
+  "zooms": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ "openneuro/ds004958/sub-fsm64ps/fmap/sub-fsm64ps_acq-gre_magnitude1.json": {
+  "format": "json"
+ },
+ "openneuro/ds004958/sub-fsm64ps/fmap/sub-fsm64ps_acq-gre_magnitude1.nii.gz": {
+  "axcodes": "LAS",
+  "byte_order": "little",
+  "compressed": true,
+  "datatype": "int16",
+  "datatype_code": 4,
+  "det_sign": -1,
+  "dim_info": 54,
+  "extensions": [],
+  "format": "nifti",
+  "intent_code": 0,
+  "magic": "n+1",
+  "nibabel_class": "Nifti1Image",
+  "oblique": true,
+  "pair": false,
+  "qfac": -1.0,
+  "qform_code": 1,
+  "readable": true,
+  "scaled": false,
+  "scl_inter": 0.0,
+  "scl_slope": 1.0,
+  "sform_code": 1,
+  "shape": [
+   64,
+   64,
+   72
+  ],
+  "sizeof_hdr": 348,
+  "vox_offset": 352.0,
+  "xyzt_units": 10,
+  "zooms": [
+   3.0,
+   3.0,
+   2.0
+  ]
+ },
+ "openneuro/ds004958/sub-fsm64ps/fmap/sub-fsm64ps_acq-gre_magnitude2.json": {
+  "format": "json"
+ },
+ "openneuro/ds004958/sub-fsm64ps/fmap/sub-fsm64ps_acq-gre_magnitude2.nii.gz": {
+  "axcodes": "LAS",
+  "byte_order": "little",
+  "compressed": true,
+  "datatype": "int16",
+  "datatype_code": 4,
+  "det_sign": -1,
+  "dim_info": 54,
+  "extensions": [],
+  "format": "nifti",
+  "intent_code": 0,
+  "magic": "n+1",
+  "nibabel_class": "Nifti1Image",
+  "oblique": true,
+  "pair": false,
+  "qfac": -1.0,
+  "qform_code": 1,
+  "readable": true,
+  "scaled": false,
+  "scl_inter": 0.0,
+  "scl_slope": 1.0,
+  "sform_code": 1,
+  "shape": [
+   64,
+   64,
+   72
+  ],
+  "sizeof_hdr": 348,
+  "vox_offset": 352.0,
+  "xyzt_units": 10,
+  "zooms": [
+   3.0,
+   3.0,
+   2.0
+  ]
+ },
+ "openneuro/ds004958/sub-fsm64ps/fmap/sub-fsm64ps_acq-gre_phasediff.json": {
+  "format": "json"
+ },
+ "openneuro/ds004958/sub-fsm64ps/fmap/sub-fsm64ps_acq-gre_phasediff.nii.gz": {
+  "axcodes": "LAS",
+  "byte_order": "little",
+  "compressed": true,
+  "datatype": "int16",
+  "datatype_code": 4,
+  "det_sign": -1,
+  "dim_info": 54,
+  "extensions": [],
+  "format": "nifti",
+  "intent_code": 0,
+  "magic": "n+1",
+  "nibabel_class": "Nifti1Image",
+  "oblique": true,
+  "pair": false,
+  "qfac": -1.0,
+  "qform_code": 1,
+  "readable": true,
+  "scaled": true,
+  "scl_inter": -4096.0,
+  "scl_slope": 2.0,
+  "sform_code": 1,
+  "shape": [
+   64,
+   64,
+   72
+  ],
+  "sizeof_hdr": 348,
+  "vox_offset": 352.0,
+  "xyzt_units": 10,
+  "zooms": [
+   3.0,
+   3.0,
+   2.0
+  ]
+ },
+ "openneuro/ds004958/sub-fsm64ps/fmap/sub-fsm64ps_acq-se_dir-AP_epi.json": {
+  "format": "json"
+ },
+ "openneuro/ds004958/sub-fsm64ps/fmap/sub-fsm64ps_acq-se_dir-AP_epi.nii.gz": {
+  "axcodes": "LAS",
+  "byte_order": "little",
+  "compressed": true,
+  "datatype": "uint16",
+  "datatype_code": 512,
+  "det_sign": -1,
+  "dim_info": 57,
+  "extensions": [],
+  "format": "nifti",
+  "intent_code": 0,
+  "magic": "n+1",
+  "nibabel_class": "Nifti1Image",
+  "oblique": true,
+  "pair": false,
+  "qfac": -1.0,
+  "qform_code": 1,
+  "readable": true,
+  "scaled": false,
+  "scl_inter": 0.0,
+  "scl_slope": 1.0,
+  "sform_code": 1,
+  "shape": [
+   104,
+   104,
+   72,
+   3
+  ],
+  "sizeof_hdr": 348,
+  "vox_offset": 352.0,
+  "xyzt_units": 10,
+  "zooms": [
+   2.0,
+   2.0,
+   2.0,
+   8.0
+  ]
+ },
+ "openneuro/ds004958/sub-fsm64ps/fmap/sub-fsm64ps_acq-se_dir-PA_epi.json": {
+  "format": "json"
+ },
+ "openneuro/ds004958/sub-fsm64ps/fmap/sub-fsm64ps_acq-se_dir-PA_epi.nii.gz": {
+  "axcodes": "LAS",
+  "byte_order": "little",
+  "compressed": true,
+  "datatype": "uint16",
+  "datatype_code": 512,
+  "det_sign": -1,
+  "dim_info": 57,
+  "extensions": [],
+  "format": "nifti",
+  "intent_code": 0,
+  "magic": "n+1",
+  "nibabel_class": "Nifti1Image",
+  "oblique": true,
+  "pair": false,
+  "qfac": -1.0,
+  "qform_code": 1,
+  "readable": true,
+  "scaled": false,
+  "scl_inter": 0.0,
+  "scl_slope": 1.0,
+  "sform_code": 1,
+  "shape": [
+   104,
+   104,
+   72,
+   3
+  ],
+  "sizeof_hdr": 348,
+  "vox_offset": 352.0,
+  "xyzt_units": 10,
+  "zooms": [
+   2.0,
+   2.0,
+   2.0,
+   8.0
+  ]
+ },
+ "openneuro/ds004958/sub-fsm64ps/func/sub-fsm64ps_task-rest_bold.json": {
+  "format": "json"
+ },
+ "openneuro/ds004958/sub-fsm64ps/func/sub-fsm64ps_task-rest_bold.nii.gz": {
+  "axcodes": "LAS",
+  "byte_order": "little",
+  "compressed": true,
+  "datatype": "uint16",
+  "datatype_code": 512,
+  "det_sign": -1,
+  "dim_info": 57,
+  "extensions": [],
+  "format": "nifti",
+  "intent_code": 0,
+  "magic": "n+1",
+  "nibabel_class": "Nifti1Image",
+  "oblique": true,
+  "pair": false,
+  "qfac": -1.0,
+  "qform_code": 1,
+  "readable": true,
+  "scaled": false,
+  "scl_inter": 0.0,
+  "scl_slope": 1.0,
+  "sform_code": 1,
+  "shape": [
+   104,
+   104,
+   72,
+   600
+  ],
+  "sizeof_hdr": 348,
+  "vox_offset": 352.0,
+  "xyzt_units": 10,
+  "zooms": [
+   2.0,
+   2.0,
+   2.0,
+   0.800000011920929
+  ]
+ },
+ "openneuro/ds004958/sub-fsm64ps/func/sub-fsm64ps_task-rest_sbref.json": {
+  "format": "json"
+ },
+ "openneuro/ds004958/sub-fsm64ps/func/sub-fsm64ps_task-rest_sbref.nii.gz": {
+  "axcodes": "LAS",
+  "byte_order": "little",
+  "compressed": true,
+  "datatype": "uint16",
+  "datatype_code": 512,
+  "det_sign": -1,
+  "dim_info": 57,
+  "extensions": [],
+  "format": "nifti",
+  "intent_code": 0,
+  "magic": "n+1",
+  "nibabel_class": "Nifti1Image",
+  "oblique": true,
+  "pair": false,
+  "qfac": -1.0,
+  "qform_code": 1,
+  "readable": true,
+  "scaled": false,
+  "scl_inter": 0.0,
+  "scl_slope": 1.0,
+  "sform_code": 1,
+  "shape": [
+   104,
+   104,
+   72
+  ],
+  "sizeof_hdr": 348,
+  "vox_offset": 352.0,
+  "xyzt_units": 10,
+  "zooms": [
+   2.0,
+   2.0,
+   2.0
+  ]
+ },
+ "openneuro/ds005003/dataset_description.json": {
+  "format": "json"
+ },
+ "openneuro/ds005003/patient_demographics.csv": {
+  "format": "other"
+ },
+ "openneuro/ds005003/sub-RS001/ses-1/anat/sub-RS001_ses-1_T1w.json": {
+  "format": "json"
+ },
+ "openneuro/ds005003/sub-RS001/ses-1/anat/sub-RS001_ses-1_T1w.nii.gz": {
+  "axcodes": "RAS",
+  "byte_order": "little",
+  "compressed": true,
+  "datatype": "int16",
+  "datatype_code": 4,
+  "det_sign": 1,
+  "dim_info": 54,
+  "extensions": [],
+  "format": "nifti",
+  "intent_code": 0,
+  "magic": "n+1",
+  "nibabel_class": "Nifti1Image",
+  "oblique": false,
+  "pair": false,
+  "qfac": 1.0,
+  "qform_code": 1,
+  "readable": true,
+  "scaled": true,
+  "scl_inter": 618.5094604492188,
+  "scl_slope": 0.01887541078031063,
+  "sform_code": 1,
+  "shape": [
+   144,
+   256,
+   256
+  ],
+  "sizeof_hdr": 348,
+  "vox_offset": 352.0,
+  "xyzt_units": 10,
+  "zooms": [
+   1.2000000476837158,
+   0.9765625,
+   0.9765625
+  ]
+ },
+ "openneuro/ds005003/sub-RS001/ses-1/anat/sub-RS001_ses-1_T2w.json": {
+  "format": "json"
+ },
+ "openneuro/ds005003/sub-RS001/ses-1/anat/sub-RS001_ses-1_T2w.nii.gz": {
+  "axcodes": "LAS",
+  "byte_order": "little",
+  "compressed": true,
+  "datatype": "int16",
+  "datatype_code": 4,
+  "det_sign": -1,
+  "dim_info": 54,
+  "extensions": [],
+  "format": "nifti",
+  "intent_code": 0,
+  "magic": "n+1",
+  "nibabel_class": "Nifti1Image",
+  "oblique": true,
+  "pair": false,
+  "qfac": -1.0,
+  "qform_code": 1,
+  "readable": true,
+  "scaled": true,
+  "scl_inter": 1232.018798828125,
+  "scl_slope": 0.03759822994470596,
+  "sform_code": 1,
+  "shape": [
+   320,
+   320,
+   30
+  ],
+  "sizeof_hdr": 348,
+  "vox_offset": 352.0,
+  "xyzt_units": 10,
+  "zooms": [
+   0.71875,
+   0.71875,
+   6.0
+  ]
+ },
+ "openneuro/ds005003/sub-RS001/ses-1/func/sub-RS001_ses-1_task-motor_bold.json": {
+  "format": "json"
+ },
+ "openneuro/ds005003/sub-RS001/ses-1/func/sub-RS001_ses-1_task-motor_bold.nii.gz": {
+  "axcodes": "LAS",
+  "byte_order": "little",
+  "compressed": true,
+  "datatype": "int16",
+  "datatype_code": 4,
+  "det_sign": -1,
+  "dim_info": 57,
+  "extensions": [],
+  "format": "nifti",
+  "intent_code": 0,
+  "magic": "n+1",
+  "nibabel_class": "Nifti1Image",
+  "oblique": false,
+  "pair": false,
+  "qfac": -1.0,
+  "qform_code": 1,
+  "readable": true,
+  "scaled": false,
+  "scl_inter": 0.0,
+  "scl_slope": 1.0,
+  "sform_code": 1,
+  "shape": [
+   64,
+   64,
+   36,
+   80
+  ],
+  "sizeof_hdr": 348,
+  "vox_offset": 352.0,
+  "xyzt_units": 10,
+  "zooms": [
+   3.90625,
+   3.90625,
+   4.0,
+   2.5999999046325684
+  ]
+ },
+ "openneuro/ds005003/sub-RS001/ses-1/func/sub-RS001_ses-1_task-rest_bold.json": {
+  "format": "json"
+ },
+ "openneuro/ds005003/sub-RS001/ses-1/func/sub-RS001_ses-1_task-rest_bold.nii.gz": {
+  "axcodes": "LAS",
+  "byte_order": "little",
+  "compressed": true,
+  "datatype": "int16",
+  "datatype_code": 4,
+  "det_sign": -1,
+  "dim_info": 57,
+  "extensions": [],
+  "format": "nifti",
+  "intent_code": 0,
+  "magic": "n+1",
+  "nibabel_class": "Nifti1Image",
+  "oblique": false,
+  "pair": false,
+  "qfac": -1.0,
+  "qform_code": 1,
+  "readable": true,
+  "scaled": false,
+  "scl_inter": 0.0,
+  "scl_slope": 1.0,
+  "sform_code": 1,
+  "shape": [
+   64,
+   64,
+   36,
+   80
+  ],
+  "sizeof_hdr": 348,
+  "vox_offset": 352.0,
+  "xyzt_units": 10,
+  "zooms": [
+   3.90625,
+   3.90625,
+   4.0,
+   2.5999999046325684
   ]
  },
  "openneuro/ds005040/dataset_description.json": {

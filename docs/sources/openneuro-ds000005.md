@@ -37,6 +37,15 @@ Tom SM, Fox CR, Trepel C, Poldrack RA (2007). The neural basis of loss aversion 
 - **In-plane T2 scaling.** The in-plane T2 has scl_slope = 0, which the NIfTI standard defines as "no scaling".
 
 
+## The data panel
+Every file of this collection is in the [data panel](../panel.md) (tag `panel`, 2026-10-24), and this subject has an fMRIPrep 25.2.6 oracle run (`ds000005-sub-01-noreconall`). After the panel's fetch every file was checked again against the snapshot's own content key (git-annex key or git blob id) and every image read to its end (complete); every anatomical image was checked for defacing (`tools/panel-survey/deface_check.py`: mid- and para-sagittal slices, the head's surface from the front and the side at a low threshold).
+
+| File | Defacing | The site may show |
+|---|---|---|
+| `sub-01/anat/sub-01_T1w.nii.gz` | defaced: the face's voxels set to 0 (OpenfMRI's defacing); no nose, mouth or eyes in the slices or on the surface | the head |
+| `sub-01/anat/sub-01_inplaneT2.nii.gz` | 34 axial slices of 4 mm that end above the eyes: no face in the field of view | the head |
+
+
 ## Files
 
 | Tier | Files | Size |
@@ -46,7 +55,7 @@ Tom SM, Fox CR, Trepel C, Poldrack RA (2007). The neural basis of loss aversion 
 | full | 1 | 38.9 MB |
 | **total** | **7** | **100.4 MB** |
 
-Sizes are in decimal units (1 MB = 10^6 bytes). Paths are relative to the collection's root in the catalog (`openneuro/ds000005/`). SHA-256, URLs and tags are in [`catalog/openneuro-ds000005.toml`](../../catalog/openneuro-ds000005.toml).
+Sizes are in decimal units (1 MB = 10^6 bytes). Paths are relative to the collection's root in the catalog (`openneuro/ds000005/`). SHA-256, URLs and tags are in [`catalog/openneuro-ds000005.toml`](../../catalog/openneuro-ds000005.toml). Every file is tagged `panel`.
 
 | File | Tier | Size | Why it is in the set |
 |---|---|---:|---|

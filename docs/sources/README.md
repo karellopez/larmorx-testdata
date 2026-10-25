@@ -22,7 +22,7 @@ Synthetic files under `data/synthetic/` are documented by their generator in `ge
   - the CID digest for ITK.
 
   Finally, the whole catalog was re-downloaded into an empty cache with `python -m larmorx_testdata fetch --tier full --jobs 6`, which verifies every hash. Every fallback URL was content-checked as well.
-- **Retrieval date.** All files were retrieved on 2026-10-09.
+- **Retrieval date.** All files were retrieved on 2026-10-09, except the [data panel](../panel.md)'s additions, retrieved on 2026-10-24 (each of those files was also checked against its snapshot's own content key: the git-annex key of an annexed file, the git blob id of a file kept in git).
 - **Sizes.** Sizes are in decimal units (1 MB = 10^6 bytes). The `list` command prints binary units (MiB) labelled "MB".
 
 ## Budgets
@@ -30,9 +30,11 @@ Each tier includes the smaller ones. The totals below are for the real-data coll
 
 | Tier | Files | Size | Budget |
 |---|---:|---:|---:|
-| smoke | 223 | 16.8 MB | ≤ 50 MB |
-| standard (incl. smoke) | 321 | 1.10 GB | ≤ 2 GB |
-| full (everything) | 330 | 2.45 GB | unbounded |
+| smoke | 292 | 17.5 MB | ≤ 50 MB |
+| standard (incl. smoke) | 390 | 1.10 GB | ≤ 2 GB |
+| full (everything) | 456 | 3.93 GB | unbounded |
+
+The [data panel](../panel.md)'s 219 files (2.35 GB, tag `panel`) are in these totals; its images are in `full`.
 
 ## Collections
 Cells give *files / size* per tier (not cumulative). Licence names are SPDX identifiers, except for two:
@@ -75,12 +77,24 @@ Cells give *files / size* per tier (not cumulative). Licence names are SPDX iden
 | [openneuro-ds000117](openneuro-ds000117.md) | CC0-1.0 | 3 / 39.9 KB | 1 / 36.9 MB | – | 4 / 36.9 MB | single-band BOLD with complete per-run metadata (interleaved SliceTiming) |
 | [openneuro-ds003452](openneuro-ds003452.md) | CC0-1.0 | 4 / 8.8 KB | – | 3 / 490.9 MB | 7 / 490.9 MB | 650-volume multiband-4 BOLD benchmark + sbref + 0.8 mm T1w |
 
+### Acquisition variety: the data panel's multiband sets
+
+| Collection | Licence | smoke | standard | full | Total | Provides |
+|---|---|---:|---:|---:|---:|---|
+| [openneuro-ds004958](openneuro-ds004958.md) | CC0-1.0 | 13 / 136.5 KB | – | 11 / 727.3 MB | 24 / 727.4 MB | multiband-8 BOLD (600 volumes, TR 0.8 s) with sbref, SE pair and GRE phase difference, 3 T MP2RAGE, multi-echo MPRAGE, T2-SPACE |
+| [openneuro-ds002603](openneuro-ds002603.md) | CC0-1.0 | 8 / 10.7 KB | – | 8 / 246.8 MB | 16 / 246.8 MB | Philips single-band and multiband-4 BOLD (588 volumes, TR 0.55 s), per-run reversed-PE EPIs, phase difference |
+
 ### Populations
 
 | Collection | Licence | smoke | standard | full | Total | Provides |
 |---|---|---:|---:|---:|---:|---|
-| [openneuro-ds000228](openneuro-ds000228.md) | CC0-1.0 | 3 / 167.8 KB | 1 / 5.4 MB | – | 4 / 5.5 MB | pediatric T1w (3.5 years) |
-| [openneuro-ds003592](openneuro-ds003592.md) | CC0-1.0 | 3 / 8.8 KB | 1 / 9.4 MB | – | 4 / 9.4 MB | older-adult T1w (82 years) |
+| [openneuro-ds000228](openneuro-ds000228.md) | CC0-1.0 | 5 / 501.7 KB | 1 / 5.4 MB | 1 / 28.8 MB | 7 / 34.7 MB | pediatric T1w and BOLD (3.5 years), descending slices |
+| [openneuro-ds003592](openneuro-ds003592.md) | CC0-1.0 | 7 / 11.1 KB | 1 / 9.4 MB | 4 / 129.4 MB | 12 / 138.8 MB | older-adult T1w (82 years), three-echo BOLD, FLAIR |
+| [openneuro-ds000256](openneuro-ds000256.md) | PDDL-1.0 | 13 / 212.9 KB | – | 10 / 87.7 MB | 23 / 87.9 MB | a 7.5-year-old: three rest runs of graded head motion, low-quality T1w, T2w |
+| [openneuro-ds002422](openneuro-ds002422.md) | CC0-1.0 | 8 / 8.4 KB | – | 10 / 132.7 MB | 18 / 132.7 MB | 1.5 T (Siemens Avanto), a 75-year-old: MPRAGE, rest and slab task BOLD, phase differences |
+| [openneuro-ds004173](openneuro-ds004173.md) | CC0-1.0 | 6 / 24.9 KB | – | 3 / 34.7 MB | 9 / 34.7 MB | one T1w three times: still, slight and strong head motion (a 64.6-year-old) |
+| [openneuro-ds005003](openneuro-ds005003.md) | CC0-1.0 | 5 / 10.4 KB | – | 5 / 37.7 MB | 10 / 37.7 MB | a 70 mL frontal oligodendroglioma: T1w, thick-slice T2w, rest and motor BOLD |
+| [openneuro-ds004884](openneuro-ds004884.md) | CC0-1.0 | 10 / 20.5 KB | – | 5 / 50.7 MB | 15 / 50.7 MB | a chronic stroke with its manual lesion mask (on the T2w), sparse and rest BOLD |
 
 ### NIfTI header edge cases found in real datasets
 
@@ -183,7 +197,7 @@ Tags follow the README vocabulary, extended where needed:
 | Modality | `anat`, `func`, `fmap`, `perf`, `mrs`, `template`, `mask`, `dseg`, `probseg`, `boldref`, `confounds`, `derivative` |
 | BIDS suffix | `T1w`, `T2w`, `T2starw`, `inplaneT1`, `inplaneT2`, `bold`, `sbref`, `epi`, `phasediff`, `phase1`, `phase2`, `magnitude`, `magnitude1`, `magnitude2`, `fieldmap`, `asl` |
 | Acquisition / population | `multi-echo`, `multiband`, `7T`, `pediatric`, `older-adult` |
-| Purpose | `real`, `edge-case`, `malformed`, `benchmark` |
+| Purpose | `real`, `edge-case`, `malformed`, `benchmark`, `panel` (the [data panel](../panel.md): every tool is validated and shown on these files) |
 
 ## Exclusions, substitutions and gaps
 - **`tpl-MNI152NLin6Asym` excluded.** It is FSL's MNI152 template. It has no licence file, and its upstream copy is under the FSL licence. [templateflow-MNI152Lin](templateflow-MNI152Lin.md) replaces it with the same 91×109×91 2 mm grid. fMRIPrep derivatives in that space (AROMA, the 6Asym `.h5`) were also left out.

@@ -1,0 +1,95 @@
+# Provenance, licence and file rationale: docs/sources/openneuro-ds004173.md
+
+[collection]
+id = "openneuro-ds004173"
+title = "Movement-related artefacts (MR-ART) (OpenNeuro ds004173)"
+licence = "CC0-1.0"
+source_url = "https://openneuro.org/datasets/ds004173/versions/1.0.2"
+version = "1.0.2 (git fb45b349f21faa4b65ad23089788bbea30d07d74)"
+doi = "10.18112/openneuro.ds004173.v1.0.2"
+citation = "Nárai Á, Hermann P, Auer T, Kemenczky P, Szalma J, Homolya I, Somogyi E, Vakli P, Weiss B, Vidnyánszky Z (2022). Movement-related artefacts (MR-ART) dataset of matched motion-corrupted and clean structural MRI brain scans. Scientific Data 9:630, doi:10.1038/s41597-022-01694-8. Dataset: OpenNeuro ds004173 v1.0.2, doi:10.18112/openneuro.ds004173.v1.0.2"
+description = "Matched T1w scans of one 64.6-year-old (sub-603309, Siemens Prisma 3 T): still, slight and strong head motion during the same session, rated 1, 2 and 3 by the dataset's experts; defaced."
+
+# --- metadata ---
+[[files]]
+path = "openneuro/ds004173/dataset_description.json"
+sha256 = "e091810cdc27fcf1b64162c22cd0f1f8da2a48e9283d0511e49b3660ab6f2a40"
+size = 1149
+tier = "smoke"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds004173/dataset_description.json?versionId=0jXcXbMJ5MXe9KKFCkepmAtoEo92CUWp", "https://openneuro.org/crn/datasets/ds004173/snapshots/1.0.2/files/dataset_description.json"]
+tags = ["json", "panel"]
+description = "BIDS dataset description; its License field (CC0) is the licence evidence."
+
+[[files]]
+path = "openneuro/ds004173/participants.tsv"
+sha256 = "9f3c245c2a6e3fa8722633faadac3a5b53486acbb1a3819c0b4ac93ebf7cce5a"
+size = 2835
+tier = "smoke"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds004173/participants.tsv?versionId=gD2aRbxvCF9tzui3GXKALZkOzVPSGpDM", "https://openneuro.org/crn/datasets/ds004173/snapshots/1.0.2/files/participants.tsv"]
+tags = ["tsv", "panel"]
+description = "Ages and sexes (sub-603309: F, 64.64)."
+
+# --- derivatives ---
+[[files]]
+path = "openneuro/ds004173/derivatives/scores.tsv"
+sha256 = "d7b824ca20a79f1c0dd868625a49cba1278c81ee6be2beaa92c215b034963207"
+size = 13960
+tier = "smoke"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds004173/derivatives/scores.tsv?versionId=LtflhGiYPVfkzUDQrv4F38R2WUGd.IQT", "https://openneuro.org/crn/datasets/ds004173/snapshots/1.0.2/files/derivatives:scores.tsv"]
+tags = ["tsv", "panel"]
+description = "Expert quality scores per scan (1 good, 2 medium, 3 bad)."
+
+# --- anat ---
+[[files]]
+path = "openneuro/ds004173/sub-603309/anat/sub-603309_acq-standard_T1w.nii.gz"
+sha256 = "728302b8ed4d1f4a9bc5259ac1318a777e7289e231a6f7f181f9daa50558f8e9"
+size = 11044282
+tier = "full"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds004173/sub-603309/anat/sub-603309_acq-standard_T1w.nii.gz?versionId=DfdEHNq3iooCWPIN3G1yS4mPq0a7ISkE", "https://openneuro.org/crn/datasets/ds004173/snapshots/1.0.2/files/sub-603309:anat:sub-603309_acq-standard_T1w.nii.gz"]
+tags = ["nifti", "anat", "T1w", "older-adult", "real", "panel"]
+description = "MPRAGE without motion (score 1): the clean reference."
+
+[[files]]
+path = "openneuro/ds004173/sub-603309/anat/sub-603309_acq-standard_T1w.json"
+sha256 = "b08770afe81d0d731bc968fedcec8d2e13525c463df8fb5ecb4516500e654f62"
+size = 2332
+tier = "smoke"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds004173/sub-603309/anat/sub-603309_acq-standard_T1w.json?versionId=hWj.vqKyunp7.kFkpajSYLJOJd2L3VhB", "https://openneuro.org/crn/datasets/ds004173/snapshots/1.0.2/files/sub-603309:anat:sub-603309_acq-standard_T1w.json"]
+tags = ["json", "anat", "T1w", "panel"]
+description = "BIDS sidecar."
+
+[[files]]
+path = "openneuro/ds004173/sub-603309/anat/sub-603309_acq-headmotion1_T1w.nii.gz"
+sha256 = "9f82a057d65299fbfff3bf2bbd88ed6c5a9529d187d27c7900ed98bb424ae4e8"
+size = 11483919
+tier = "full"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds004173/sub-603309/anat/sub-603309_acq-headmotion1_T1w.nii.gz?versionId=_OrJk2DSZExbJZD73l0nnoTnl66ar_rk", "https://openneuro.org/crn/datasets/ds004173/snapshots/1.0.2/files/sub-603309:anat:sub-603309_acq-headmotion1_T1w.nii.gz"]
+tags = ["nifti", "anat", "T1w", "older-adult", "real", "edge-case", "panel"]
+description = "Same protocol with slight instructed head motion (score 2)."
+
+[[files]]
+path = "openneuro/ds004173/sub-603309/anat/sub-603309_acq-headmotion1_T1w.json"
+sha256 = "181128d83da852bf797f4bc2b7997a056bc263882ce09dfb7c8a4dc117e371df"
+size = 2318
+tier = "smoke"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds004173/sub-603309/anat/sub-603309_acq-headmotion1_T1w.json?versionId=HmUTjZqvQrXj36Xk56eOULB5vTjizJdx", "https://openneuro.org/crn/datasets/ds004173/snapshots/1.0.2/files/sub-603309:anat:sub-603309_acq-headmotion1_T1w.json"]
+tags = ["json", "anat", "T1w", "panel"]
+description = "BIDS sidecar."
+
+[[files]]
+path = "openneuro/ds004173/sub-603309/anat/sub-603309_acq-headmotion2_T1w.nii.gz"
+sha256 = "c57cecdd8d2701dac845ae06e9d85259ac6d8f264136a1712a0ed00cbfd36ce1"
+size = 12124094
+tier = "full"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds004173/sub-603309/anat/sub-603309_acq-headmotion2_T1w.nii.gz?versionId=4xXeeOl89j1cqJanR0AuHj4As7FJEXG8", "https://openneuro.org/crn/datasets/ds004173/snapshots/1.0.2/files/sub-603309:anat:sub-603309_acq-headmotion2_T1w.nii.gz"]
+tags = ["nifti", "anat", "T1w", "older-adult", "real", "edge-case", "panel"]
+description = "Same protocol with strong instructed head motion (score 3): ringing and blurring artefacts."
+
+[[files]]
+path = "openneuro/ds004173/sub-603309/anat/sub-603309_acq-headmotion2_T1w.json"
+sha256 = "12a9c58c7d178e9b1ffb8b38c7b7c05848c60de77283a4a9cb57808c90a81aca"
+size = 2318
+tier = "smoke"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds004173/sub-603309/anat/sub-603309_acq-headmotion2_T1w.json?versionId=ovsihndPIMDWDpM2d7vsbBzlPdba68Y4", "https://openneuro.org/crn/datasets/ds004173/snapshots/1.0.2/files/sub-603309:anat:sub-603309_acq-headmotion2_T1w.json"]
+tags = ["json", "anat", "T1w", "panel"]
+description = "BIDS sidecar."

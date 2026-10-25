@@ -6,6 +6,7 @@ title = "fMRIPrep boot camp 7T training dataset (OpenNeuro ds005454)"
 licence = "CC-BY-4.0"
 source_url = "https://openneuro.org/datasets/ds005454/versions/1.0.0"
 version = "1.0.0 (git cdd3369413f11e817fe5c72bfe73b0b9e035d839)"
+doi = "10.18112/openneuro.ds005454.v1.0.0"
 citation = "Sleight EC, Esteban O, Grouiller F. fMRIPrep boot camp -- 7T training dataset. OpenNeuro ds005454, version 1.0.0. doi:10.18112/openneuro.ds005454.v1.0.0"
 description = "7 T (Siemens MAGNETOM Terra.X) subject 16: 0.8 mm MP2RAGE UNI (raw and denoised), a GRE phase-difference fieldmap linked with B0FieldIdentifier/B0FieldSource, and a 1.4 mm multiband resting-state BOLD."
 
@@ -16,7 +17,7 @@ sha256 = "c1b8b2adda5f235b10068df3063889864d0f734af046fcd0645e175649a6e385"
 size = 496
 tier = "smoke"
 urls = ["https://s3.amazonaws.com/openneuro.org/ds005454/dataset_description.json?versionId=B6V8FsWPtDVUXnOPTPsiwt1rmf1kVZNz", "https://openneuro.org/crn/datasets/ds005454/snapshots/1.0.0/files/dataset_description.json"]
-tags = ["json"]
+tags = ["json", "panel"]
 description = "BIDS dataset description (License 'CC0', DatasetDOI); see the docs for the conflicting LICENSE file."
 
 [[files]]
@@ -25,7 +26,7 @@ sha256 = "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
 size = 18657
 tier = "smoke"
 urls = ["https://s3.amazonaws.com/openneuro.org/ds005454/LICENSE?versionId=TfUNC1m0m5JJeeYY9xBiqLJEfXxnOeZF", "https://openneuro.org/crn/datasets/ds005454/snapshots/1.0.0/files/LICENSE"]
-tags = ["text"]
+tags = ["text", "panel"]
 description = "Top-level LICENSE file shipped in the snapshot: the CC BY 4.0 legal code, which conflicts with License 'CC0' in dataset_description.json; kept as licence evidence (the catalog applies the stricter CC-BY-4.0)."
 
 [[files]]
@@ -34,7 +35,7 @@ sha256 = "64bde7e5bbd99e86f14e20ce6ded421355d67119156557d53f657463da5630ed"
 size = 2307
 tier = "smoke"
 urls = ["https://s3.amazonaws.com/openneuro.org/ds005454/task-rest_bold.json?versionId=1uY6TB_1qTLixaZ_lvG6BxYk_WzcLxGW", "https://openneuro.org/crn/datasets/ds005454/snapshots/1.0.0/files/task-rest_bold.json"]
-tags = ["json", "func", "bold", "7T"]
+tags = ["json", "func", "bold", "7T", "panel"]
 description = "Top-level resting-state sidecar (7 T Siemens MAGNETOM Terra.X, MultibandAccelerationFactor 4, GRAPPA 3, TR 1.5 s, TotalReadoutTime)."
 
 # --- anat ---
@@ -44,7 +45,7 @@ sha256 = "f92d07e26fbbb8240e2ccd37414f2d7fc8b7ec7d2da3e4840d4aa61bad1a17fa"
 size = 19947038
 tier = "standard"
 urls = ["https://s3.amazonaws.com/openneuro.org/ds005454/sub-16/anat/sub-16_acq-denoised_T1w.nii.gz?versionId=w3.88Oevzvr7PWiLbjgjoAHxfVV0kSiJ", "https://openneuro.org/crn/datasets/ds005454/objects/SHA256E-s19947038--f92d07e26fbbb8240e2ccd37414f2d7fc8b7ec7d2da3e4840d4aa61bad1a17fa.nii.gz"]
-tags = ["nifti", "anat", "T1w", "real", "7T"]
+tags = ["nifti", "anat", "T1w", "real", "7T", "panel"]
 description = "7 T MP2RAGE UNI image after vendor denoising (224x272x288 at 0.8x0.8x0.8 mm, int16 scaled with scl_slope 0.0625/scl_inter 2047.5, slightly oblique ~0.05 rad): the 7 T anatomical of the set; high resolution and 7 T B1 inhomogeneity stress N4, brain extraction and registration."
 
 [[files]]
@@ -53,7 +54,7 @@ sha256 = "44bbad40e194949c3b042912bb6e1d8f6b514037b9d47262a2a8c03384f6ff35"
 size = 2229
 tier = "smoke"
 urls = ["https://s3.amazonaws.com/openneuro.org/ds005454/sub-16/anat/sub-16_acq-denoised_T1w.json?versionId=BZqJDQvJuy4zvRrU8S9dvgI.Q6mr_y9b", "https://openneuro.org/crn/datasets/ds005454/snapshots/1.0.0/files/sub-16:anat:sub-16_acq-denoised_T1w.json"]
-tags = ["json", "anat", "T1w", "7T"]
+tags = ["json", "anat", "T1w", "7T", "panel"]
 description = "Sidecar of the denoised MP2RAGE T1w (MagneticFieldStrength 7)."
 
 [[files]]
@@ -62,7 +63,7 @@ sha256 = "971678c9fb76ae129623f23a13b8cc7a64a3574b3b5b9672f13e69b6314622e3"
 size = 24593335
 tier = "full"
 urls = ["https://s3.amazonaws.com/openneuro.org/ds005454/sub-16/anat/sub-16_acq-mp2rage_T1w.nii.gz?versionId=u3sDkwWvninM_5OYFrLTOTqlJyFCr6VW", "https://openneuro.org/crn/datasets/ds005454/objects/SHA256E-s24593335--971678c9fb76ae129623f23a13b8cc7a64a3574b3b5b9672f13e69b6314622e3.nii.gz"]
-tags = ["nifti", "anat", "T1w", "real", "7T", "benchmark"]
+tags = ["nifti", "anat", "T1w", "real", "7T", "benchmark", "panel"]
 description = "High-resolution anatomical benchmark input: the raw 7 T MP2RAGE UNI (0.8 mm isotropic, 17.5 M voxels) with its characteristic salt-and-pepper background noise, same grid as the denoised T1w."
 
 [[files]]
@@ -71,7 +72,7 @@ sha256 = "6e8f2ca6155218d269894f648a5ce890d7b090b3728674fd98ce2be108c3b590"
 size = 2208
 tier = "smoke"
 urls = ["https://s3.amazonaws.com/openneuro.org/ds005454/sub-16/anat/sub-16_acq-mp2rage_T1w.json?versionId=zIAvAp8svcT7yhOaf.nnk_p6nI60rq85", "https://openneuro.org/crn/datasets/ds005454/snapshots/1.0.0/files/sub-16:anat:sub-16_acq-mp2rage_T1w.json"]
-tags = ["json", "anat", "T1w", "7T"]
+tags = ["json", "anat", "T1w", "7T", "panel"]
 description = "Sidecar of the raw MP2RAGE UNI."
 
 # --- fmap ---
@@ -81,7 +82,7 @@ sha256 = "ae068234f6ed9bf604e1f867cbd7af882328d23722d79efb9e0c235363b50e54"
 size = 846933
 tier = "standard"
 urls = ["https://s3.amazonaws.com/openneuro.org/ds005454/sub-16/fmap/sub-16_magnitude1.nii.gz?versionId=rERlupsFiHzRjz5ShSKa5f7W0Hw.0yY7", "https://openneuro.org/crn/datasets/ds005454/objects/SHA256E-s846933--ae068234f6ed9bf604e1f867cbd7af882328d23722d79efb9e0c235363b50e54.nii.gz"]
-tags = ["nifti", "fmap", "magnitude1", "real", "7T"]
+tags = ["nifti", "fmap", "magnitude1", "real", "7T", "panel"]
 description = "7 T GRE fieldmap, first-echo magnitude (112x112x70 at 2x2x2.1 mm, TE 3.06 ms, oblique like the BOLD)."
 
 [[files]]
@@ -90,7 +91,7 @@ sha256 = "70f5ad357e9f5a8b8095e8d1a8dd2136ec5942eacbec2d8a0901e4213051aa73"
 size = 3094
 tier = "smoke"
 urls = ["https://s3.amazonaws.com/openneuro.org/ds005454/sub-16/fmap/sub-16_magnitude1.json?versionId=QkrBrnPAdJ.pneCtUUQfQRkdGjpkndAv", "https://openneuro.org/crn/datasets/ds005454/snapshots/1.0.0/files/sub-16:fmap:sub-16_magnitude1.json"]
-tags = ["json", "fmap", "magnitude1", "7T"]
+tags = ["json", "fmap", "magnitude1", "7T", "panel"]
 description = "Sidecar of magnitude1 (B0FieldIdentifier 'gre16')."
 
 [[files]]
@@ -99,7 +100,7 @@ sha256 = "1fbc62bfdff4bba3da84a21d420412133a22cc1d2f2ce7708c71f167222049bd"
 size = 843650
 tier = "standard"
 urls = ["https://s3.amazonaws.com/openneuro.org/ds005454/sub-16/fmap/sub-16_magnitude2.nii.gz?versionId=y0qyhxhbGoiPFCqKysXz17KXiisiavuN", "https://openneuro.org/crn/datasets/ds005454/objects/SHA256E-s843650--1fbc62bfdff4bba3da84a21d420412133a22cc1d2f2ce7708c71f167222049bd.nii.gz"]
-tags = ["nifti", "fmap", "magnitude2", "real", "7T"]
+tags = ["nifti", "fmap", "magnitude2", "real", "7T", "panel"]
 description = "7 T GRE fieldmap, second-echo magnitude (TE 4.08 ms)."
 
 [[files]]
@@ -108,7 +109,7 @@ sha256 = "fabd8500f402326d6570f03aefd9fd6489598e16b4cfdd1f2670fa707614c0a2"
 size = 3100
 tier = "smoke"
 urls = ["https://s3.amazonaws.com/openneuro.org/ds005454/sub-16/fmap/sub-16_magnitude2.json?versionId=5TvduXzoX2WK3gPjSyoYLrkngvTVBtgx", "https://openneuro.org/crn/datasets/ds005454/snapshots/1.0.0/files/sub-16:fmap:sub-16_magnitude2.json"]
-tags = ["json", "fmap", "magnitude2", "7T"]
+tags = ["json", "fmap", "magnitude2", "7T", "panel"]
 description = "Sidecar of magnitude2."
 
 [[files]]
@@ -117,7 +118,7 @@ sha256 = "ef84f4949b28f3fba79d297dc53b6985a4987b1f8d6c46f34bf6954537cb3c3e"
 size = 1386772
 tier = "standard"
 urls = ["https://s3.amazonaws.com/openneuro.org/ds005454/sub-16/fmap/sub-16_phasediff.nii.gz?versionId=k8dHVOkLdUreevFU2OK2IAq4vKp2CXmX", "https://openneuro.org/crn/datasets/ds005454/objects/SHA256E-s1386772--ef84f4949b28f3fba79d297dc53b6985a4987b1f8d6c46f34bf6954537cb3c3e.nii.gz"]
-tags = ["nifti", "fmap", "phasediff", "real", "7T"]
+tags = ["nifti", "fmap", "phasediff", "real", "7T", "panel"]
 description = "7 T phase-difference map stored as scaled int16 (scl_slope 2, scl_inter -4096, i.e. -4096..4094 after scaling): phasediff whose physical range only appears after applying scl_slope/inter."
 
 [[files]]
@@ -126,7 +127,7 @@ sha256 = "8f7e433c7260935d4b42160e6e875fc8ec875778620b268d0468ea3476496c54"
 size = 3160
 tier = "smoke"
 urls = ["https://s3.amazonaws.com/openneuro.org/ds005454/sub-16/fmap/sub-16_phasediff.json?versionId=R1C4yG6P0k5r6lKEdp4E9brqrj4xecxs", "https://openneuro.org/crn/datasets/ds005454/snapshots/1.0.0/files/sub-16:fmap:sub-16_phasediff.json"]
-tags = ["json", "fmap", "phasediff", "7T"]
+tags = ["json", "fmap", "phasediff", "7T", "panel"]
 description = "Sidecar of the phasediff: EchoTime1/EchoTime2 and B0FieldIdentifier 'gre16' (linked to the BOLD by B0FieldSource rather than IntendedFor)."
 
 # --- func ---
@@ -136,7 +137,7 @@ sha256 = "ce8957bdd40178f110bb2347e53556e919f07062475f5150cab428a1e8610950"
 size = 607150546
 tier = "full"
 urls = ["https://s3.amazonaws.com/openneuro.org/ds005454/sub-16/func/sub-16_task-rest_bold.nii.gz?versionId=H6RQzcF3aAybj32EnPzWbvu8YmpggKvv", "https://openneuro.org/crn/datasets/ds005454/objects/SHA256E-s607150546--ce8957bdd40178f110bb2347e53556e919f07062475f5150cab428a1e8610950.nii.gz"]
-tags = ["nifti", "func", "bold", "real", "7T", "multiband", "benchmark"]
+tags = ["nifti", "func", "bold", "real", "7T", "multiband", "benchmark", "panel"]
 description = "7 T resting-state BOLD (160x160x96x280 at 1.4 mm isotropic, TR 1.5 s, multiband 4 + GRAPPA 3, oblique ~0.39 rad, 1.38 GB uncompressed): high-resolution BOLD benchmark for HMC/SDC/resampling."
 
 [[files]]
@@ -145,5 +146,5 @@ sha256 = "c1f38ea2fa804562a22ddbcdd71bf573cea49e629cd222a8b06c310b872a771c"
 size = 3735
 tier = "smoke"
 urls = ["https://s3.amazonaws.com/openneuro.org/ds005454/sub-16/func/sub-16_task-rest_bold.json?versionId=dV_CC9LOS5ArcGgRdVF9kBHksut3JGro", "https://openneuro.org/crn/datasets/ds005454/snapshots/1.0.0/files/sub-16:func:sub-16_task-rest_bold.json"]
-tags = ["json", "func", "bold", "7T", "multiband"]
+tags = ["json", "func", "bold", "7T", "multiband", "panel"]
 description = "Per-run BOLD sidecar: SliceTiming (96 slices, 24 unique times), PhaseEncodingDirection j-, TotalReadoutTime, B0FieldSource 'gre16'."

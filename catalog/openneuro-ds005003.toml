@@ -1,0 +1,104 @@
+# Provenance, licence and file rationale: docs/sources/openneuro-ds005003.md
+
+[collection]
+id = "openneuro-ds005003"
+title = "Retrospective Task/Rest fMRI Data from Tumor Patients (OpenNeuro ds005003)"
+licence = "CC0-1.0"
+source_url = "https://openneuro.org/datasets/ds005003/versions/2.0.0"
+version = "2.0.0 (git 143e1d3b0d288606dab168716efaefcfbba81fc2)"
+doi = "10.18112/openneuro.ds005003.v2.0.0"
+citation = "Leuthardt EC, Shimony JS, Snyder AZ, Dierker D, Park KY. Retrospective Task/Rest fMRI Data from Tumor Patients. OpenNeuro ds005003 v2.0.0, doi:10.18112/openneuro.ds005003.v2.0.0. The authors ask to cite doi:10.1016/j.nic.2017.06.011 and doi:10.1371/journal.pone.0236423 and to acknowledge accession ds005003."
+description = "Brain-tumour patient RS001 (31 y, M; right frontal oligodendroglioma, 70 mL, per patient_demographics.csv), Siemens Trio 3 T: MPRAGE T1w, 2D T2 BLADE (30 slices of 5 mm, 1 mm gap), rest and motor BOLD (ep2d_pace, interleaved odd-first, complete SliceTiming and phase-encoding metadata); defaced."
+
+# --- metadata ---
+[[files]]
+path = "openneuro/ds005003/dataset_description.json"
+sha256 = "e1aaef9f34b4a71e5aedbb3692e43f372ad8f1393b0079dbdd4bc27040ee21c2"
+size = 1339
+tier = "smoke"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds005003/dataset_description.json?versionId=rtHMtT05AZKpPLPux.13zCWtTkPAAmo_", "https://openneuro.org/crn/datasets/ds005003/snapshots/2.0.0/files/dataset_description.json"]
+tags = ["json", "panel"]
+description = "BIDS dataset description; its License field (CC0) is the licence evidence."
+
+[[files]]
+path = "openneuro/ds005003/patient_demographics.csv"
+sha256 = "c212d5085b283fd45b076497139fd6ad58709488803148838e8c4f790a414b3a"
+size = 2982
+tier = "full"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds005003/patient_demographics.csv?versionId=XgGqC7izfDpthdHQB7s1t7hv44oBZnDv", "https://openneuro.org/crn/datasets/ds005003/snapshots/2.0.0/files/patient_demographics.csv"]
+tags = ["text", "panel"]
+description = "Tumour location, size and pathology per patient (RS 001: right frontal lobe, 70 mL, oligodendroglioma)."
+
+# --- anat ---
+[[files]]
+path = "openneuro/ds005003/sub-RS001/ses-1/anat/sub-RS001_ses-1_T1w.nii.gz"
+sha256 = "cf629160e24ea365f08f8659c05dfd6e9c71a1a17e47d7d545065ffc69781e5a"
+size = 10558018
+tier = "full"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds005003/sub-RS001/ses-1/anat/sub-RS001_ses-1_T1w.nii.gz?versionId=Oh3_5lWuu1vA2ha5WAJht6L8pFaJRAz0", "https://openneuro.org/crn/datasets/ds005003/snapshots/2.0.0/files/sub-RS001:ses-1:anat:sub-RS001_ses-1_T1w.nii.gz"]
+tags = ["nifti", "anat", "T1w", "real", "panel"]
+description = "MPRAGE (TR 1.9 s, TI 0.9 s) of a brain with a 70 mL frontal glioma: brain extraction, segmentation and template registration with a lesion."
+
+[[files]]
+path = "openneuro/ds005003/sub-RS001/ses-1/anat/sub-RS001_ses-1_T1w.json"
+sha256 = "7751d211129159296319d990266798c515ce64bdaeb3f03fd3373fe7197957c2"
+size = 2205
+tier = "smoke"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds005003/sub-RS001/ses-1/anat/sub-RS001_ses-1_T1w.json?versionId=WowXtR2453ZeLg0vtRwqQ1Ghy2EH5WIq", "https://openneuro.org/crn/datasets/ds005003/snapshots/2.0.0/files/sub-RS001:ses-1:anat:sub-RS001_ses-1_T1w.json"]
+tags = ["json", "anat", "T1w", "panel"]
+description = "BIDS sidecar."
+
+[[files]]
+path = "openneuro/ds005003/sub-RS001/ses-1/anat/sub-RS001_ses-1_T2w.nii.gz"
+sha256 = "f9d0b881a767a40c62dfefadd0116555ad41209cfdd79ada433a7803d48b1cf1"
+size = 3240078
+tier = "full"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds005003/sub-RS001/ses-1/anat/sub-RS001_ses-1_T2w.nii.gz?versionId=XAiqIo.ZmdU9lMyBvIImfw.jd.DCeln9", "https://openneuro.org/crn/datasets/ds005003/snapshots/2.0.0/files/sub-RS001:ses-1:anat:sub-RS001_ses-1_T2w.nii.gz"]
+tags = ["nifti", "anat", "T2w", "real", "panel"]
+description = "Axial 2D T2 BLADE turbo spin echo: 30 slices of 5 mm with 1 mm gaps on a 320 matrix (strongly anisotropic); gliomas are usually hyperintense on T2."
+
+[[files]]
+path = "openneuro/ds005003/sub-RS001/ses-1/anat/sub-RS001_ses-1_T2w.json"
+sha256 = "ccfd8cde87454e5ed7690db2b75efa6e92b4ddf8bb683510dba4d61d352166a0"
+size = 2810
+tier = "smoke"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds005003/sub-RS001/ses-1/anat/sub-RS001_ses-1_T2w.json?versionId=N4UIx4brB00WygrMbXuYGNbjnR5N.f6p", "https://openneuro.org/crn/datasets/ds005003/snapshots/2.0.0/files/sub-RS001:ses-1:anat:sub-RS001_ses-1_T2w.json"]
+tags = ["json", "anat", "T2w", "panel"]
+description = "BIDS sidecar."
+
+# --- func ---
+[[files]]
+path = "openneuro/ds005003/sub-RS001/ses-1/func/sub-RS001_ses-1_task-rest_bold.nii.gz"
+sha256 = "a2507a068d6f764148b8ba596cf25702e73ca1bd2da3d5f6e7851a0068bba0c8"
+size = 11946327
+tier = "full"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds005003/sub-RS001/ses-1/func/sub-RS001_ses-1_task-rest_bold.nii.gz?versionId=nx0_0j__Zp81fGks_jbtrG96gsDqLtCC", "https://openneuro.org/crn/datasets/ds005003/snapshots/2.0.0/files/sub-RS001:ses-1:func:sub-RS001_ses-1_task-rest_bold.nii.gz"]
+tags = ["nifti", "func", "bold", "real", "panel"]
+description = "Rest BOLD, TR 2.6 s, 36 slices of 4 mm interleaved odd-first, ep2d_pace (prospective motion correction at the scanner), PhaseEncodingDirection j-."
+
+[[files]]
+path = "openneuro/ds005003/sub-RS001/ses-1/func/sub-RS001_ses-1_task-rest_bold.json"
+sha256 = "348dfedd48ed024d89b3933a32c3e8de0da7e1398dd2fdb5af91adcc0340ef86"
+size = 2032
+tier = "smoke"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds005003/sub-RS001/ses-1/func/sub-RS001_ses-1_task-rest_bold.json?versionId=SjG3ledNzdT5.9y1B.96zKT0Nsr6Ar2d", "https://openneuro.org/crn/datasets/ds005003/snapshots/2.0.0/files/sub-RS001:ses-1:func:sub-RS001_ses-1_task-rest_bold.json"]
+tags = ["json", "func", "bold", "panel"]
+description = "BIDS sidecar."
+
+[[files]]
+path = "openneuro/ds005003/sub-RS001/ses-1/func/sub-RS001_ses-1_task-motor_bold.nii.gz"
+sha256 = "e046bf42fae503e07b753551c6820bf33c6f3d6889a9e4f542f3f61cf9295b1d"
+size = 11965372
+tier = "full"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds005003/sub-RS001/ses-1/func/sub-RS001_ses-1_task-motor_bold.nii.gz?versionId=12gX3jZEU4MyE43sXw4PkPzy5Tdwty4t", "https://openneuro.org/crn/datasets/ds005003/snapshots/2.0.0/files/sub-RS001:ses-1:func:sub-RS001_ses-1_task-motor_bold.nii.gz"]
+tags = ["nifti", "func", "bold", "real", "panel"]
+description = "Motor-task BOLD, same protocol."
+
+[[files]]
+path = "openneuro/ds005003/sub-RS001/ses-1/func/sub-RS001_ses-1_task-motor_bold.json"
+sha256 = "a2d9ce1ea80283ee047eb4c0519051894b0c9309eb2da079f0a4f58e1d8f645f"
+size = 2038
+tier = "smoke"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds005003/sub-RS001/ses-1/func/sub-RS001_ses-1_task-motor_bold.json?versionId=m80T.wV77cU0k89aMNFis0yctGCXyIHy", "https://openneuro.org/crn/datasets/ds005003/snapshots/2.0.0/files/sub-RS001:ses-1:func:sub-RS001_ses-1_task-motor_bold.json"]
+tags = ["json", "func", "bold", "panel"]
+description = "BIDS sidecar."

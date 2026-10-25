@@ -6,6 +6,7 @@ title = "Neurocognitive aging data release (OpenNeuro ds003592)"
 licence = "CC0-1.0"
 source_url = "https://openneuro.org/datasets/ds003592/versions/1.0.13"
 version = "1.0.13 (git b751b53f4dcc73997bd14a3b07802c0fad8b4192)"
+doi = "10.18112/openneuro.ds003592.v1.0.13"
 citation = "Spreng RN, Setton R, Alter U, Cassidy BN, Darboh B, DuPre E, Kantarovich K, Lockrow AW, Mwilambwe-Tshilobo L, Luh W-M, Kundu P, Turner GR. Neurocognitive aging data release with behavioral, structural, and multi-echo functional MRI measures. OpenNeuro ds003592 v1.0.13, doi:10.18112/openneuro.ds003592.v1.0.13"
 description = "Older-adult T1w: an 82-year-old's MPRAGE with age-related atrophy."
 
@@ -16,7 +17,7 @@ sha256 = "e623e6244d3106672abd70ce7443ef2ed4724bd287275823565b244512761e66"
 size = 606
 tier = "smoke"
 urls = ["https://s3.amazonaws.com/openneuro.org/ds003592/dataset_description.json?versionId=69q.rjh99PgF5l6hfE.UeaFgeMpC2O1d", "https://openneuro.org/crn/datasets/ds003592/snapshots/1.0.13/files/dataset_description.json"]
-tags = ["json"]
+tags = ["json", "panel"]
 description = "BIDS dataset description; its License field (CC0) is the licence evidence."
 
 [[files]]
@@ -25,7 +26,7 @@ sha256 = "c519fb19176d4fe9cc6665514d48e4efa789d81f49140e0c7adbe2c57f5db28d"
 size = 8130
 tier = "smoke"
 urls = ["https://s3.amazonaws.com/openneuro.org/ds003592/participants.tsv?versionId=aMy_27SSD6uDTgdZRpIxsnwk8w4cwEyY", "https://openneuro.org/crn/datasets/ds003592/snapshots/1.0.13/files/participants.tsv"]
-tags = ["tsv"]
+tags = ["tsv", "panel"]
 description = "Participants table (age, sex, age group, site): the evidence for the subject's age."
 
 # --- anat ---
@@ -35,7 +36,7 @@ sha256 = "d3a7785714277f42a00c3101b9a99525ea867f8c0e785f41c64beb072f480921"
 size = 9364240
 tier = "standard"
 urls = ["https://s3.amazonaws.com/openneuro.org/ds003592/sub-280/ses-1/anat/sub-280_ses-1_T1w.nii.gz?versionId=dZcn9YYJXxpSUp1SUCMh3ZraMMwlhm_x", "https://openneuro.org/crn/datasets/ds003592/objects/MD5E-s9364240--f1d49690f60e818f0382a41ad459bd71.nii.gz"]
-tags = ["nifti", "anat", "T1w", "real", "older-adult"]
+tags = ["nifti", "anat", "T1w", "real", "older-adult", "panel"]
 description = "Older-adult T1w of an 82-year-old woman (participants.tsv; Toronto site): MPRAGE 1 mm (192x256x256, RAS, AFNI header extension ecode 4 so vox_offset is 1008), with visible atrophy and enlarged ventricles that stress segmentation and template registration."
 
 [[files]]
@@ -44,5 +45,80 @@ sha256 = "e839d61c5428f26457a18c0eaef25e49f2f2688f110a7f12508ea550a557c30f"
 size = 66
 tier = "smoke"
 urls = ["https://s3.amazonaws.com/openneuro.org/ds003592/sub-301/ses-1/anat/sub-301_ses-1_T1w.json?versionId=sFB7pnap1hsKrsliXUKMbi2Wy1jpCn4Z", "https://openneuro.org/crn/datasets/ds003592/snapshots/1.0.13/files/sub-280:ses-1:anat:sub-280_ses-1_T1w.json"]
-tags = ["json", "anat", "T1w", "older-adult"]
+tags = ["json", "anat", "T1w", "older-adult", "panel"]
 description = "BIDS sidecar of sub-280_ses-1_T1w.nii.gz."
+
+# --- the data panel (2026-10-24) ---
+# --- func ---
+[[files]]
+path = "openneuro/ds003592/sub-280/ses-1/func/sub-280_ses-1_task-rest_echo-1_bold.nii.gz"
+sha256 = "d694873326b9a63afc59e0dcd24e9c0b50a405e70abd2dcf5b63c67a7ef781d6"
+size = 43380516
+tier = "full"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds003592/sub-280/ses-1/func/sub-280_ses-1_task-rest_echo-1_bold.nii.gz?versionId=LuyeRaxVogjW.JM2QGvmrnfuOl5QIR6r", "https://openneuro.org/crn/datasets/ds003592/snapshots/1.0.13/files/sub-280:ses-1:func:sub-280_ses-1_task-rest_echo-1_bold.nii.gz"]
+tags = ["nifti", "func", "bold", "multi-echo", "older-adult", "real", "panel"]
+description = "Multi-echo rest BOLD of the 82-year-old already in the collection, echo 1 (TE 14 ms), TR 3 s, 43 slices interleaved, 200 volumes (site 2)."
+
+[[files]]
+path = "openneuro/ds003592/sub-280/ses-1/func/sub-280_ses-1_task-rest_echo-1_bold.json"
+sha256 = "ee833661fddc2e8fb2a136f2cfe37d85eaa3a02d9bcb23e8ed7264ac53d788de"
+size = 776
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds003592/snapshots/1.0.13/files/sub-280:ses-1:func:sub-280_ses-1_task-rest_echo-1_bold.json", "https://s3.amazonaws.com/openneuro.org/ds003592/sub-301/ses-2/func/sub-301_ses-2_task-rest_echo-1_bold.json?versionId=bEadZJvrOO53QThr0Afc4WpEXGwIWIEv"]
+tags = ["json", "func", "bold", "panel"]
+description = "BIDS sidecar (no Manufacturer or field-strength fields)."
+
+[[files]]
+path = "openneuro/ds003592/sub-280/ses-1/func/sub-280_ses-1_task-rest_echo-2_bold.nii.gz"
+sha256 = "d0341efeff1b1adf4b72d24bd8951d625d0eed59a14b1c3344fc14b2957d1c32"
+size = 39897203
+tier = "full"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds003592/sub-280/ses-1/func/sub-280_ses-1_task-rest_echo-2_bold.nii.gz?versionId=5ebiUUbjWanbwi8iCCe.7ISM9VzQ5Tme", "https://openneuro.org/crn/datasets/ds003592/snapshots/1.0.13/files/sub-280:ses-1:func:sub-280_ses-1_task-rest_echo-2_bold.nii.gz"]
+tags = ["nifti", "func", "bold", "multi-echo", "older-adult", "real", "panel"]
+description = "Echo 2 (TE 29.96 ms)."
+
+[[files]]
+path = "openneuro/ds003592/sub-280/ses-1/func/sub-280_ses-1_task-rest_echo-2_bold.json"
+sha256 = "e7b168af1c435af5db0cb50b1c32a3859476ba2bf390b458992985ee0056d02e"
+size = 734
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds003592/snapshots/1.0.13/files/sub-280:ses-1:func:sub-280_ses-1_task-rest_echo-2_bold.json", "https://s3.amazonaws.com/openneuro.org/ds003592/sub-301/ses-2/func/sub-301_ses-2_task-rest_echo-2_bold.json?versionId=TqoLVhS8emCshgvQVdvoMCs150.vrCfq"]
+tags = ["json", "func", "bold", "panel"]
+description = "BIDS sidecar."
+
+[[files]]
+path = "openneuro/ds003592/sub-280/ses-1/func/sub-280_ses-1_task-rest_echo-3_bold.nii.gz"
+sha256 = "f1bf4ac88762347c9e404e0c9452d5235d549a2d0d6949c28e9eac2d5df005f0"
+size = 37793899
+tier = "full"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds003592/sub-280/ses-1/func/sub-280_ses-1_task-rest_echo-3_bold.nii.gz?versionId=ScN9H7xbeVUR_bc9ePcJgvI5KlQGHRHi", "https://openneuro.org/crn/datasets/ds003592/snapshots/1.0.13/files/sub-280:ses-1:func:sub-280_ses-1_task-rest_echo-3_bold.nii.gz"]
+tags = ["nifti", "func", "bold", "multi-echo", "older-adult", "real", "panel"]
+description = "Echo 3 (TE 45.92 ms)."
+
+[[files]]
+path = "openneuro/ds003592/sub-280/ses-1/func/sub-280_ses-1_task-rest_echo-3_bold.json"
+sha256 = "07047716e7f21888921747b7ca6e9418ae5d638b374cdae5654e1872943b5e3d"
+size = 747
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds003592/snapshots/1.0.13/files/sub-280:ses-1:func:sub-280_ses-1_task-rest_echo-3_bold.json", "https://s3.amazonaws.com/openneuro.org/ds003592/sub-301/ses-2/func/sub-301_ses-2_task-rest_echo-3_bold.json?versionId=QqluN0FRjj6EcND2dRe0EYf477vrfizk"]
+tags = ["json", "func", "bold", "panel"]
+description = "BIDS sidecar."
+
+# --- anat ---
+[[files]]
+path = "openneuro/ds003592/sub-280/ses-1/anat/sub-280_ses-1_FLAIR.nii.gz"
+sha256 = "08c1cf34701df2fd7175a08a2c1b53fd778953caa2c614c48ab5c16ad3d79a86"
+size = 8336202
+tier = "full"
+urls = ["https://s3.amazonaws.com/openneuro.org/ds003592/sub-280/ses-1/anat/sub-280_ses-1_FLAIR.nii.gz?versionId=_m4Il6MbHKufUgobgM2596jk2qu2H8sT", "https://openneuro.org/crn/datasets/ds003592/snapshots/1.0.13/files/sub-280:ses-1:anat:sub-280_ses-1_FLAIR.nii.gz"]
+tags = ["nifti", "anat", "FLAIR", "older-adult", "real", "panel"]
+description = "T2-FLAIR, 0.8x0.8x3 mm (strongly anisotropic), age-related white-matter changes likely."
+
+[[files]]
+path = "openneuro/ds003592/sub-280/ses-1/anat/sub-280_ses-1_FLAIR.json"
+sha256 = "49bf7b62bbe449355dd29cc67b91dd6991a86e4dfd200ffaa7086770f5f08f32"
+size = 65
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds003592/snapshots/1.0.13/files/sub-280:ses-1:anat:sub-280_ses-1_FLAIR.json", "https://s3.amazonaws.com/openneuro.org/ds003592/sub-301/ses-1/anat/sub-301_ses-1_FLAIR.json?versionId=8XRHHcfVwGb.qELtt0jTvtLFCAfA0Srw"]
+tags = ["json", "anat", "FLAIR", "panel"]
+description = "BIDS sidecar."

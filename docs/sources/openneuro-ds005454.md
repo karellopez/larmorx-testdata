@@ -42,6 +42,15 @@ Sleight EC, Esteban O, Grouiller F. *fMRIPrep boot camp — 7T training dataset*
 - **BOLD acceleration.** The BOLD uses multiband 4 plus in-plane GRAPPA 3. Its SliceTiming has 24 unique times for 96 slices.
 
 
+## The data panel
+Every file of this collection is in the [data panel](../panel.md) (tag `panel`, 2026-10-24), and this subject has an fMRIPrep 25.2.6 oracle run (`ds005454-sub-16-noreconall`). After the panel's fetch every file was checked again against the snapshot's own content key (git-annex key or git blob id) and every image read to its end (complete); every anatomical image was checked for defacing (`tools/panel-survey/deface_check.py`: mid- and para-sagittal slices, the head's surface from the front and the side at a low threshold). Its licence (the stricter reading, CC BY 4.0) asks for attribution: the documentation site's evidence prints this dataset's credit line wherever its data appear (2026-10-24).
+
+| File | Defacing | The site may show |
+|---|---|---|
+| `sub-16/anat/sub-16_acq-denoised_T1w.nii.gz` | defaced: the face cut away below the brow; no nose, mouth or eyes | the head |
+| `sub-16/anat/sub-16_acq-mp2rage_T1w.nii.gz` | defaced: the same zeroed block as the denoised image (same grid); sagittal slices across the face's width show no nose or lips (the noisy MP2RAGE background defeats a surface rendering) | the head |
+
+
 ## Files
 
 | Tier | Files | Size |
@@ -51,7 +60,7 @@ Sleight EC, Esteban O, Grouiller F. *fMRIPrep boot camp — 7T training dataset*
 | full | 2 | 631.7 MB |
 | **total** | **15** | **654.8 MB** |
 
-Sizes are in decimal units (1 MB = 10^6 bytes). Paths are relative to the collection's root in the catalog (`openneuro/ds005454/`). SHA-256, URLs and tags are in [`catalog/openneuro-ds005454.toml`](../../catalog/openneuro-ds005454.toml).
+Sizes are in decimal units (1 MB = 10^6 bytes). Paths are relative to the collection's root in the catalog (`openneuro/ds005454/`). SHA-256, URLs and tags are in [`catalog/openneuro-ds005454.toml`](../../catalog/openneuro-ds005454.toml). Every file is tagged `panel`.
 
 | File | Tier | Size | Why it is in the set |
 |---|---|---:|---|

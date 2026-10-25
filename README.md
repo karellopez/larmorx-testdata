@@ -34,6 +34,22 @@ for entry in td.select(tier="smoke", tags={"nifti"}):
 
 Downloads are stored under their catalog path in `<cache>/data/`, so the cache is a browsable data tree: BIDS datasets keep their layout (`td.data_root() / "openneuro/ds000005"`) and header/image pairs sit side by side (fetching a `.hdr` also fetches its `.img`). Hash records live in `<cache>/hashes/`; downloads resume after interruptions.
 
+## The data panel
+
+Fourteen subjects that every larmorx tool is validated and shown on (1.5, 3 and 7 T; Siemens, GE
+and Philips; single-band, multiband, multi-echo and sparse BOLD; every kind of field map; children,
+older adults, a tumour and a stroke with its lesion mask; head motion and low quality), approved on
+2026-10-24: [`docs/panel.md`](docs/panel.md), defined in [`panel.toml`](panel.toml).
+
+```bash
+python -m larmorx_testdata fetch --tier full --tag panel     # 219 files, 2.35 GB
+```
+
+```python
+for ds in td.panel():
+    ds.id, ds.role, ds.collection.licence, [td.get(e) for e in ds.files()]
+```
+
 ## Organisation
 
 ```
@@ -46,6 +62,8 @@ generators/                deterministic scripts that create data/synthetic/
 docs/sources/              provenance of each collection: origin, version, licence, citation
 src/larmorx_testdata/      the package (catalog, fetch, index, command line)
 tests/                     catalog consistency checks
+panel.toml                 the data panel: its datasets, roles, criteria and defacing checks (docs/panel.md)
+tools/panel-survey/        the scripts that chose, fetched and checked the panel
 ```
 
 ### Paths

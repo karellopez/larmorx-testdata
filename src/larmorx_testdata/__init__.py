@@ -27,6 +27,7 @@ from larmorx_testdata.fetch import (
     local_path,
 )
 from larmorx_testdata.fetch import get as _get
+from larmorx_testdata.panel import Panel, PanelDataset, panel
 
 __version__ = "0.1.0"
 
@@ -38,6 +39,8 @@ __all__ = [
     "FileEntry",
     "IntegrityError",
     "MissingFileError",
+    "Panel",
+    "PanelDataset",
     "cache_dir",
     "catalog",
     "companions",
@@ -47,6 +50,7 @@ __all__ = [
     "get",
     "load_catalog",
     "local_path",
+    "panel",
     "select",
 ]
 
