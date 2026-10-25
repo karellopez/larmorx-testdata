@@ -467,7 +467,9 @@ def _content(p: Path) -> bytes:
                     value = np.asarray(obj[()])
                     parts.append(f"{name}:{value.dtype}:{value.shape}:".encode())
                     parts.append(
-                        b"|".join(map(bytes, value.ravel())) if value.dtype == object else value.tobytes()
+                        b"|".join(map(bytes, value.ravel()))
+                        if value.dtype == object
+                        else value.tobytes()
                     )
 
             f.visititems(visit)
@@ -492,7 +494,9 @@ def check() -> int:
     for line in problems:
         print(line, file=sys.stderr)
     print(
-        "generator reproduces the committed files" if not problems else f"{len(problems)} difference(s)",
+        "generator reproduces the committed files"
+        if not problems
+        else f"{len(problems)} difference(s)",
         file=sys.stderr,
     )
     return 1 if problems else 0
@@ -527,7 +531,10 @@ def main() -> int:
             "",
         ]
     CATALOG.write_text("\n".join(lines), encoding="utf-8")
-    print(f"{len(entries)} files, {sum(e[2] for e in entries)} bytes -> {CATALOG.relative_to(ROOT)}", file=sys.stderr)
+    print(
+        f"{len(entries)} files, {sum(e[2] for e in entries)} bytes -> {CATALOG.relative_to(ROOT)}",
+        file=sys.stderr,
+    )
     return 0
 
 

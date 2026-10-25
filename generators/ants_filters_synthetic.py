@@ -37,7 +37,35 @@ DESCRIP = b"larmorx-testdata ants-filters phantom"
 
 #: name -> (description, builder writing the file)
 BUILDERS: dict[str, tuple[str, Callable[[Path], None]]] = {}
-TAGS = {'head-float32': ('image', 'float32', 'oblique'), 'head-int16-scaled': ('image', 'int16', 'scaled', 'oblique'), 'head-outliers': ('image', 'float32', 'outliers', 'nonfinite'), 'head-first-voxel-max': ('image', 'float32', 'edge-case'), 'head-posinf': ('image', 'float32', 'nonfinite', 'edge-case'), 'operand-zeros': ('image', 'float32', 'operand'), 'operand-larger': ('image', 'float32', 'operand', 'edge-case'), 'constant': ('image', 'float32', 'edge-case'), 'int32-large': ('image', 'int32', 'edge-case'), 'series-4d': ('image', 'float32', '4d'), 'slice-2d': ('image', 'float32', '2d'), 'negative-pixdim-qform': ('image', 'float32', 'geometry'), 'las-sform-only': ('image', 'float32', 'geometry'), 'brain-uint8': ('mask', 'uint8'), 'fractional-float32': ('mask', 'float32', 'edge-case'), 'tissues-int16': ('mask', 'labels', 'int16'), 'gm-probseg': ('probseg', 'float32'), 'components-uint8': ('labels', 'uint8', 'components'), 'holes-uint8': ('labels', 'uint8', 'holes'), 'thin-3-slices': ('image', 'float32', 'edge-case'), 'tiny-4': ('image', 'float32', 'edge-case'), 'hole-first-slice-uint8': ('labels', 'uint8', 'holes', 'edge-case'), 'holes-labels-4d': ('labels', 'uint8', 'holes', '4d'), 'signed-zeros-float32': ('image', 'float32', 'edge-case'), 'zeros-uint8': ('mask', 'uint8', 'edge-case'), 'equal-components-uint8': ('labels', 'uint8', 'components'), 'sparse-points-uint8': ('labels', 'uint8', 'components', 'distance')}
+TAGS = {
+    "head-float32": ("image", "float32", "oblique"),
+    "head-int16-scaled": ("image", "int16", "scaled", "oblique"),
+    "head-outliers": ("image", "float32", "outliers", "nonfinite"),
+    "head-first-voxel-max": ("image", "float32", "edge-case"),
+    "head-posinf": ("image", "float32", "nonfinite", "edge-case"),
+    "operand-zeros": ("image", "float32", "operand"),
+    "operand-larger": ("image", "float32", "operand", "edge-case"),
+    "constant": ("image", "float32", "edge-case"),
+    "int32-large": ("image", "int32", "edge-case"),
+    "series-4d": ("image", "float32", "4d"),
+    "slice-2d": ("image", "float32", "2d"),
+    "negative-pixdim-qform": ("image", "float32", "geometry"),
+    "las-sform-only": ("image", "float32", "geometry"),
+    "brain-uint8": ("mask", "uint8"),
+    "fractional-float32": ("mask", "float32", "edge-case"),
+    "tissues-int16": ("mask", "labels", "int16"),
+    "gm-probseg": ("probseg", "float32"),
+    "components-uint8": ("labels", "uint8", "components"),
+    "holes-uint8": ("labels", "uint8", "holes"),
+    "thin-3-slices": ("image", "float32", "edge-case"),
+    "tiny-4": ("image", "float32", "edge-case"),
+    "hole-first-slice-uint8": ("labels", "uint8", "holes", "edge-case"),
+    "holes-labels-4d": ("labels", "uint8", "holes", "4d"),
+    "signed-zeros-float32": ("image", "float32", "edge-case"),
+    "zeros-uint8": ("mask", "uint8", "edge-case"),
+    "equal-components-uint8": ("labels", "uint8", "components"),
+    "sparse-points-uint8": ("labels", "uint8", "components", "distance"),
+}
 
 
 def builder(name: str):
@@ -429,7 +457,9 @@ def check() -> int:
     for line in problems:
         print(line, file=sys.stderr)
     print(
-        "generator reproduces the committed files" if not problems else f"{len(problems)} difference(s)",
+        "generator reproduces the committed files"
+        if not problems
+        else f"{len(problems)} difference(s)",
         file=sys.stderr,
     )
     return 1 if problems else 0
@@ -462,7 +492,10 @@ def main() -> int:
             "",
         ]
     CATALOG.write_text("\n".join(lines), encoding="utf-8")
-    print(f"{len(entries)} files, {sum(e[2] for e in entries)} bytes -> {CATALOG.relative_to(ROOT)}", file=sys.stderr)
+    print(
+        f"{len(entries)} files, {sum(e[2] for e in entries)} bytes -> {CATALOG.relative_to(ROOT)}",
+        file=sys.stderr,
+    )
     return 0
 
 

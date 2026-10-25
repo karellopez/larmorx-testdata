@@ -139,9 +139,7 @@ for _nt, (_nup, _route) in LENGTHS.items():
     def _build(path, nt=_nt):
         save(stored(signal(nt, seed=nt), np.int16, 1.0), path, np.int16)
 
-    _build.__doc__ = (
-        f"int16 series of {_nt} time points: AFNI's FFT length is {_nup} ({_route})."
-    )
+    _build.__doc__ = f"int16 series of {_nt} time points: AFNI's FFT length is {_nup} ({_route})."
     case(f"lengths/nt{_nt:04d}-fft{_nup}.nii.gz", "fft-length", f"fft-{_route}")(_build)
 
 
@@ -295,7 +293,12 @@ def check() -> int:
         ]
     for line in problems:
         print(line, file=sys.stderr)
-    print("generator reproduces the committed files" if not problems else f"{len(problems)} difference(s)", file=sys.stderr)
+    print(
+        "generator reproduces the committed files"
+        if not problems
+        else f"{len(problems)} difference(s)",
+        file=sys.stderr,
+    )
     return 1 if problems else 0
 
 
@@ -326,7 +329,10 @@ def main() -> int:
             "",
         ]
     CATALOG.write_text("\n".join(lines), encoding="utf-8")
-    print(f"{len(entries)} files, {sum(e[2] for e in entries)} bytes -> {CATALOG.relative_to(ROOT)}", file=sys.stderr)
+    print(
+        f"{len(entries)} files, {sum(e[2] for e in entries)} bytes -> {CATALOG.relative_to(ROOT)}",
+        file=sys.stderr,
+    )
     return 0
 
 
