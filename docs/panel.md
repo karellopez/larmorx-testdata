@@ -109,7 +109,7 @@ approved both with the twelve.
 | Strong head motion (T1w) |  |  |  |  |  |  |  |  |  |  |  | x |  |  | 1 |
 | Low SNR or artefacts |  |  |  |  | x |  |  | x |  |  |  | x |  |  | 3 |
 | **Pipeline** | | | | | | | | | | | | | | | |
-| An fMRIPrep 25.2.6 oracle run (done or planned) | x | x | x | x | x | x | x | x | x | x | x | x | x | x | 14 |
+| An fMRIPrep 25.2.6 oracle run (all fourteen done, exit 0) | x | x | x | x | x | x | x | x | x | x | x | x | x | x | 14 |
 <!-- end: coverage -->
 
 ## What the panel covers thinly, and why

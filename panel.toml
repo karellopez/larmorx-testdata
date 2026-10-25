@@ -51,7 +51,7 @@ criteria = [
   ["motion-bold", "Strong head motion (BOLD)", "Quality"],
   ["motion-t1w", "Strong head motion (T1w)", "Quality"],
   ["low-quality", "Low SNR or artefacts", "Quality"],
-  ["fmriprep", "An fMRIPrep 25.2.6 oracle run (done or planned)", "Pipeline"],
+  ["fmriprep", "An fMRIPrep 25.2.6 oracle run (all fourteen done, exit 0)", "Pipeline"],
 ]
 
 [[dataset]]
