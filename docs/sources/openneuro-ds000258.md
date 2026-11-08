@@ -26,17 +26,23 @@ Chosen by a survey of public OpenNeuro datasets (dataset listings via the GraphQ
 
 | Tier | Files | Size |
 |---|---:|---:|
-| smoke | 4 | 1.7 KB |
-| standard | 2 | 37.2 MB |
-| **total** | **6** | **37.2 MB** |
+| smoke | 7 | 4.2 KB |
+| standard | 5 | 131.5 MB |
+| **total** | **12** | **131.5 MB** |
 
-Sizes are in decimal units (1 MB = 10^6 bytes). Paths are relative to the collection's root in the catalog (`openneuro/ds000258/`). SHA-256, URLs and tags are in [`catalog/openneuro-ds000258.toml`](../../catalog/openneuro-ds000258.toml).
+Sizes are in decimal units (1 MB = 10^6 bytes). Paths are relative to the collection's root in the catalog (`openneuro/ds000258/`). SHA-256, URLs and tags are in [`catalog/openneuro-ds000258.toml`](../../catalog/openneuro-ds000258.toml). Every file is tagged `panel`.
 
 | File | Tier | Size | Why it is in the set |
 |---|---|---:|---|
 | `dataset_description.json` | smoke | 579 B | BIDS dataset description; its License field (CC0) is the licence evidence. |
 | `sub-21262/anat/sub-21262_T1w.nii.gz` | standard | 8.8 MB | BIG-endian header and data (>i2), PIL storage, scaled (scl_slope 0.011, scl_inter 360.5), slightly oblique (~0.07 rad). |
 | `sub-21262/anat/sub-21262_T1w.json` | smoke | 267 B | BIDS sidecar of sub-21262_T1w.nii.gz. |
+| `sub-21262/func/sub-21262_task-rest_echo-1_bold.nii.gz` | standard | 33.6 MB | BIG-endian 4D BOLD (>i2, 64x64x30x239, echo 1 of the four-echo run, TE 12 ms), LPS, oblique; with echoes 2-4 the input of fMRIPrep's multi-echo path (tedana's t2smap). |
+| `sub-21262/func/sub-21262_task-rest_echo-1_bold.json` | smoke | 823 B | BIDS sidecar of sub-21262_task-rest_echo-1_bold.nii.gz (EchoTime 0.012). |
+| `sub-21262/func/sub-21262_task-rest_echo-2_bold.nii.gz` | standard | 31.1 MB | BIG-endian 4D BOLD (>i2, 64x64x30x239, echo 2 of the four-echo run, TE 28 ms), LPS, oblique; with echoes 2-4 the input of fMRIPrep's multi-echo path (tedana's t2smap). |
+| `sub-21262/func/sub-21262_task-rest_echo-2_bold.json` | smoke | 823 B | BIDS sidecar of sub-21262_task-rest_echo-2_bold.nii.gz (EchoTime 0.028). |
+| `sub-21262/func/sub-21262_task-rest_echo-3_bold.nii.gz` | standard | 29.6 MB | BIG-endian 4D BOLD (>i2, 64x64x30x239, echo 3 of the four-echo run, TE 44 ms), LPS, oblique; with echoes 2-4 the input of fMRIPrep's multi-echo path (tedana's t2smap). |
+| `sub-21262/func/sub-21262_task-rest_echo-3_bold.json` | smoke | 823 B | BIDS sidecar of sub-21262_task-rest_echo-3_bold.nii.gz (EchoTime 0.044). |
 | `sub-21262/func/sub-21262_task-rest_echo-4_bold.nii.gz` | standard | 28.3 MB | BIG-endian 4D BOLD (>i2, 64x64x30x239, echo 4 of a multi-echo run), LPS, oblique; dim[6] = dim[7] = 0 where unused dimensions should be 1. |
 | `task-rest_bold.json` | smoke | 56 B | BIDS top-level sidecar inherited by sub-21262_task-rest_echo-4_bold.nii.gz. |
 | `sub-21262/func/sub-21262_task-rest_echo-4_bold.json` | smoke | 822 B | BIDS sidecar of sub-21262_task-rest_echo-4_bold.nii.gz. |

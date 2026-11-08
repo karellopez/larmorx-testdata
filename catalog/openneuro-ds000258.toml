@@ -7,7 +7,7 @@ licence = "CC0-1.0"
 source_url = "https://openneuro.org/datasets/ds000258/versions/1.0.1"
 version = "1.0.1 (git 0f274e6244a246ba7588cab117326fd90aa75fa1)"
 citation = "Power JD, Voon V, Kundu P, Bhogawar S, Bandettini PA, Martin A. Multi-echo Cambridge. OpenNeuro ds000258 v1.0.1, doi:10.18112/openneuro.ds000258.v1.0.1 (https://www.jonathanpower.net/paper-multiecho.html)"
-description = "Real big-endian NIfTI files: a 3D T1w and a 4D BOLD."
+description = "Real big-endian NIfTI files: a 3D T1w and a four-echo 4D BOLD run (echoes 1-4, 2026-11-08: fMRIPrep's multi-echo path)."
 
 # --- metadata ---
 [[files]]
@@ -39,6 +39,60 @@ tags = ["json", "anat", "T1w"]
 description = "BIDS sidecar of sub-21262_T1w.nii.gz."
 
 # --- func ---
+[[files]]
+path = "openneuro/ds000258/sub-21262/func/sub-21262_task-rest_echo-1_bold.nii.gz"
+sha256 = "a1af84449a8a480812cee37eacfc5181cc07e367ba58ba4eb2cd26f9da8a2a05"
+size = 33603001
+tier = "standard"
+urls = ["https://openneuro.org/crn/datasets/ds000258/snapshots/1.0.1/files/sub-21262:func:sub-21262_task-rest_echo-1_bold.nii.gz", "https://openneuro.org/crn/datasets/ds000258/objects/MD5E-s33603001--d8718d1283f310e23b408c1cb640d2f3.nii.gz"]
+tags = ["nifti", "func", "edge-case", "real", "bold", "multi-echo"]
+description = "BIG-endian 4D BOLD (>i2, 64x64x30x239, echo 1 of the four-echo run, TE 12 ms), LPS, oblique; with echoes 2-4 the input of fMRIPrep's multi-echo path (tedana's t2smap)."
+
+[[files]]
+path = "openneuro/ds000258/sub-21262/func/sub-21262_task-rest_echo-1_bold.json"
+sha256 = "6d6d6a4954665347e11c5e2ae6a86034d09287589f0cb7857e721d5535f3d741"
+size = 823
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds000258/snapshots/1.0.1/files/sub-21262:func:sub-21262_task-rest_echo-1_bold.json"]
+tags = ["json", "func", "bold", "multi-echo"]
+description = "BIDS sidecar of sub-21262_task-rest_echo-1_bold.nii.gz (EchoTime 0.012)."
+
+[[files]]
+path = "openneuro/ds000258/sub-21262/func/sub-21262_task-rest_echo-2_bold.nii.gz"
+sha256 = "5598c27c034e6f2b69c76941341471f3419eb346eec590bdb0c939bcb8e51f65"
+size = 31116789
+tier = "standard"
+urls = ["https://openneuro.org/crn/datasets/ds000258/snapshots/1.0.1/files/sub-21262:func:sub-21262_task-rest_echo-2_bold.nii.gz", "https://openneuro.org/crn/datasets/ds000258/objects/MD5E-s31116789--a3182b0472f3f941c914f91e3469ac57.nii.gz"]
+tags = ["nifti", "func", "edge-case", "real", "bold", "multi-echo"]
+description = "BIG-endian 4D BOLD (>i2, 64x64x30x239, echo 2 of the four-echo run, TE 28 ms), LPS, oblique; with echoes 2-4 the input of fMRIPrep's multi-echo path (tedana's t2smap)."
+
+[[files]]
+path = "openneuro/ds000258/sub-21262/func/sub-21262_task-rest_echo-2_bold.json"
+sha256 = "790e8c0fdbb3165f8f632050bbbad7f5e457b154243e87d6ba8201bc85660629"
+size = 823
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds000258/snapshots/1.0.1/files/sub-21262:func:sub-21262_task-rest_echo-2_bold.json"]
+tags = ["json", "func", "bold", "multi-echo"]
+description = "BIDS sidecar of sub-21262_task-rest_echo-2_bold.nii.gz (EchoTime 0.028)."
+
+[[files]]
+path = "openneuro/ds000258/sub-21262/func/sub-21262_task-rest_echo-3_bold.nii.gz"
+sha256 = "7adbb3a34b9bc562f37230eeb1e83a4402806931673a0538f530d2a13bd8931d"
+size = 29559064
+tier = "standard"
+urls = ["https://openneuro.org/crn/datasets/ds000258/snapshots/1.0.1/files/sub-21262:func:sub-21262_task-rest_echo-3_bold.nii.gz", "https://openneuro.org/crn/datasets/ds000258/objects/MD5E-s29559064--88587f9f520dd6e71ebc6e17bfe6259c.nii.gz"]
+tags = ["nifti", "func", "edge-case", "real", "bold", "multi-echo"]
+description = "BIG-endian 4D BOLD (>i2, 64x64x30x239, echo 3 of the four-echo run, TE 44 ms), LPS, oblique; with echoes 2-4 the input of fMRIPrep's multi-echo path (tedana's t2smap)."
+
+[[files]]
+path = "openneuro/ds000258/sub-21262/func/sub-21262_task-rest_echo-3_bold.json"
+sha256 = "65c173d45589d6cfb466cd7c5ada12fc7f801a72014b8a7fd2ee176429941308"
+size = 823
+tier = "smoke"
+urls = ["https://openneuro.org/crn/datasets/ds000258/snapshots/1.0.1/files/sub-21262:func:sub-21262_task-rest_echo-3_bold.json"]
+tags = ["json", "func", "bold", "multi-echo"]
+description = "BIDS sidecar of sub-21262_task-rest_echo-3_bold.nii.gz (EchoTime 0.044)."
+
 [[files]]
 path = "openneuro/ds000258/sub-21262/func/sub-21262_task-rest_echo-4_bold.nii.gz"
 sha256 = "b9ada420add4d729b2d8cb1a7271b78e9f15cb781cb77ad9d9bd55d9fc60877b"
