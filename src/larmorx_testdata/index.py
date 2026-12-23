@@ -150,6 +150,8 @@ def describe(entry: FileEntry, path: Path) -> dict[str, Any]:
         return describe_mgh(path)
     if name.endswith(TRANSFORM_SUFFIXES):
         return {"format": "transform"}
+    if entry.path.startswith("dcm-qa/"):  # scanners' files, often without an extension
+        return {"format": "dicom"}
     if name.endswith(".json"):
         return {"format": "json"}
     if name.endswith((".tsv", ".tsv.gz")):

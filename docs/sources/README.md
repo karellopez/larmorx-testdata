@@ -30,9 +30,9 @@ Each tier includes the smaller ones. The totals below are for the real-data coll
 
 | Tier | Files | Size | Budget |
 |---|---:|---:|---:|
-| smoke | 292 | 17.5 MB | ≤ 50 MB |
-| standard (incl. smoke) | 390 | 1.10 GB | ≤ 2 GB |
-| full (everything) | 456 | 3.93 GB | unbounded |
+| smoke | 364 | 20.1 MB | ≤ 50 MB |
+| standard (incl. smoke) | 518 | 1.23 GB | ≤ 2 GB |
+| full (everything) | 584 | 4.05 GB | unbounded |
 
 The [data panel](../panel.md)'s 219 files (2.35 GB, tag `panel`) are in these totals; its images are in `full`.
 
@@ -47,6 +47,13 @@ Cells give *files / size* per tier (not cumulative). Licence names are SPDX iden
 |---|---|---:|---:|---:|---:|---|
 | [nibabel-testdata](nibabel-testdata.md) | MIT | 13 / 819.1 KB | – | – | 13 / 819.1 KB | NIfTI-1/2, Analyze header, MGZ test files of nibabel 5.3.2 |
 | [itk-testdata](itk-testdata.md) | Apache-2.0 | 27 / 437.5 KB | – | – | 27 / 437.5 KB | Analyze .hdr/.img pairs (LE/BE, .img.gz), q/sform variants, units, 2D registration pair |
+
+### DICOM: files as the scanners write them
+
+| Collection | Licence | smoke | standard | full | Total | Provides |
+|---|---|---:|---:|---:|---:|---|
+| [dcm-qa-bsd2](dcm-qa-bsd2.md) | BSD-2-Clause | 68 / 2.6 MB | 45 / 18.2 MB | – | 113 / 20.8 MB | single images of every maker from dcm2niix's public validation sets (tag `dicom`) |
+| [dcm-qa-cc0](dcm-qa-cc0.md) | CC0-1.0 | 1 / 2.2 KB | 8 / 9.4 MB | – | 9 / 9.4 MB | the same, from the sets in the public domain |
 
 ### fMRIPrep core: test dataset, published outputs, templates
 

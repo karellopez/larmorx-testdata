@@ -1,4 +1,370 @@
 {
+ "dcm-qa/dcm_qa/In/Orientation/axmb/AxAsc36mb2a/jpg1.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa/In/Orientation/sag/sagasc35/MR.1.3.12.2.1107.5.2.32.35131.2014031013000537156690252": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa/In/Synthetic/csa_vector_complete/0.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa/In/Synthetic/csa_vector_truncated/0.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_12bit/In/12bitSigned_0x0F0F.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_agfa/Agfa/011-0003.img": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_agfa/Siemens/011-0001.img": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_asl/In/T1/0004.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_asl/In/pCASL2D/10_pcasl_2d_m0/0001.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_asl/In/pCASL2Dve/11_to_ep2d_PCASL/0002.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_asl/In/pCASL3Dve/20_jw_tgse_PCASL_singleShot_6PLDs_8Averages/0381.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_canon/In/10000_DTI_AP-ortho/0021.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_canon/In/11000_DTI_PA-SAG_20d/0001.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_canon/In/13000_DTI_PA-COR_20d/0007.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_canon/In/9000_DTI_PA-ortho/0021.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_ct/In/Synthetic/tilt_classic_ffs_20/0.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_ct/In/Synthetic/tilt_classic_nospacing_0/0.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_ct/In/Synthetic/tilt_classic_rows_20/0.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_ct/In/Synthetic/unequal_classic_descending_0/3.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_decubitus/In/HFDL/2_t1_fl2d_sag/0028_1.3.12.2.1107.5.2.43.67060.202204071525442153668558.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_decubitus/In/HFDR/2_t1_fl2d_sag/0003_1.3.12.2.1107.5.2.43.67060.2022040715140257499663177.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_decubitus/In/HFP/2_t1_fl2d_sag/0018_1.3.12.2.1107.5.2.43.67060.2022040715195864706665877.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_decubitus/In/HFS/3_t1_fl2d_sag/0018_1.3.12.2.1107.5.2.43.67060.2022040715053476137160836.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_deident/In/00004.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_dti/In/Prisma/MR.1.3.12.2.1107.5.2.43.67060.2018042313055670956302575": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_dti/In/Prisma/MR.1.3.12.2.1107.5.2.43.67060.2018042313095174226307293": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_dti/In/Prisma/MR.1.3.12.2.1107.5.2.43.67060.2018042313134635787212011": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_dti/In/Prisma/MR.1.3.12.2.1107.5.2.43.67060.2018042313174720924816752": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_enh/In/Philips/IM_0027_fMAP.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_enh/In/Siemens/XA10/6_2.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_enh_compressed/In/jpeg/canon_dti.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_enh_compressed/In/jpeg/philips_asl.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_enh_compressed/In/jpeg/philips_fmap.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_ep3d/In/5_func-bold_task-rest_acq-3d_run-1/0220_1.3.12.2.1107.5.2.50.177514.2026070709491990740002824.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_ep3d/In/7_func-bold_task-rest_acq-3d3echo_run-2/0132_1.3.12.2.1107.5.2.50.177514.2026070709495799491204186.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_ep3d/In/8_func-bold_task-rest_acq-3d3echo_run-2/0132_1.3.12.2.1107.5.2.50.177514.2026070709495799680704187.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_ep3d/In/9_func-bold_task-rest_acq-3d2shots_run-3/0484_1.3.12.2.1107.5.2.50.177514.2026070709504063614108455.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_fmap/In/GE/2_3db0maps/i100221.MRDC.43": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_fmap/In/GE/3_3db0maps/i100389.MRDC.44": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_fmap/In/GE/6_CV_Neuro/i100593.MRDC.14": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_fmap/In/Siemens/2_gre_field_magph/e1_36.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_ge/In/SliceTiming/2_Ax_fMRI_HB8_72sl_int_asc/0015.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_ge/In/SliceTimingMPh/2_fMRI_Multiphase_Des/0001.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_ge/In/SliceTimingMPh/3_fMRI_Multiphase_Des_0.35Delay/0001.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_ge/In/SliceTimingMPh/5_fMRI_Multiphase_Des_VariableDelays1s/0009.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_jpg/In/cid0/image.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_jpg/In/gdcm_lossless_rgb/0001_1.3.12.2.1107.5.2.43.67093.2022071112123439621008676.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_me/In/2_me_FieldMap_GRE/0020.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_me/In/3_me_FieldMap_GRE/0034_e2_ph.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_me/In/4_me_fMRI/0002_e2.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_mosaic/In/ep2d_Asc_2/IM-0001-0001.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_mosaic/In/ep2d_Asc_HF_10/IM-0009-0002.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_mosaic/In/ep2d_Int_4/IM-0003-0002.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_mosaic/In/ep2d_Int_HF_5/IM-0004-0001.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_nih/In/20180918GE/mr_0004/axial_epi_fmri_interleaved_i_to_s-00005.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_nih/In/20180918GE/mr_0005/axial_epi_fmri_sequential_i_to_s-00005.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_nih/In/20180918GE/mr_0006/axial_epi_fmri_interleaved_s_to_i-00002.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_nih/In/20180918GE/mr_0007/axial_epi_fmri_sequential_s_to_i-00002.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_noRF/In/epi_noise_tests/14_fMRI_65sl_20TRs_3noise/0065_1.3.12.2.1107.5.2.43.67056.2026072216164261754581627.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_noRF/In/epi_noise_tests/19_fMRI_65sl_20TRs_7noise/0065_1.3.12.2.1107.5.2.43.67056.2026072216171638776987210.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_noRF/In/epi_noise_tests/24_fMRI_65sl_20TRs_0noise/0065_1.3.12.2.1107.5.2.43.67056.2026072216175109073792658.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_parametermap/In/pm_1ch.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_parametermap/In/pm_3ch.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_parametermap/In/pm_3ch_implicit.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_parametermap/In/pm_3ch_lutdim.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_pdt2/In/Siemens/VE11/0001.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_philips/In/Bangalore_2008/dwi_no-phi/IM_0001": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_philips/In/Magdeburg_2014/fmri/201_EPI_asc_CLEAR_0001_01.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_philips/In/Vanderbilt_2018/601_WIP_dti_ax/1248.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_philips_asl/In/Classic/301_ASL_MultiPhase/0001.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_philips_asl/In/Classic/302_SOURCE_-_ASL_MultiPhase/0049.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_philips_asl/In/Classic/401_3D_pCASL_6mm/0001.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_philips_asl/In/Classic/402_SOURCE_-_3D_pCASL_6mm/0015.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_physio/In/1_anat-scout_ses-1_acq-sophielab/0128_1.3.12.2.1107.5.2.50.177514.2026060313541367480937710.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_physio/In/5_func-bold_task-rest_acq-dualecho_run-1_dicom/0232_1.3.12.2.1107.5.2.50.177514.2026060313551350262238965.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_physio/In/6_func-bold_task-rest_acq-dualecho_run-1_dicom/0348_1.3.12.2.1107.5.2.50.177514.2026060313552117891939577.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_physio/In/9_cmrr_physio_uuid/imaging-echo2.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_polar/In/6_FM_cv12_2_3mm/032.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_polar/In/7_FM_cv12_1_3mm/032.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_polar/In/8_FM_cv12_3_3mm/091.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_polar/In/9_FM_cv12_0_3mm/091.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_rgb/In/jpeg_baseline_ybr422/jpeg_baseline_ybr422.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_rgb/In/jpeg_lossless_sv1/jpeg_lossless_sv1.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_rgb/In/palette/palette.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_rgb/In/rle/rle.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_sag/In/2_gre_field_mapping/2.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_sag/In/6_DWI_SagAP/0027_1.3.12.2.1107.5.2.43.67060.2024100913483797228417237.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_sag/In/7_DWI_SagHF/0027_1.3.12.2.1107.5.2.43.67060.202410091350243636322301.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_sag/In/XA30/classic/5001_Product_EPI_Sag_Ascending/5001032.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_seg/In/implicit.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_seg/In/refs_i.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_seg/In/related_only.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_seg/In/shared.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_stc/In/GE/ProtocolDataBlock/mr_0005/axial_epi_fmri_sequential_i_to_s-00005.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_stc/In/GE/RTIA/2_epiRT_ascending/0014.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_stc/In/GE/RTIAold/15_Zugfahrt/0054.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_stc/In/GE/TriggerTime/4_epi_ascending/0001_t187.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_table/In/GE/Exam1486_Laser794mm/02_Ax_fMRI_FF_I11.1_S15.9/i18246605.MRDC.6": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_table/In/GE/Exam1487_Laser711mm/03_Ax_fMRI_FF_I21.1_S05.9/i18246998.MRDC.10": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_table/In/GE/Exam1487_Laser711mm/06_Ax_fMRI_HF_I11.1_S15.9/i18247118.MRDC.7": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_table/In/GE/Exam1487_Laser711mm/08_Ax_fMRI_HF_I01.1_S25.9/i18247246.MRDC.24": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_toshiba/In/Galan/6006_DTI_SAG_30d/0007.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_toshiba/In/Galan/7006_DTI_ortho/0021.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_toshiba/In/Galan/8006_DTI_AX_30d/0009.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_toshiba/In/Galan/9006_DTI_COR_20d/0021.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_trt/In/03_EPI_mph_hb6_acc1_nointerp/i80005.MRDC.1": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_trt/In/05_EPI_mph_hb3_acc2_nointerp/i80928.MRDC.1": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_trt/In/09_EPI_mph_acc1_nointerp/i83098.MRDC.1": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_trt/In/11_EPI_mph_acc1_interpPF/i84175.MRDC.1": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_ts/In/6.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_uih/In/DTI_132225/dti_tra_dir16_PA_rot_SaveBySlc__134057/00000001.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_uih/In/DTI_134434/dti_tra_dir16_AP_SaveBySlc__140028/00000001.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_uih/In/DTI_134434/dti_tra_dir16_PA_SaveBySlc__135612/00000001.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_uih/In/DTI_134434/dti_tra_dir16_PA_rot_SaveBySlc__140451/00000001.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_xa30/In/25_asl_2d_tra/0002_1.3.12.2.1107.5.2.43.67093.2022071112142243550512646.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_xa30/In/27_asl_2d_tra/0001_1.3.12.2.1107.5.2.43.67093.2022071112144703157113445.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_xa30/In/28_asl_2d_tra/0001_1.3.12.2.1107.5.2.43.67093.2022071112144709702713453.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_xa30/In/9_gre_field_mapping/0001_1.3.12.2.1107.5.2.43.67093.2022071112105958125005113.dcm": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_xa60/In/XA60/DICOM/24100413/39280000/75739475": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_xa60/In/XA60/DICOM/24100413/39280000/75739508": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_xa60/In/XA60/DICOM/24100413/39280000/75739673": {
+  "format": "dicom"
+ },
+ "dcm-qa/dcm_qa_xa60/In/XA60/DICOM/24100413/39280000/75739750": {
+  "format": "dicom"
+ },
  "itk/Modules/IO/NIFTI/test/Input/ChickenEgg-zeros.nii.gz": {
   "axcodes": "RAS",
   "byte_order": "little",

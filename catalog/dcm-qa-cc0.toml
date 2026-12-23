@@ -1,0 +1,92 @@
+# Provenance, licence and file rationale: docs/sources/dcm-qa-cc0.md
+# Written by tools/dcm-qa/make_catalog.py.
+
+[collection]
+id = "dcm-qa-cc0"
+title = "DICOM files of the dcm2niix validation sets (CC0-1.0)"
+licence = "CC0-1.0"
+source_url = "https://github.com/neurolabusc"
+version = "each repository at the commit in its URLs"
+citation = "Li X, Morgan PS, Ashburner J, Smith J, Rorden C. The first step for neuroimaging data analysis: DICOM to NIfTI conversion. J Neurosci Methods 264:47-56 (2016). doi:10.1016/j.jneumeth.2016.03.001"
+description = "A few single DICOM files of each public dcm_qa repository under CC0-1.0."
+
+[[files]]
+path = "dcm-qa/dcm_qa_jpg/In/cid0/image.dcm"
+sha256 = "4498e761200424cff33ca83a561406e298f23b0ef5c399906abaf426f2eede8a"
+size = 2222
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_jpg/f0ed69ff4ccd72b5d8dbfc8b3be5d3ee784b5565/In/cid0/image.dcm"]
+tags = ["dicom"]
+description = "an unnamed maker, 32x32x1x1, 16 bits, lossless JPEG."
+
+[[files]]
+path = "dcm-qa/dcm_qa_jpg/In/gdcm_lossless_rgb/0001_1.3.12.2.1107.5.2.43.67093.2022071112123439621008676.dcm"
+sha256 = "efd0d652393c5fb2ebf0ef56d0c99219bc8be82f8be8aed241e34138a53cfc47"
+size = 794174
+tier = "standard"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_jpg/f0ed69ff4ccd72b5d8dbfc8b3be5d3ee784b5565/In/gdcm_lossless_rgb/0001_1.3.12.2.1107.5.2.43.67093.2022071112123439621008676.dcm"]
+tags = ["dicom"]
+description = "Siemens, 72x72x39x1, 8 bits, lossless JPEG."
+
+[[files]]
+path = "dcm-qa/dcm_qa_physio/In/6_func-bold_task-rest_acq-dualecho_run-1_dicom/0348_1.3.12.2.1107.5.2.50.177514.2026060313552117891939577.dcm"
+sha256 = "8369c3209ddc2d4002f363b482ab868a119dafdbec747f14604b3aafb14753ee"
+size = 754768
+tier = "standard"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_physio/3d33226f63a9fe39b3bf3ff767d800ea07a9c79d/In/6_func-bold_task-rest_acq-dualecho_run-1_dicom/0348_1.3.12.2.1107.5.2.50.177514.2026060313552117891939577.dcm"]
+tags = ["dicom"]
+description = "Siemens, 80x80x58x1, 16 bits, lossless JPEG."
+
+[[files]]
+path = "dcm-qa/dcm_qa_physio/In/5_func-bold_task-rest_acq-dualecho_run-1_dicom/0232_1.3.12.2.1107.5.2.50.177514.2026060313551350262238965.dcm"
+sha256 = "3d8a03f138c2cf4f69bf4a2e89e2ad9566d232ae84001be914a76e4cb12c27ee"
+size = 769776
+tier = "standard"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_physio/3d33226f63a9fe39b3bf3ff767d800ea07a9c79d/In/5_func-bold_task-rest_acq-dualecho_run-1_dicom/0232_1.3.12.2.1107.5.2.50.177514.2026060313551350262238965.dcm"]
+tags = ["dicom"]
+description = "Siemens, 80x80x58x1, 16 bits, lossless JPEG."
+
+[[files]]
+path = "dcm-qa/dcm_qa_physio/In/9_cmrr_physio_uuid/imaging-echo2.dcm"
+sha256 = "6cebbe372629eed521b189805bae73d1f5c26cccbc3a557227e4a7d64f1f9b0b"
+size = 1027584
+tier = "standard"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_physio/3d33226f63a9fe39b3bf3ff767d800ea07a9c79d/In/9_cmrr_physio_uuid/imaging-echo2.dcm"]
+tags = ["dicom"]
+description = "Siemens, 82x82x56x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_physio/In/1_anat-scout_ses-1_acq-sophielab/0128_1.3.12.2.1107.5.2.50.177514.2026060313541367480937710.dcm"
+sha256 = "fe216f6e9e8bed8be5130f7ec1604c022442fcb8f8a9d03e177348a495a9d8c6"
+size = 2063494
+tier = "standard"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_physio/3d33226f63a9fe39b3bf3ff767d800ea07a9c79d/In/1_anat-scout_ses-1_acq-sophielab/0128_1.3.12.2.1107.5.2.50.177514.2026060313541367480937710.dcm"]
+tags = ["dicom"]
+description = "Siemens, 160x160x128x1, 16 bits, lossless JPEG."
+
+[[files]]
+path = "dcm-qa/dcm_qa_noRF/In/epi_noise_tests/14_fMRI_65sl_20TRs_3noise/0065_1.3.12.2.1107.5.2.43.67056.2026072216164261754581627.dcm"
+sha256 = "dabef77e37d805b73aca9e015021993c219c1b454304fdde0fb8b2aca7bb5d5e"
+size = 1320898
+tier = "standard"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_noRF/adb4e8083b4c9bf3754cb2121c32f5fc6a8ad406/In/epi_noise_tests/14_fMRI_65sl_20TRs_3noise/0065_1.3.12.2.1107.5.2.43.67056.2026072216164261754581627.dcm"]
+tags = ["dicom"]
+description = "Siemens, 90x90x65x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_noRF/In/epi_noise_tests/24_fMRI_65sl_20TRs_0noise/0065_1.3.12.2.1107.5.2.43.67056.2026072216175109073792658.dcm"
+sha256 = "b193daf401104bbea2f762156b02e0af3ecd899b5c22052658472f59e18c3b66"
+size = 1320934
+tier = "standard"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_noRF/adb4e8083b4c9bf3754cb2121c32f5fc6a8ad406/In/epi_noise_tests/24_fMRI_65sl_20TRs_0noise/0065_1.3.12.2.1107.5.2.43.67056.2026072216175109073792658.dcm"]
+tags = ["dicom"]
+description = "Siemens, 90x90x65x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_noRF/In/epi_noise_tests/19_fMRI_65sl_20TRs_7noise/0065_1.3.12.2.1107.5.2.43.67056.2026072216171638776987210.dcm"
+sha256 = "a01c5107496a0f853c3211b6eda7c033ce376799f8dce2302a87853aabdb49c0"
+size = 1320966
+tier = "standard"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_noRF/adb4e8083b4c9bf3754cb2121c32f5fc6a8ad406/In/epi_noise_tests/19_fMRI_65sl_20TRs_7noise/0065_1.3.12.2.1107.5.2.43.67056.2026072216171638776987210.dcm"]
+tags = ["dicom"]
+description = "Siemens, 90x90x65x1, 16 bits."

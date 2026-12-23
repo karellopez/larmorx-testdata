@@ -1,0 +1,1028 @@
+# Provenance, licence and file rationale: docs/sources/dcm-qa-bsd2.md
+# Written by tools/dcm-qa/make_catalog.py.
+
+[collection]
+id = "dcm-qa-bsd2"
+title = "DICOM files of the dcm2niix validation sets (BSD-2-Clause)"
+licence = "BSD-2-Clause"
+source_url = "https://github.com/neurolabusc"
+version = "each repository at the commit in its URLs"
+citation = "Li X, Morgan PS, Ashburner J, Smith J, Rorden C. The first step for neuroimaging data analysis: DICOM to NIfTI conversion. J Neurosci Methods 264:47-56 (2016). doi:10.1016/j.jneumeth.2016.03.001"
+description = "A few single DICOM files of each public dcm_qa repository under BSD-2-Clause."
+
+[[files]]
+path = "dcm-qa/dcm_qa/In/Synthetic/csa_vector_truncated/0.dcm"
+sha256 = "16561ffe378fbbd92d74f588ce591d7a5895f2fd706cacf2e3984a461765d33e"
+size = 1398
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa/3814b398c185cf00320640dc5d1dd23cd894beed/In/Synthetic/csa_vector_truncated/0.dcm"]
+tags = ["dicom"]
+description = "Siemens, 4x4x1x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa/In/Synthetic/csa_vector_complete/0.dcm"
+sha256 = "893b8667846a54e4faa08a1e2835bcb1933ac61b75e24703e0a2baf8e4eb44ea"
+size = 1440
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa/3814b398c185cf00320640dc5d1dd23cd894beed/In/Synthetic/csa_vector_complete/0.dcm"]
+tags = ["dicom"]
+description = "Siemens, 4x4x1x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa/In/Orientation/axmb/AxAsc36mb2a/jpg1.dcm"
+sha256 = "99e8aa5a39e0c81a514c57811c04191ffb86b881bea381e9144de72d86e830ce"
+size = 347380
+tier = "standard"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa/3814b398c185cf00320640dc5d1dd23cd894beed/In/Orientation/axmb/AxAsc36mb2a/jpg1.dcm"]
+tags = ["dicom"]
+description = "Siemens, 516x516x1x1, 16 bits, lossless JPEG."
+
+[[files]]
+path = "dcm-qa/dcm_qa/In/Orientation/sag/sagasc35/MR.1.3.12.2.1107.5.2.32.35131.2014031013000537156690252"
+sha256 = "912a45bdeb7efa51e28001ac5d0ad64f9268db036a987827d8420828be39bfc8"
+size = 382888
+tier = "standard"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa/3814b398c185cf00320640dc5d1dd23cd894beed/In/Orientation/sag/sagasc35/MR.1.3.12.2.1107.5.2.32.35131.2014031013000537156690252"]
+tags = ["dicom"]
+description = "Siemens, 384x384x1x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_nih/In/20180918GE/mr_0005/axial_epi_fmri_sequential_i_to_s-00005.dcm"
+sha256 = "98479e0f574bb871e2edb72390c306bca3f2b01c08bf84f0ada879068ed065c8"
+size = 25092
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_nih/6c9e2838b3765f4abcafe5fbb71da64ed893c85f/In/20180918GE/mr_0005/axial_epi_fmri_sequential_i_to_s-00005.dcm"]
+tags = ["dicom"]
+description = "GE, 64x64x1x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_nih/In/20180918GE/mr_0007/axial_epi_fmri_sequential_s_to_i-00002.dcm"
+sha256 = "959a7b02a906eaa4693c133dddc118a8fb9ae94d932668329111e2868fad3b66"
+size = 25094
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_nih/6c9e2838b3765f4abcafe5fbb71da64ed893c85f/In/20180918GE/mr_0007/axial_epi_fmri_sequential_s_to_i-00002.dcm"]
+tags = ["dicom"]
+description = "GE, 64x64x1x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_nih/In/20180918GE/mr_0004/axial_epi_fmri_interleaved_i_to_s-00005.dcm"
+sha256 = "431684d51920e9ec0652ea57b6d4bf7a16bdc8119372a0629027807b3e0aab9b"
+size = 25098
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_nih/6c9e2838b3765f4abcafe5fbb71da64ed893c85f/In/20180918GE/mr_0004/axial_epi_fmri_interleaved_i_to_s-00005.dcm"]
+tags = ["dicom"]
+description = "GE, 64x64x1x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_nih/In/20180918GE/mr_0006/axial_epi_fmri_interleaved_s_to_i-00002.dcm"
+sha256 = "5227588142791c011542e2f4ade3e040d2e03165425b9b6f85f48757f3790e60"
+size = 25106
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_nih/6c9e2838b3765f4abcafe5fbb71da64ed893c85f/In/20180918GE/mr_0006/axial_epi_fmri_interleaved_s_to_i-00002.dcm"]
+tags = ["dicom"]
+description = "GE, 64x64x1x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_uih/In/DTI_134434/dti_tra_dir16_PA_rot_SaveBySlc__140451/00000001.dcm"
+sha256 = "7d64f883b41e7321d1af07d74444cb17d4830f172c112bb908b652e433038798"
+size = 188756
+tier = "standard"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_uih/d73f53a2cbf8d65d8c7279956dc785c329b12cbc/In/DTI_134434/dti_tra_dir16_PA_rot_SaveBySlc__140451/00000001.dcm"]
+tags = ["dicom"]
+description = "United Imaging, 320x256x1x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_uih/In/DTI_134434/dti_tra_dir16_PA_SaveBySlc__135612/00000001.dcm"
+sha256 = "489a11fe104598f3e3dc740188fba12e30b101a88f4b260f4627b460fb3f12c8"
+size = 188794
+tier = "standard"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_uih/d73f53a2cbf8d65d8c7279956dc785c329b12cbc/In/DTI_134434/dti_tra_dir16_PA_SaveBySlc__135612/00000001.dcm"]
+tags = ["dicom"]
+description = "United Imaging, 320x256x1x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_uih/In/DTI_134434/dti_tra_dir16_AP_SaveBySlc__140028/00000001.dcm"
+sha256 = "284b5c253bd2ce066d9b88f9ab83cf4f6fb341d9081f8f30d75558c228541766"
+size = 188828
+tier = "standard"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_uih/d73f53a2cbf8d65d8c7279956dc785c329b12cbc/In/DTI_134434/dti_tra_dir16_AP_SaveBySlc__140028/00000001.dcm"]
+tags = ["dicom"]
+description = "United Imaging, 320x256x1x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_uih/In/DTI_132225/dti_tra_dir16_PA_rot_SaveBySlc__134057/00000001.dcm"
+sha256 = "4a8d5a888c655d2b88c3da198b5aaf4345a2c33e267486f9e2b166f845ef8842"
+size = 188838
+tier = "standard"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_uih/d73f53a2cbf8d65d8c7279956dc785c329b12cbc/In/DTI_132225/dti_tra_dir16_PA_rot_SaveBySlc__134057/00000001.dcm"]
+tags = ["dicom"]
+description = "United Imaging, 320x256x1x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_enh/In/Siemens/XA10/6_2.dcm"
+sha256 = "88856188b5df102aee16af36e5b1278fccb4a191f2d7a8df553ebb0c3a2b2bdf"
+size = 147100
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_enh/b0c6e2f29f7827eb04541541d64da6aeace7cfbf/In/Siemens/XA10/6_2.dcm"]
+tags = ["dicom"]
+description = "Siemens, 64x64x6x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_enh/In/Philips/IM_0027_fMAP.dcm"
+sha256 = "5ff1b65a0ddcf686d7ad32410b150bf6d6c5a2ba73f24994149e2f0b342c8c15"
+size = 670102
+tier = "standard"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_enh/b0c6e2f29f7827eb04541541d64da6aeace7cfbf/In/Philips/IM_0027_fMAP.dcm"]
+tags = ["dicom"]
+description = "Philips, 64x64x32x2, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_ge/In/SliceTimingMPh/2_fMRI_Multiphase_Des/0001.dcm"
+sha256 = "94f4ea615f667e3c42656d32e0dd1ccb77649d2d47cd0cd35eb14e740190c95f"
+size = 25808
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_ge/3628eab494debc8b1ad7778b7c038e19db28e131/In/SliceTimingMPh/2_fMRI_Multiphase_Des/0001.dcm"]
+tags = ["dicom"]
+description = "GE, 64x64x1x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_ge/In/SliceTimingMPh/3_fMRI_Multiphase_Des_0.35Delay/0001.dcm"
+sha256 = "0b54cec8db17d1fddf736cf37e9a849598e2c192e2113e0598ba8e9c72a635da"
+size = 25824
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_ge/3628eab494debc8b1ad7778b7c038e19db28e131/In/SliceTimingMPh/3_fMRI_Multiphase_Des_0.35Delay/0001.dcm"]
+tags = ["dicom"]
+description = "GE, 64x64x1x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_ge/In/SliceTimingMPh/5_fMRI_Multiphase_Des_VariableDelays1s/0009.dcm"
+sha256 = "b48f91feda42daf320bba240e6acffd4fd7923c38989e207867d9904267836b4"
+size = 25904
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_ge/3628eab494debc8b1ad7778b7c038e19db28e131/In/SliceTimingMPh/5_fMRI_Multiphase_Des_VariableDelays1s/0009.dcm"]
+tags = ["dicom"]
+description = "GE, 64x64x1x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_ge/In/SliceTiming/2_Ax_fMRI_HB8_72sl_int_asc/0015.dcm"
+sha256 = "811d62afb3ab177acf7741052c2385278d67138ebc513798f69d960b6cdef525"
+size = 27718
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_ge/3628eab494debc8b1ad7778b7c038e19db28e131/In/SliceTiming/2_Ax_fMRI_HB8_72sl_int_asc/0015.dcm"]
+tags = ["dicom"]
+description = "GE, 64x64x1x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_philips/In/Magdeburg_2014/fmri/201_EPI_asc_CLEAR_0001_01.dcm"
+sha256 = "8fc459cffd7d38cc5188abc4ca29dac516fceda8bfed6b4c141bac84d6d2fd52"
+size = 16226
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_philips/1a851fb2e9cf9cc2432fb0264e724da29c4bcf51/In/Magdeburg_2014/fmri/201_EPI_asc_CLEAR_0001_01.dcm"]
+tags = ["dicom"]
+description = "Philips, 64x64x1x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_philips/In/Vanderbilt_2018/601_WIP_dti_ax/1248.dcm"
+sha256 = "2f18d6ed71f8d9a0837cc880cb61787818bffb9b22eb2b1830d651f356afcf01"
+size = 22030
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_philips/1a851fb2e9cf9cc2432fb0264e724da29c4bcf51/In/Vanderbilt_2018/601_WIP_dti_ax/1248.dcm"]
+tags = ["dicom"]
+description = "Philips, 80x80x1x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_philips/In/Bangalore_2008/dwi_no-phi/IM_0001"
+sha256 = "520577e7faf2223dc06c5122197257594b95ae30d6c9a9e8b23da33e6aa46b95"
+size = 41372
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_philips/1a851fb2e9cf9cc2432fb0264e724da29c4bcf51/In/Bangalore_2008/dwi_no-phi/IM_0001"]
+tags = ["dicom"]
+description = "Philips, 128x128x1x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_philips_asl/In/Classic/401_3D_pCASL_6mm/0001.dcm"
+sha256 = "8257cbe2bc7c61ff7ba4f6669e85ab3e9ae7933079fa07772a45754e790d022d"
+size = 21910
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_philips_asl/082a2abcd6d79a1a9d154c3834a45f6a49f2e261/In/Classic/401_3D_pCASL_6mm/0001.dcm"]
+tags = ["dicom"]
+description = "Philips, 80x80x1x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_philips_asl/In/Classic/402_SOURCE_-_3D_pCASL_6mm/0015.dcm"
+sha256 = "f4f390558b001263a196440244862299ef8d85b910e59a6bb5b9ab62e00e092c"
+size = 21970
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_philips_asl/082a2abcd6d79a1a9d154c3834a45f6a49f2e261/In/Classic/402_SOURCE_-_3D_pCASL_6mm/0015.dcm"]
+tags = ["dicom"]
+description = "Philips, 80x80x1x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_philips_asl/In/Classic/301_ASL_MultiPhase/0001.dcm"
+sha256 = "a3a190d64c03102c1f6b160c9ad686e978325b2bf33abde7900911d351447bc7"
+size = 22366
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_philips_asl/082a2abcd6d79a1a9d154c3834a45f6a49f2e261/In/Classic/301_ASL_MultiPhase/0001.dcm"]
+tags = ["dicom"]
+description = "Philips, 80x80x1x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_philips_asl/In/Classic/302_SOURCE_-_ASL_MultiPhase/0049.dcm"
+sha256 = "1f0f9875ac1a3899361d51e04215a2dddd545b47f36a0afb44e24cbd5e625d09"
+size = 22392
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_philips_asl/082a2abcd6d79a1a9d154c3834a45f6a49f2e261/In/Classic/302_SOURCE_-_ASL_MultiPhase/0049.dcm"]
+tags = ["dicom"]
+description = "Philips, 80x80x1x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_xa30/In/25_asl_2d_tra/0002_1.3.12.2.1107.5.2.43.67093.2022071112142243550512646.dcm"
+sha256 = "5f8e29a5c0584461c14d94e852468688c20aff1d5845b66edfbb7850f26268eb"
+size = 272758
+tier = "standard"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_xa30/61d7a437121dc6c2ed5f97092f88dd99204eff92/In/25_asl_2d_tra/0002_1.3.12.2.1107.5.2.43.67093.2022071112142243550512646.dcm"]
+tags = ["dicom"]
+description = "Siemens, 64x64x12x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_xa30/In/28_asl_2d_tra/0001_1.3.12.2.1107.5.2.43.67093.2022071112144709702713453.dcm"
+sha256 = "e4b341de381c49eccce0220e47e10dcbae0131fd3538d1fed6f793db31b8b2ad"
+size = 298516
+tier = "standard"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_xa30/61d7a437121dc6c2ed5f97092f88dd99204eff92/In/28_asl_2d_tra/0001_1.3.12.2.1107.5.2.43.67093.2022071112144709702713453.dcm"]
+tags = ["dicom"]
+description = "Siemens, 64x64x12x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_xa30/In/27_asl_2d_tra/0001_1.3.12.2.1107.5.2.43.67093.2022071112144703157113445.dcm"
+sha256 = "1370c4c07bedd5efeaaf138808bd661ecaec30e995d2a8d58052a46ef944f71b"
+size = 298552
+tier = "standard"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_xa30/61d7a437121dc6c2ed5f97092f88dd99204eff92/In/27_asl_2d_tra/0001_1.3.12.2.1107.5.2.43.67093.2022071112144703157113445.dcm"]
+tags = ["dicom"]
+description = "Siemens, 64x64x12x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_xa30/In/9_gre_field_mapping/0001_1.3.12.2.1107.5.2.43.67093.2022071112105958125005113.dcm"
+sha256 = "a916edb9656a3399f56369173f9d0d24a7237c121b89d2288daf240a8d86eba2"
+size = 461612
+tier = "standard"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_xa30/61d7a437121dc6c2ed5f97092f88dd99204eff92/In/9_gre_field_mapping/0001_1.3.12.2.1107.5.2.43.67093.2022071112105958125005113.dcm"]
+tags = ["dicom"]
+description = "Siemens, 64x64x33x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_xa60/In/XA60/DICOM/24100413/39280000/75739673"
+sha256 = "d480547b5488607240877ab2de7aa5ad3d0ce2e5000d5ab9c4791459daf11983"
+size = 212484
+tier = "standard"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_xa60/78d63cb7493d89003dda9494a2ddaa95510a0c51/In/XA60/DICOM/24100413/39280000/75739673"]
+tags = ["dicom"]
+description = "Siemens, 64x64x10x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_xa60/In/XA60/DICOM/24100413/39280000/75739750"
+sha256 = "25cdab95f9fc3d440e9ebedf1132462536d2db1c1a67a5d0592b41f97896101e"
+size = 212836
+tier = "standard"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_xa60/78d63cb7493d89003dda9494a2ddaa95510a0c51/In/XA60/DICOM/24100413/39280000/75739750"]
+tags = ["dicom"]
+description = "Siemens, 64x64x10x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_xa60/In/XA60/DICOM/24100413/39280000/75739475"
+sha256 = "e20e7a6da6357732da86e2b54820b3b8120bd2c71293cae3a9d665c76cd62af1"
+size = 213056
+tier = "standard"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_xa60/78d63cb7493d89003dda9494a2ddaa95510a0c51/In/XA60/DICOM/24100413/39280000/75739475"]
+tags = ["dicom"]
+description = "Siemens, 64x64x10x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_xa60/In/XA60/DICOM/24100413/39280000/75739508"
+sha256 = "88f760c77c353d9fccb8103b3ee4e0d73a9c0a77b23cab58f742ec5ebd396a04"
+size = 213132
+tier = "standard"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_xa60/78d63cb7493d89003dda9494a2ddaa95510a0c51/In/XA60/DICOM/24100413/39280000/75739508"]
+tags = ["dicom"]
+description = "Siemens, 64x64x10x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_asl/In/T1/0004.dcm"
+sha256 = "bbd95f13ab53b8ecc7fee052d655d6edbfbeff03819b702c6e4bc7a99028b5c9"
+size = 239402
+tier = "standard"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_asl/d0893f1a616224bb07a5bdc1b765b0f401d5e6da/In/T1/0004.dcm"]
+tags = ["dicom"]
+description = "Siemens, 256x256x1x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_asl/In/pCASL3Dve/20_jw_tgse_PCASL_singleShot_6PLDs_8Averages/0381.dcm"
+sha256 = "70e25b1057892aa4c6117e92a2b670edcc5924dabf7e4319557c1afaf7f9fc8d"
+size = 319566
+tier = "standard"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_asl/d0893f1a616224bb07a5bdc1b765b0f401d5e6da/In/pCASL3Dve/20_jw_tgse_PCASL_singleShot_6PLDs_8Averages/0381.dcm"]
+tags = ["dicom"]
+description = "Siemens, 320x320x1x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_asl/In/pCASL2Dve/11_to_ep2d_PCASL/0002.dcm"
+sha256 = "50681db998fa7af1aaec4fccfb16024cc6f38d64fb3235e44f8a7c5f2ff1e903"
+size = 334358
+tier = "standard"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_asl/d0893f1a616224bb07a5bdc1b765b0f401d5e6da/In/pCASL2Dve/11_to_ep2d_PCASL/0002.dcm"]
+tags = ["dicom"]
+description = "Siemens, 320x320x1x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_asl/In/pCASL2D/10_pcasl_2d_m0/0001.dcm"
+sha256 = "127ee45d37082c72be6e73a76247bd06db77dbb720b648785e54f61451efdcd6"
+size = 383222
+tier = "standard"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_asl/d0893f1a616224bb07a5bdc1b765b0f401d5e6da/In/pCASL2D/10_pcasl_2d_m0/0001.dcm"]
+tags = ["dicom"]
+description = "Siemens, 360x360x1x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_ct/In/Synthetic/tilt_classic_nospacing_0/0.dcm"
+sha256 = "79b93e8ce62518274185a010264e3a8f835ae026839246a729471bb760e49106"
+size = 1004
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_ct/e8b61b74bf7484c23b2095b27dd91b3411da0a6a/In/Synthetic/tilt_classic_nospacing_0/0.dcm"]
+tags = ["dicom"]
+description = "Siemens, 4x4x1x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_ct/In/Synthetic/unequal_classic_descending_0/3.dcm"
+sha256 = "1fc5e75262b77fdd4ecf2b7965322cfa935f8a040a06d5525b2eb54677b81fae"
+size = 1010
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_ct/e8b61b74bf7484c23b2095b27dd91b3411da0a6a/In/Synthetic/unequal_classic_descending_0/3.dcm"]
+tags = ["dicom"]
+description = "Siemens, 4x4x1x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_ct/In/Synthetic/tilt_classic_ffs_20/0.dcm"
+sha256 = "d1b9173d552f8d0f7f3466b47f46a7164831fc6e6e87bfa94b171796e7d30841"
+size = 1022
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_ct/e8b61b74bf7484c23b2095b27dd91b3411da0a6a/In/Synthetic/tilt_classic_ffs_20/0.dcm"]
+tags = ["dicom"]
+description = "Siemens, 4x4x1x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_ct/In/Synthetic/tilt_classic_rows_20/0.dcm"
+sha256 = "972700b5c808bf25a89f482a018cc649400d007de51591e125fea426989b1786"
+size = 1024
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_ct/e8b61b74bf7484c23b2095b27dd91b3411da0a6a/In/Synthetic/tilt_classic_rows_20/0.dcm"]
+tags = ["dicom"]
+description = "Siemens, 4x4x1x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_decubitus/In/HFP/2_t1_fl2d_sag/0018_1.3.12.2.1107.5.2.43.67060.2022040715195864706665877.dcm"
+sha256 = "c1c5c24fc9f8d9ad305ce0ca642794b2f5f70452a0b7d1f8f2bb7e7ad4541393"
+size = 265080
+tier = "standard"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_decubitus/800f58b660bcedab2bffa66ad3702301900cde90/In/HFP/2_t1_fl2d_sag/0018_1.3.12.2.1107.5.2.43.67060.2022040715195864706665877.dcm"]
+tags = ["dicom"]
+description = "Siemens, 256x256x1x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_decubitus/In/HFS/3_t1_fl2d_sag/0018_1.3.12.2.1107.5.2.43.67060.2022040715053476137160836.dcm"
+sha256 = "951cdb8354e8fa7d32dbaab888f44d5c36f613151ef3cd153294a2287c3cdefa"
+size = 265088
+tier = "standard"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_decubitus/800f58b660bcedab2bffa66ad3702301900cde90/In/HFS/3_t1_fl2d_sag/0018_1.3.12.2.1107.5.2.43.67060.2022040715053476137160836.dcm"]
+tags = ["dicom"]
+description = "Siemens, 256x256x1x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_decubitus/In/HFDR/2_t1_fl2d_sag/0003_1.3.12.2.1107.5.2.43.67060.2022040715140257499663177.dcm"
+sha256 = "634ab13d15e349485568cbdd86aafb5c64da2d74ca7a63a32d4a17f8120c11df"
+size = 265134
+tier = "standard"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_decubitus/800f58b660bcedab2bffa66ad3702301900cde90/In/HFDR/2_t1_fl2d_sag/0003_1.3.12.2.1107.5.2.43.67060.2022040715140257499663177.dcm"]
+tags = ["dicom"]
+description = "Siemens, 256x256x1x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_decubitus/In/HFDL/2_t1_fl2d_sag/0028_1.3.12.2.1107.5.2.43.67060.202204071525442153668558.dcm"
+sha256 = "7adae2f125a24997f9df5589ca08b1e422652787b490bcea6137e920df099dab"
+size = 265146
+tier = "standard"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_decubitus/800f58b660bcedab2bffa66ad3702301900cde90/In/HFDL/2_t1_fl2d_sag/0028_1.3.12.2.1107.5.2.43.67060.202204071525442153668558.dcm"]
+tags = ["dicom"]
+description = "Siemens, 256x256x1x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_deident/In/00004.dcm"
+sha256 = "b30bba4b7fb87f70f88e15658bbb8ad819b45eb7f6ffa6147b8f3e6b0709d0ed"
+size = 139964
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_deident/2a67942fd743a7e794c4342f61e63c41ee90bc07/In/00004.dcm"]
+tags = ["dicom"]
+description = "GE, 256x256x1x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_mosaic/In/ep2d_Int_4/IM-0003-0002.dcm"
+sha256 = "2a8151864c46b3abfc75b1460918b6003e2325af7360f7ab32bb8176344f474a"
+size = 429054
+tier = "standard"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_mosaic/585394aa57585aae9475591b1d9ec952d7426da5/In/ep2d_Int_4/IM-0003-0002.dcm"]
+tags = ["dicom"]
+description = "Siemens, 384x384x1x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_mosaic/In/ep2d_Asc_2/IM-0001-0001.dcm"
+sha256 = "03dba53752266aa66e7aada79dde6b6296ea623b8e6d26e3070e4a0993364ed3"
+size = 431666
+tier = "standard"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_mosaic/585394aa57585aae9475591b1d9ec952d7426da5/In/ep2d_Asc_2/IM-0001-0001.dcm"]
+tags = ["dicom"]
+description = "Siemens, 384x384x1x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_mosaic/In/ep2d_Asc_HF_10/IM-0009-0002.dcm"
+sha256 = "7a025c2b848eade918cc56b34f851a37fd7e4a25d6f8c31dda670f88d120388c"
+size = 431852
+tier = "standard"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_mosaic/585394aa57585aae9475591b1d9ec952d7426da5/In/ep2d_Asc_HF_10/IM-0009-0002.dcm"]
+tags = ["dicom"]
+description = "Siemens, 384x384x1x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_mosaic/In/ep2d_Int_HF_5/IM-0004-0001.dcm"
+sha256 = "3c2cb5c6c25ecfc8aecd134fb7effe429a780a4acd7f1f4a1977a859239285ed"
+size = 431852
+tier = "standard"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_mosaic/585394aa57585aae9475591b1d9ec952d7426da5/In/ep2d_Int_HF_5/IM-0004-0001.dcm"]
+tags = ["dicom"]
+description = "Siemens, 384x384x1x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_stc/In/GE/RTIAold/15_Zugfahrt/0054.dcm"
+sha256 = "6e371ac9b75f8da2577288128d8231f039e6cd5116e68b21893e0951cf39b331"
+size = 20778
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_stc/da65bb1e6a21156d96001404027fe1bb88383c85/In/GE/RTIAold/15_Zugfahrt/0054.dcm"]
+tags = ["dicom"]
+description = "GE, 64x64x1x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_stc/In/GE/TriggerTime/4_epi_ascending/0001_t187.dcm"
+sha256 = "65649a277c538c5a55869244c5301a7a0fc83ae0df163e05c9768f1e1d8e634d"
+size = 22496
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_stc/da65bb1e6a21156d96001404027fe1bb88383c85/In/GE/TriggerTime/4_epi_ascending/0001_t187.dcm"]
+tags = ["dicom"]
+description = "GE, 64x64x1x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_stc/In/GE/RTIA/2_epiRT_ascending/0014.dcm"
+sha256 = "176b566f1e159fb10670578c7507627716068763725fa3a3c9f68e7da325163d"
+size = 24270
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_stc/da65bb1e6a21156d96001404027fe1bb88383c85/In/GE/RTIA/2_epiRT_ascending/0014.dcm"]
+tags = ["dicom"]
+description = "GE, 64x64x1x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_stc/In/GE/ProtocolDataBlock/mr_0005/axial_epi_fmri_sequential_i_to_s-00005.dcm"
+sha256 = "98479e0f574bb871e2edb72390c306bca3f2b01c08bf84f0ada879068ed065c8"
+size = 25092
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_stc/da65bb1e6a21156d96001404027fe1bb88383c85/In/GE/ProtocolDataBlock/mr_0005/axial_epi_fmri_sequential_i_to_s-00005.dcm"]
+tags = ["dicom"]
+description = "GE, 64x64x1x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_trt/In/09_EPI_mph_acc1_nointerp/i83098.MRDC.1"
+sha256 = "70b94e68372b0bca9eba9a0a216d89ec9bd7468b06bcfabc7a8d600905dc0761"
+size = 30792
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_trt/6d7467ac173e8e8109509ad88e12587e066024e1/In/09_EPI_mph_acc1_nointerp/i83098.MRDC.1"]
+tags = ["dicom"]
+description = "GE, 80x80x1x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_trt/In/11_EPI_mph_acc1_interpPF/i84175.MRDC.1"
+sha256 = "634973af44c75b5ddaa00f64dc036fbbe0fc4ef1408c6443a4e7d6411966e79e"
+size = 30792
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_trt/6d7467ac173e8e8109509ad88e12587e066024e1/In/11_EPI_mph_acc1_interpPF/i84175.MRDC.1"]
+tags = ["dicom"]
+description = "GE, 80x80x1x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_trt/In/03_EPI_mph_hb6_acc1_nointerp/i80005.MRDC.1"
+sha256 = "ba9f4557e786a3c6fbeeed58584d34c7b9c6382a5b55cec015b664d30d989cbb"
+size = 30854
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_trt/6d7467ac173e8e8109509ad88e12587e066024e1/In/03_EPI_mph_hb6_acc1_nointerp/i80005.MRDC.1"]
+tags = ["dicom"]
+description = "GE, 80x80x1x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_trt/In/05_EPI_mph_hb3_acc2_nointerp/i80928.MRDC.1"
+sha256 = "8e31c35d9cec47e35ec3683725b58655605ed97b0262c82a1aba711953b3ef91"
+size = 30876
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_trt/6d7467ac173e8e8109509ad88e12587e066024e1/In/05_EPI_mph_hb3_acc2_nointerp/i80928.MRDC.1"]
+tags = ["dicom"]
+description = "GE, 80x80x1x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_fmap/In/GE/2_3db0maps/i100221.MRDC.43"
+sha256 = "97a652820508883e2463ca5d036a6af0e2766d0c35979d7aa9835f5491dbfe5a"
+size = 50050
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_fmap/0cbc00780772c10e23e57a83bd89b8d3571258b1/In/GE/2_3db0maps/i100221.MRDC.43"]
+tags = ["dicom"]
+description = "GE, 128x128x1x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_fmap/In/GE/6_CV_Neuro/i100593.MRDC.14"
+sha256 = "eecad64cfd923aff4ae2f323304fe538bf1b049fd5b80337443773ed253069ce"
+size = 50228
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_fmap/0cbc00780772c10e23e57a83bd89b8d3571258b1/In/GE/6_CV_Neuro/i100593.MRDC.14"]
+tags = ["dicom"]
+description = "GE, 128x128x1x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_fmap/In/GE/3_3db0maps/i100389.MRDC.44"
+sha256 = "1b4bcd074c78f07826b283f1a7c15243f289d9b7b3467f1ea1a2b076263012cc"
+size = 50298
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_fmap/0cbc00780772c10e23e57a83bd89b8d3571258b1/In/GE/3_3db0maps/i100389.MRDC.44"]
+tags = ["dicom"]
+description = "GE, 128x128x1x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_fmap/In/Siemens/2_gre_field_magph/e1_36.dcm"
+sha256 = "6b713483abeeecd3419a37cd02b52cc113aa2007967382df1afc68f30d0a1693"
+size = 104222
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_fmap/0cbc00780772c10e23e57a83bd89b8d3571258b1/In/Siemens/2_gre_field_magph/e1_36.dcm"]
+tags = ["dicom"]
+description = "Siemens, 64x64x1x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_canon/In/9000_DTI_PA-ortho/0021.dcm"
+sha256 = "6171a13535a11b16f1e478f0525e1f78f56cbf1b2ba043e5c2e12c41072110ad"
+size = 15582
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_canon/d9b7d797428ec6431575efcfcaa5c58f6217f8d8/In/9000_DTI_PA-ortho/0021.dcm"]
+tags = ["dicom"]
+description = "Canon, 80x80x1x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_canon/In/10000_DTI_AP-ortho/0021.dcm"
+sha256 = "0b9a277c854ee748dbcfd838687a073f1e605d1beec310d3b0683e7ed3e2e3d6"
+size = 15584
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_canon/d9b7d797428ec6431575efcfcaa5c58f6217f8d8/In/10000_DTI_AP-ortho/0021.dcm"]
+tags = ["dicom"]
+description = "Canon, 80x80x1x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_canon/In/11000_DTI_PA-SAG_20d/0001.dcm"
+sha256 = "28ae3207c871872f86bb7bfa793b4913e9d6c9a62e1074de2bf6b09d996d5e11"
+size = 15590
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_canon/d9b7d797428ec6431575efcfcaa5c58f6217f8d8/In/11000_DTI_PA-SAG_20d/0001.dcm"]
+tags = ["dicom"]
+description = "Canon, 80x80x1x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_canon/In/13000_DTI_PA-COR_20d/0007.dcm"
+sha256 = "5117811fa3e4d07847a0d1ab6d0e1c4c8009abe301d1869328cd121ab8efe015"
+size = 15590
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_canon/d9b7d797428ec6431575efcfcaa5c58f6217f8d8/In/13000_DTI_PA-COR_20d/0007.dcm"]
+tags = ["dicom"]
+description = "Canon, 80x80x1x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_toshiba/In/Galan/7006_DTI_ortho/0021.dcm"
+sha256 = "a566861142956fd76d826d1295dcfdd15c354ab383de7ab62878029ff965df6d"
+size = 86412
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_toshiba/fe8478297d6f4befecec14fc2ec95f03a089ec77/In/Galan/7006_DTI_ortho/0021.dcm"]
+tags = ["dicom"]
+description = "Toshiba, 64x64x1x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_toshiba/In/Galan/8006_DTI_AX_30d/0009.dcm"
+sha256 = "66fea0729646b312732c3455b297cecc08e6d54969a1819145b133e87d3af697"
+size = 86458
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_toshiba/fe8478297d6f4befecec14fc2ec95f03a089ec77/In/Galan/8006_DTI_AX_30d/0009.dcm"]
+tags = ["dicom"]
+description = "Toshiba, 64x64x1x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_toshiba/In/Galan/9006_DTI_COR_20d/0021.dcm"
+sha256 = "d517f2a6b1886a9d2f0338aa0278db3fdade668690fb1cc80d20d7ea209067d8"
+size = 86472
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_toshiba/fe8478297d6f4befecec14fc2ec95f03a089ec77/In/Galan/9006_DTI_COR_20d/0021.dcm"]
+tags = ["dicom"]
+description = "Toshiba, 64x64x1x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_toshiba/In/Galan/6006_DTI_SAG_30d/0007.dcm"
+sha256 = "76b1843a572b12c17a3bc5ed606d77b936d5b9d2625085712960ba658ab36461"
+size = 86520
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_toshiba/fe8478297d6f4befecec14fc2ec95f03a089ec77/In/Galan/6006_DTI_SAG_30d/0007.dcm"]
+tags = ["dicom"]
+description = "Toshiba, 64x64x1x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_pdt2/In/Siemens/VE11/0001.dcm"
+sha256 = "e60312b0ca8923001b45bb9f6fb8a09154ce6c8660608c987f12ced8eb41a085"
+size = 150016
+tier = "standard"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_pdt2/36eededa3e27530e6949fe72338f8440fec0b027/In/Siemens/VE11/0001.dcm"]
+tags = ["dicom"]
+description = "Siemens, 64x64x1x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_agfa/Agfa/011-0003.img"
+sha256 = "32154d2c25f1d37167b97f60bf9a381aa49a84065b07284e713280280e00f2b5"
+size = 349406
+tier = "standard"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_agfa/a8463172dd352280242535ee153f3b7ccf0c1664/Agfa/011-0003.img"]
+tags = ["dicom"]
+description = "Siemens, 64x64x25x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_agfa/Siemens/011-0001.img"
+sha256 = "71241049dff31216888dbe0c9abae6a2e50c9dc1121f5f026202b9eb29479b0c"
+size = 349568
+tier = "standard"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_agfa/a8463172dd352280242535ee153f3b7ccf0c1664/Siemens/011-0001.img"]
+tags = ["dicom"]
+description = "Siemens, 64x64x25x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_polar/In/7_FM_cv12_1_3mm/032.dcm"
+sha256 = "64656478d4d1c7810f83829010618ac0258429ac70cb193e913a782b6757c112"
+size = 50650
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_polar/d866243e9eb176fc4f3189bc82bad93b7c011e20/In/7_FM_cv12_1_3mm/032.dcm"]
+tags = ["dicom"]
+description = "GE, 128x128x1x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_polar/In/8_FM_cv12_3_3mm/091.dcm"
+sha256 = "dadc6caebb20347a01f9029c2a19dfba3fdcffddf2eac4957565a4fecb6159c0"
+size = 50654
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_polar/d866243e9eb176fc4f3189bc82bad93b7c011e20/In/8_FM_cv12_3_3mm/091.dcm"]
+tags = ["dicom"]
+description = "GE, 128x128x1x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_polar/In/9_FM_cv12_0_3mm/091.dcm"
+sha256 = "7a25a1dc226c218a535db339aaa45b15942703e950ed949437c2bdf3a5111695"
+size = 50654
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_polar/d866243e9eb176fc4f3189bc82bad93b7c011e20/In/9_FM_cv12_0_3mm/091.dcm"]
+tags = ["dicom"]
+description = "GE, 128x128x1x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_polar/In/6_FM_cv12_2_3mm/032.dcm"
+sha256 = "83e93b9c2f3a0ad97713f736d850e6b09e3c6c7348f5d64af387938e7949787f"
+size = 50656
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_polar/d866243e9eb176fc4f3189bc82bad93b7c011e20/In/6_FM_cv12_2_3mm/032.dcm"]
+tags = ["dicom"]
+description = "GE, 128x128x1x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_sag/In/2_gre_field_mapping/2.dcm"
+sha256 = "4d7e4f84348f0128dd190fd1723f14f343b595edfb27e0d6782f81348d23a070"
+size = 104802
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_sag/d8af754ea0eeb3f73f66dc2dacfc96b84db609c4/In/2_gre_field_mapping/2.dcm"]
+tags = ["dicom"]
+description = "Siemens, 42x64x1x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_sag/In/6_DWI_SagAP/0027_1.3.12.2.1107.5.2.43.67060.2024100913483797228417237.dcm"
+sha256 = "92feac512f659b61f3081dd377e32f6786af92fbbc8f68a968c2a5291d23a6fa"
+size = 145418
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_sag/d8af754ea0eeb3f73f66dc2dacfc96b84db609c4/In/6_DWI_SagAP/0027_1.3.12.2.1107.5.2.43.67060.2024100913483797228417237.dcm"]
+tags = ["dicom"]
+description = "Siemens, 82x82x1x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_sag/In/7_DWI_SagHF/0027_1.3.12.2.1107.5.2.43.67060.202410091350243636322301.dcm"
+sha256 = "3c3fb3a1ed9723313de4b058b8a18170d2ebe23f5325813fc8b580953b9b366d"
+size = 148134
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_sag/d8af754ea0eeb3f73f66dc2dacfc96b84db609c4/In/7_DWI_SagHF/0027_1.3.12.2.1107.5.2.43.67060.202410091350243636322301.dcm"]
+tags = ["dicom"]
+description = "Siemens, 82x82x1x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_sag/In/XA30/classic/5001_Product_EPI_Sag_Ascending/5001032.dcm"
+sha256 = "36674359042e1d04eeeee1715bb701349159d2b0e02af863832dcd39ce791881"
+size = 180340
+tier = "standard"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_sag/d8af754ea0eeb3f73f66dc2dacfc96b84db609c4/In/XA30/classic/5001_Product_EPI_Sag_Ascending/5001032.dcm"]
+tags = ["dicom"]
+description = "Siemens, 86x86x1x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_me/In/2_me_FieldMap_GRE/0020.dcm"
+sha256 = "9b6a3e9bc13cd63f57d1100f64cff406ffa5d4bb0da86291a578ad7c80f69600"
+size = 133848
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_me/4e66e8635cc8dfc7a22654480f748839fe38d822/In/2_me_FieldMap_GRE/0020.dcm"]
+tags = ["dicom"]
+description = "Siemens, 64x64x1x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_me/In/3_me_FieldMap_GRE/0034_e2_ph.dcm"
+sha256 = "b04e5b5a7f8921ae24a6b7190cd948daa9da52908f1421f3616810aa93328ebb"
+size = 133890
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_me/4e66e8635cc8dfc7a22654480f748839fe38d822/In/3_me_FieldMap_GRE/0034_e2_ph.dcm"]
+tags = ["dicom"]
+description = "Siemens, 64x64x1x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_me/In/4_me_fMRI/0002_e2.dcm"
+sha256 = "e60bfc1d7d44fce1fa93c1ee537089d6edefec70ebcaeb8d74ec664bc0d139c7"
+size = 426176
+tier = "standard"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_me/4e66e8635cc8dfc7a22654480f748839fe38d822/In/4_me_fMRI/0002_e2.dcm"]
+tags = ["dicom"]
+description = "Siemens, 384x384x1x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_seg/In/implicit.dcm"
+sha256 = "0e4a63003c2552b99fcccb4639332ff3485400144a6fe364c126706d3521429a"
+size = 1348
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_seg/54bab9e0996aaa84d61704fccb587a7af2c0fcec/In/implicit.dcm"]
+tags = ["dicom"]
+description = "an unnamed maker, 3x3x3x1, 1 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_seg/In/shared.dcm"
+sha256 = "e3fd6096e5cf6f36de69c99cd6d632028cbc73d409aea70440d875a9f221c12b"
+size = 1354
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_seg/54bab9e0996aaa84d61704fccb587a7af2c0fcec/In/shared.dcm"]
+tags = ["dicom"]
+description = "an unnamed maker, 3x3x3x1, 1 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_seg/In/related_only.dcm"
+sha256 = "b4e0b94199ef39a042943c12d72afc4d9562847053c837e38dec83cef57576fb"
+size = 1358
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_seg/54bab9e0996aaa84d61704fccb587a7af2c0fcec/In/related_only.dcm"]
+tags = ["dicom"]
+description = "an unnamed maker, 3x3x1x1, 1 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_seg/In/refs_i.dcm"
+sha256 = "b312a4d7a231740bf523a73e3986ffdb200f5569ff439b19e8615e0bf62a6a84"
+size = 1390
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_seg/54bab9e0996aaa84d61704fccb587a7af2c0fcec/In/refs_i.dcm"]
+tags = ["dicom"]
+description = "an unnamed maker, 3x3x1x1, 1 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_rgb/In/jpeg_baseline_ybr422/jpeg_baseline_ybr422.dcm"
+sha256 = "903c57a8c65df3d54ab9ba05dd8663dd5f488c706db38c04ea76fcb03dbcf358"
+size = 2416
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_rgb/0d83605143191bb42cfad5f17d1ef3dc6aebe63b/In/jpeg_baseline_ybr422/jpeg_baseline_ybr422.dcm"]
+tags = ["dicom"]
+description = "an unnamed maker, 64x48x1x1, 8 bits, lossy JPEG."
+
+[[files]]
+path = "dcm-qa/dcm_qa_rgb/In/jpeg_lossless_sv1/jpeg_lossless_sv1.dcm"
+sha256 = "18b65dffa95c68a2af7e5314c5ee35fae22cf6506df67e5b80dcf77dbb0f9285"
+size = 4288
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_rgb/0d83605143191bb42cfad5f17d1ef3dc6aebe63b/In/jpeg_lossless_sv1/jpeg_lossless_sv1.dcm"]
+tags = ["dicom"]
+description = "an unnamed maker, 64x48x1x1, 8 bits, lossless JPEG."
+
+[[files]]
+path = "dcm-qa/dcm_qa_rgb/In/rle/rle.dcm"
+sha256 = "000306700161de3ffcf6a0b3f97fa066e7c7ef9379b0ebbf44b2e55d7f7257cf"
+size = 4964
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_rgb/0d83605143191bb42cfad5f17d1ef3dc6aebe63b/In/rle/rle.dcm"]
+tags = ["dicom"]
+description = "an unnamed maker, 64x48x1x1, 8 bits, run lengths."
+
+[[files]]
+path = "dcm-qa/dcm_qa_rgb/In/palette/palette.dcm"
+sha256 = "a846006226c9a40e6cf6fc0812cd499fa16fdabedd9a149bdabd2a65aa35ec00"
+size = 5686
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_rgb/0d83605143191bb42cfad5f17d1ef3dc6aebe63b/In/palette/palette.dcm"]
+tags = ["dicom"]
+description = "an unnamed maker, 64x48x1x1, 8 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_dti/In/Prisma/MR.1.3.12.2.1107.5.2.43.67060.2018042313055670956302575"
+sha256 = "561ee79376dfdf2f86c75fff9746c3fcf3a467d2b7cc215b8222724d00b9a5ac"
+size = 508350
+tier = "standard"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_dti/7bb035f8a8162e1aaa5d20ab755c8a06050246f1/In/Prisma/MR.1.3.12.2.1107.5.2.43.67060.2018042313055670956302575"]
+tags = ["dicom"]
+description = "Siemens, 432x432x1x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_dti/In/Prisma/MR.1.3.12.2.1107.5.2.43.67060.2018042313174720924816752"
+sha256 = "d287516222f97fefbc583713c4d338b467657cc9a86380540920baf76efa3f62"
+size = 510386
+tier = "standard"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_dti/7bb035f8a8162e1aaa5d20ab755c8a06050246f1/In/Prisma/MR.1.3.12.2.1107.5.2.43.67060.2018042313174720924816752"]
+tags = ["dicom"]
+description = "Siemens, 432x432x1x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_dti/In/Prisma/MR.1.3.12.2.1107.5.2.43.67060.2018042313134635787212011"
+sha256 = "0bd4728b59d47e5715e674a79a429b4969d9bcf977f516adfc2b6c789480ca05"
+size = 510774
+tier = "standard"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_dti/7bb035f8a8162e1aaa5d20ab755c8a06050246f1/In/Prisma/MR.1.3.12.2.1107.5.2.43.67060.2018042313134635787212011"]
+tags = ["dicom"]
+description = "Siemens, 432x432x1x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_dti/In/Prisma/MR.1.3.12.2.1107.5.2.43.67060.2018042313095174226307293"
+sha256 = "71e9ff9e205deaf1c0e0ef2af57e2e97dba8f0ad02b99e7dc928a5df4dc9eb2a"
+size = 512766
+tier = "standard"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_dti/7bb035f8a8162e1aaa5d20ab755c8a06050246f1/In/Prisma/MR.1.3.12.2.1107.5.2.43.67060.2018042313095174226307293"]
+tags = ["dicom"]
+description = "Siemens, 432x432x1x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_parametermap/In/pm_1ch.dcm"
+sha256 = "ec04a108f4564c5424e4e0ac0fcba1886c5267606405e62c784727076050d2a6"
+size = 4428
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_parametermap/82c74818709d3780d29c9e16379e0a60925eb166/In/pm_1ch.dcm"]
+tags = ["dicom"]
+description = "Hitachi, 4x4x3x1, 32 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_parametermap/In/pm_3ch_implicit.dcm"
+sha256 = "de3c2758e28a1c301115818729862a2dbc9ad8497158a732891e884226cd120f"
+size = 8302
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_parametermap/82c74818709d3780d29c9e16379e0a60925eb166/In/pm_3ch_implicit.dcm"]
+tags = ["dicom"]
+description = "an unnamed maker, 4x4x9x1, 32 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_parametermap/In/pm_3ch.dcm"
+sha256 = "8ccca5bd25cff2758ccbdf9da12038b0de98f5357f0484ff3b8759ffac37f736"
+size = 8646
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_parametermap/82c74818709d3780d29c9e16379e0a60925eb166/In/pm_3ch.dcm"]
+tags = ["dicom"]
+description = "Hitachi, 4x4x9x1, 32 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_parametermap/In/pm_3ch_lutdim.dcm"
+sha256 = "b3e427899b46de77c78af455573e057ef96edd775239004c9b3a6bd4b5a74020"
+size = 8722
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_parametermap/82c74818709d3780d29c9e16379e0a60925eb166/In/pm_3ch_lutdim.dcm"]
+tags = ["dicom"]
+description = "Hitachi, 4x4x9x1, 32 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_ts/In/6.dcm"
+sha256 = "a2abb76d37081a5efbd42aa902e205457de61006abaf9a7a98c0943fafbf4695"
+size = 236244
+tier = "standard"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_ts/7c3aaece662ba70b4952eb10f8eb4f91dffc2615/In/6.dcm"]
+tags = ["dicom"]
+description = "Siemens, 384x384x1x1, 16 bits, lossless JPEG."
+
+[[files]]
+path = "dcm-qa/dcm_qa_table/In/GE/Exam1487_Laser711mm/06_Ax_fMRI_HF_I11.1_S15.9/i18247118.MRDC.7"
+sha256 = "f69b0af35f9d998823e66fec4f3879c958f77501b3d6687a29ba6f3566ac905b"
+size = 25828
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_table/31710ab46c75fbbb16d7582e1b40bf01511e2865/In/GE/Exam1487_Laser711mm/06_Ax_fMRI_HF_I11.1_S15.9/i18247118.MRDC.7"]
+tags = ["dicom"]
+description = "GE, 64x64x1x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_table/In/GE/Exam1487_Laser711mm/08_Ax_fMRI_HF_I01.1_S25.9/i18247246.MRDC.24"
+sha256 = "adf04e3223a6fd55c05a41ec83920e8ccbf7b9523d05439104c35abfb5ca37c0"
+size = 25834
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_table/31710ab46c75fbbb16d7582e1b40bf01511e2865/In/GE/Exam1487_Laser711mm/08_Ax_fMRI_HF_I01.1_S25.9/i18247246.MRDC.24"]
+tags = ["dicom"]
+description = "GE, 64x64x1x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_table/In/GE/Exam1486_Laser794mm/02_Ax_fMRI_FF_I11.1_S15.9/i18246605.MRDC.6"
+sha256 = "ffd85a94fb476cc2b0d20129c7ba31e49de7a020c568623f9bbb5dc399a8f5df"
+size = 25836
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_table/31710ab46c75fbbb16d7582e1b40bf01511e2865/In/GE/Exam1486_Laser794mm/02_Ax_fMRI_FF_I11.1_S15.9/i18246605.MRDC.6"]
+tags = ["dicom"]
+description = "GE, 64x64x1x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_table/In/GE/Exam1487_Laser711mm/03_Ax_fMRI_FF_I21.1_S05.9/i18246998.MRDC.10"
+sha256 = "775349582adde8858094cf5a387b68325ed7994d451eb5003990bc3a91f33e48"
+size = 25836
+tier = "smoke"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_table/31710ab46c75fbbb16d7582e1b40bf01511e2865/In/GE/Exam1487_Laser711mm/03_Ax_fMRI_FF_I21.1_S05.9/i18246998.MRDC.10"]
+tags = ["dicom"]
+description = "GE, 64x64x1x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_enh_compressed/In/jpeg/philips_asl.dcm"
+sha256 = "77f022c6391aaa401470b0bf9aae8077d35369215f0aa5843ae6dd136e08fe2c"
+size = 431686
+tier = "standard"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_enh_compressed/fb57bf55ebaef82200789f7f71d338ed28d1522f/In/jpeg/philips_asl.dcm"]
+tags = ["dicom"]
+description = "Philips, 80x80x6x8, 16 bits, lossless JPEG."
+
+[[files]]
+path = "dcm-qa/dcm_qa_enh_compressed/In/jpeg/philips_fmap.dcm"
+sha256 = "37be0f00a9a7714b2dfab6c9f541baeb7127ce4fd8a9e612286a517d7aae3498"
+size = 1546964
+tier = "standard"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_enh_compressed/fb57bf55ebaef82200789f7f71d338ed28d1522f/In/jpeg/philips_fmap.dcm"]
+tags = ["dicom"]
+description = "Philips, 80x80x53x4, 16 bits, lossless JPEG."
+
+[[files]]
+path = "dcm-qa/dcm_qa_enh_compressed/In/jpeg/canon_dti.dcm"
+sha256 = "584a127dc3b791647ea6f51feca91a228c01de9b558557cb34e98715e2aaf117"
+size = 2082190
+tier = "standard"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_enh_compressed/fb57bf55ebaef82200789f7f71d338ed28d1522f/In/jpeg/canon_dti.dcm"]
+tags = ["dicom"]
+description = "Canon, 80x80x40x13, 16 bits, lossless JPEG."
+
+[[files]]
+path = "dcm-qa/dcm_qa_12bit/In/12bitSigned_0x0F0F.dcm"
+sha256 = "dd72a7f0885578325edf88581795e27cac7ee3489fda2ae4b9f1c4e8dab701d0"
+size = 356478
+tier = "standard"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_12bit/62bfcab35f8a0a402fa693f63586f7be14f8dd03/In/12bitSigned_0x0F0F.dcm"]
+tags = ["dicom"]
+description = "Siemens, 384x384x1x1, 16 bits."
+
+[[files]]
+path = "dcm-qa/dcm_qa_ep3d/In/9_func-bold_task-rest_acq-3d2shots_run-3/0484_1.3.12.2.1107.5.2.50.177514.2026070709504063614108455.dcm"
+sha256 = "86f33a95f2be3b2cee10a260d18c77cbf2dc82c8ae707b5307e78e0ab46dbc68"
+size = 365004
+tier = "standard"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_ep3d/492b3068d070eb42431f1cd16a5d6a3d4c7fa794/In/9_func-bold_task-rest_acq-3d2shots_run-3/0484_1.3.12.2.1107.5.2.50.177514.2026070709504063614108455.dcm"]
+tags = ["dicom"]
+description = "Siemens, 76x76x44x1, 16 bits, lossless JPEG."
+
+[[files]]
+path = "dcm-qa/dcm_qa_ep3d/In/7_func-bold_task-rest_acq-3d3echo_run-2/0132_1.3.12.2.1107.5.2.50.177514.2026070709495799491204186.dcm"
+sha256 = "0200df2b7f9a97908fc785c61b98d06d1dd090fd9b2ffba193b767cd22a024a1"
+size = 366064
+tier = "standard"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_ep3d/492b3068d070eb42431f1cd16a5d6a3d4c7fa794/In/7_func-bold_task-rest_acq-3d3echo_run-2/0132_1.3.12.2.1107.5.2.50.177514.2026070709495799491204186.dcm"]
+tags = ["dicom"]
+description = "Siemens, 76x76x44x1, 16 bits, lossless JPEG."
+
+[[files]]
+path = "dcm-qa/dcm_qa_ep3d/In/5_func-bold_task-rest_acq-3d_run-1/0220_1.3.12.2.1107.5.2.50.177514.2026070709491990740002824.dcm"
+sha256 = "c4b88f001afd71e7a879d2ba94bd3df431688d4d3b643c5b45862754762d446c"
+size = 385692
+tier = "standard"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_ep3d/492b3068d070eb42431f1cd16a5d6a3d4c7fa794/In/5_func-bold_task-rest_acq-3d_run-1/0220_1.3.12.2.1107.5.2.50.177514.2026070709491990740002824.dcm"]
+tags = ["dicom"]
+description = "Siemens, 76x76x44x1, 16 bits, lossless JPEG."
+
+[[files]]
+path = "dcm-qa/dcm_qa_ep3d/In/8_func-bold_task-rest_acq-3d3echo_run-2/0132_1.3.12.2.1107.5.2.50.177514.2026070709495799680704187.dcm"
+sha256 = "b2b66478e0fde800f3676e6e40c3be5dc1e44d1fe0abe55d23e3172a7510425b"
+size = 530580
+tier = "standard"
+urls = ["https://raw.githubusercontent.com/neurolabusc/dcm_qa_ep3d/492b3068d070eb42431f1cd16a5d6a3d4c7fa794/In/8_func-bold_task-rest_acq-3d3echo_run-2/0132_1.3.12.2.1107.5.2.50.177514.2026070709495799680704187.dcm"]
+tags = ["dicom"]
+description = "Siemens, 76x76x44x1, 16 bits, lossless JPEG."
